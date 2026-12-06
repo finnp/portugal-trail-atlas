@@ -34,7 +34,7 @@ let hover = null;
 let returnTo = null;
 
 $('active-total').textContent = formatCount(total);
-$('area-total').textContent = formatCount(places.length);
+$('area-total').textContent = formatCount(places.filter(place => counts.get(place.id) > 0).length);
 $('wiki-source').href = ATLAS.wiki;
 $('snapshot').dateTime = ATLAS.date;
 $('snapshot').textContent = new Intl.DateTimeFormat('en-GB',{dateStyle:'long',timeZone:'UTC'}).format(new Date(ATLAS.date));
@@ -118,12 +118,14 @@ function redrawLabels() {
   } else {
     const bounds=map.getBounds();
     for (const [id,layer] of layers) {
+      const count=counts.get(id);
+      if (count===0) continue;
       const centre=layer.getCenter();
       if (!bounds.contains(centre)) continue;
       const rect=layer.getBounds();
       const span=map.latLngToLayerPoint(rect.getNorthEast()).subtract(map.latLngToLayerPoint(rect.getSouthWest()));
       if (Math.abs(span.x)<18 || Math.abs(span.y)<15) continue;
-      label(centre,String(counts.get(id)),'count-label',[10,10],20);
+      label(centre,String(count),'count-label',[10,10],20);
     }
   }
   $('zoom-in').disabled=zoom>=map.getMaxZoom();
@@ -173,26 +175,20 @@ $('query').oninput=renderDirectory;
 $('sort').onchange=renderDirectory;
 renderDirectory();
 
-const mappingLabels = {
-  unknown:'Mapping status unknown',
-  '0':'No OSM relation',
-  '1':'Mapping started',
-  '2':'Partially mapped',
-  '3':'Mapped by one contributor',
-  '4':'Mapping checked by two contributors'
-};
 function trailList(trails) {
   const list=el('ul','detail-list');
   for (const t of [...trails].sort((a,b)=>byName(a.code,b.code)||byName(a.name,b.name))) {
     const row=el('li','trail-row');
-    const link=el('a','trail-name',t.name);
-    link.lang='pt';link.href=t.url;link.target='_blank';link.rel='noopener';
+    const link=el(t.url ? 'a' : 'span','trail-name',t.name);
+    link.lang='pt';
+    if (t.url) {
+      link.href=t.url;link.target='_blank';link.rel='noopener';
+    }
     row.append(el('span','trail-code',t.code),link);
     const facts=[];
     if (t.distance) facts.push(t.distance+' km');
     if (t.form) facts.push(t.form);
     if (t.status==='closed') facts.push('Flagged unavailable');
-    else facts.push(mappingLabels[t.mapping]);
     if (facts.length) row.append(el('span','trail-meta',facts.join(' · ')));
     list.append(row);
   }
@@ -205,6 +201,14 @@ function renderDetail(p) {
   const title=el('h2','detail-title',p.name);
   title.setAttribute('tabindex','-1');title.lang='pt';
   intro.append(el('div','eyebrow',p.district+' district'),title,el('p','detail-meta',active.length+' active '+plural(active.length)));
+  if (active.length && p.guide) {
+    const guide=el('a','municipal-guide',p.guide.label || 'Municipal trail guide');
+    if (/\.pdf(?:$|[?#])/i.test(p.guide.url)) guide.append(' (PDF)');
+    guide.href=p.guide.url;
+    guide.target='_blank';
+    guide.rel='noopener';
+    intro.append(guide);
+  }
   const content=$('detail-content');
   content.replaceChildren(intro);
   if (active.length) content.append(trailList(active));
@@ -214,10 +218,6 @@ function renderDetail(p) {
     inactive.append(el('summary',null,closed.length+' unavailable '+plural(closed.length)),trailList(closed));
     content.append(inactive);
   }
-  const source=el('a','area-source','View district on the OSM Wiki');
-  source.href=ATLAS.wiki+'#'+encodeURIComponent(p.wikiAnchor);
-  source.target='_blank';source.rel='noopener';
-  content.append(source);
   content.scrollTop=0;
   return title;
 }

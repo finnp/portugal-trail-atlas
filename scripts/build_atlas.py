@@ -7,7 +7,7 @@ import re
 import sqlite3
 import tempfile
 import unicodedata
-from urllib.parse import urljoin, quote
+from urllib.parse import urljoin
 from zipfile import ZipFile
 from zoneinfo import ZoneInfo
 
@@ -77,7 +77,7 @@ def boundaries(cache):
     return features
 
 
-def route_from_row(row, area_link):
+def route_from_row(row):
     cells = row.find_all('td', recursive=False)
     if not cells or not PR_REFERENCE.match(cells[0].get_text(strip=True)):
         return None
@@ -93,7 +93,7 @@ def route_from_row(row, area_link):
             raise ValueError(f'Unrecognized mapping symbol on {code}')
         mapping = match[1] or 'unknown'
     unavailable = mapping == 'X' or code.lower().startswith('ex ') or bool(CLOSED.search(notes))
-    trail = dict(code=code, name=name, mapping=mapping, status='closed' if unavailable else 'listed', url=area_link)
+    trail = dict(code=code, name=name, status='closed' if unavailable else 'listed')
     for link in cells[3].select('a[href]'):
         relation = RELATION.fullmatch(link['href'])
         if relation:
@@ -130,18 +130,16 @@ def mainland(cache, features):
             continue
         if node.name == 'h5':
             district = normalized(node.get_text(strip=True))
-            anchor = node['id']
             place = None
         elif node.name == 'p' and district and node.get_text(strip=True):
             key = (district, normalized(node.get_text(' ', strip=True)))
             place = places[key]
-            place['wikiAnchor'] = anchor
             seen.add(key)
         elif node.name == 'table':
             if place is None:
                 raise ValueError('Route table without a municipality')
             for row in node.select('tr'):
-                trail = route_from_row(row, revision + '#' + quote(anchor))
+                trail = route_from_row(row)
                 if trail is None or trail in place['trails']:
                     continue
                 place['trails'].append(trail)
@@ -149,14 +147,14 @@ def mainland(cache, features):
                     relation_names.setdefault(trail['relation'], set()).add(normalized(trail['name']))
     if seen != set(places):
         raise ValueError(f'Missing municipality headings: {set(places) - seen}')
-    # A wiki cell can reuse another route's relation by mistake. Link to the
-    # source table in ambiguous cases and retain both named routes.
+    # A wiki cell can reuse another route's relation by mistake. Keep both
+    # named routes and omit the ambiguous route link.
     for place in places.values():
         for trail in place['trails']:
             relation = trail.get('relation')
             if relation and len(relation_names[relation]) > 1:
                 del trail['relation']
-                trail['url'] = revision + '#' + quote(place['wikiAnchor'])
+                del trail['url']
     return revision
 
 
@@ -164,6 +162,11 @@ def build(cache):
     cache.mkdir(parents=True,exist_ok=True)
     features = boundaries(cache)
     revision = mainland(cache,features)
+    guides = json.loads((ROOT / 'scripts' / 'municipal-guides.json').read_text())
+    for feature in features:
+        place = feature['properties']
+        if place['id'] in guides:
+            place['guide'] = guides[place['id']]
     countries = json.loads(download(NE,cache/'europe.json').read_text())['features']
     land = [rounded(shape(x['geometry']).intersection(box(-19,25,5,49)).simplify(.008)) for x in countries if x['properties']['ADMIN'] in ('Spain','Morocco','France','Algeria')]
     data = dict(date=datetime.now(ZoneInfo('Europe/Lisbon')).date().isoformat(),wiki=revision,land=land,features=features)

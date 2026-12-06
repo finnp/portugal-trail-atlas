@@ -8,6 +8,8 @@ The 278 municipal polygons are drawn from DGT’s CAOP 2025. Each municipality s
 
 Trail listings are adapted from [OpenStreetMap Wiki contributors](https://wiki.openstreetmap.org/wiki/Portugal/Percursos_Pedestres) under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). The atlas links the specific revision in its data dialog. Boundaries are simplified from the [Direção-Geral do Território](https://www.dgterritorio.gov.pt/cartografia/cartografia-tematica/caop). Surrounding coastlines come from [Natural Earth](https://www.naturalearthdata.com/). Shaded relief uses [Mapzen terrain tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
 
+The municipality detail panel links to verified council, tourism or local park guides where available. The URLs are keyed by CAOP municipality code in `scripts/municipal-guides.json` and travel with the offline snapshot.
+
 ## Refresh the snapshot
 
 Use Python 3.11 or newer. From this folder, run the following in a virtual environment.
