@@ -18,9 +18,12 @@ import shapely
 from shapely.geometry import box, shape
 
 ROOT = Path(__file__).resolve().parents[1]
-WIKI = 'https://pt.wikipedia.org/wiki/Lista_de_percursos_pedestres_de_pequena_rota_em_Portugal'
+WIKI = 'https://wiki.openstreetmap.org/wiki/Portugal/Percursos_Pedestres'
 NE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson'
-CLOSED = re.compile(r'interdit[oa]|indispon[ií]vel|intransit[aá]vel|encerrad[oa]|desativad[oa]|abandonad[oa]|descontinuad[oa]|temporariamente fechad[oa]', re.I)
+# The wiki also uses PR followed directly by a municipal abbreviation (PRAGN).
+PR_REFERENCE = re.compile(r'^(?:Ex\s+)?PRC?(?:\s*\d|[A-Z]{3}$)', re.I)
+CLOSED = re.compile(r'\b(?:interdit[oa]|indispon[ií]vel|intransit[aá]vel|encerrad[oa]|desativad[oa]|abandonad[oa]|descontinuad[oa]|fechad[oa])\b', re.I)
+RELATION = re.compile(r'(?:https?:)?//(?:www\.)?(?:openstreetmap\.org|osm\.org)/relation/([1-9]\d*)/?$')
 
 
 def download(url, path):
@@ -74,45 +77,86 @@ def boundaries(cache):
     return features
 
 
+def route_from_row(row, area_link):
+    cells = row.find_all('td', recursive=False)
+    if not cells or not PR_REFERENCE.match(cells[0].get_text(strip=True)):
+        return None
+    if len(cells) < 6:
+        raise ValueError(f'Incomplete PR row: {row.get_text(" ", strip=True)}')
+    code, name, _, _, distance, *remarks = [clean(cell.get_text(' ', strip=True)) for cell in cells]
+    notes = ' '.join(remarks)
+    icon = cells[2].select_one('img[src*="State_Foot"]')
+    mapping = 'unknown'
+    if icon:
+        match = re.search(r'/State_Foot([0-4X]?)\.svg', icon['src'])
+        if not match:
+            raise ValueError(f'Unrecognized mapping symbol on {code}')
+        mapping = match[1] or 'unknown'
+    unavailable = mapping == 'X' or code.lower().startswith('ex ') or bool(CLOSED.search(notes))
+    trail = dict(code=code, name=name, mapping=mapping, status='closed' if unavailable else 'listed', url=area_link)
+    for link in cells[3].select('a[href]'):
+        relation = RELATION.fullmatch(link['href'])
+        if relation:
+            trail['relation'] = relation[1]
+            trail['url'] = 'https://www.openstreetmap.org/relation/' + relation[1]
+            break
+    else:
+        source_link = cells[1].select_one('a.external[href^="https://"], a.external[href^="http://"]')
+        if source_link:
+            trail['url'] = source_link['href']
+    if distance:
+        trail['distance'] = distance.replace(',', '.')
+    form = re.search(r'\b(circular|linear)\b', notes, re.I)
+    if form:
+        trail['form'] = form[1].capitalize()
+    return trail
+
+
 def mainland(cache, features):
-    doc = html(download(WIKI, cache / 'wiki.html'))
-    revision = urljoin(WIKI,doc.select_one('#t-permalink a')['href'])
-    places = {normalized(f['properties']['name']): f['properties'] for f in features}
-    for heading in doc.select('.mw-parser-output h4'):
-        section = heading.find_parent('section')
-        if heading.get_text(strip=True).startswith('Ilha '):
+    doc = html(download(WIKI, cache / 'osm.html'))
+    revision = urljoin(WIKI, doc.select_one('#t-permalink a')['href'])
+    properties = [f['properties'] for f in features]
+    places = {(normalized(p['district']), normalized(p['name'])): p for p in properties}
+    start = doc.select_one('.mw-parser-output h4#Portugal_Continental')
+    if not start or start.find_previous('h3').get('id') != 'Pequenas_Rotas':
+        raise ValueError('Mainland Pequenas Rotas section missing')
+    seen = set()
+    relation_names = {}
+    district = place = None
+    for node in start.find_all_next(['h2', 'h3', 'h4', 'h5', 'p', 'table']):
+        if node.name in ('h2', 'h3', 'h4'):
+            break
+        if node.find_parent('table'):
             continue
-        place = places[normalized(heading.get_text(strip=True))]
-        place['wikiAnchor'] = heading['id']
-        area_link = revision + '#' + quote(heading['id'])
-        for li in section.select('li'):
-            for ref in li.select('sup.reference'):
-                ref.decompose()
-            raw = clean(li.get_text(' ',strip=True))
-            match = re.match(r'^((?:PR[C]?\s*\d+(?:[.,]\d+)?\s+)?PR[C]?\s*\d+(?:[.,]\d+)?(?:\s*[A-Z]{3}(?:(?:[-/]|\s+)[A-Z]{3}\b)*\b)?)[\s:–-]*(.+)',raw)
-            if not match:
-                continue
-            code, rest = match.groups()
-            title = re.split(r'\s*\(|\s+[–-]\s+(?=(?:PR\s|\d|Entidade|Interdit|Temporariamente|Intransit))|\s*•|\s+\d+(?:[.,]\d+)?\s*km\b',rest,flags=re.I)[0]
-            title = clean(title)
-            km = re.search(r'(\d+(?:[.,]\d+)?)\s*km\b', rest,re.I)
-            form = re.search(r'\b(circular|linear)\b', rest,re.I)
-            link = li.select_one('a.external[href^="https://"]')
-            inactive = bool(CLOSED.search(rest) or li.find(['del','s','strike']))
-            trail = dict(code=clean(code),name=title or clean(rest),status='closed' if inactive else 'listed',url=link['href'] if link else area_link)
-            if km: trail['km'] = float(km[1].replace(',','.'))
-            if form: trail['form'] = form[1].capitalize()
-            # Merge duplicate citations while retaining separately listed linear and circular variants.
-            duplicate = next((t for t in place['trails'] if normalized(t['code']) == normalized(code)
-                              and normalized(t['name']) == normalized(trail['name'])
-                              and not (t.get('form') and trail.get('form') and t['form'] != trail['form'])), None)
-            if duplicate:
-                if trail['url'] != area_link: duplicate['url'] = trail['url']
-                for field in ('form','km'):
-                    if field in trail: duplicate.setdefault(field,trail[field])
-                if inactive: duplicate['status'] = 'closed'
-            else:
+        if node.name == 'h5':
+            district = normalized(node.get_text(strip=True))
+            anchor = node['id']
+            place = None
+        elif node.name == 'p' and district and node.get_text(strip=True):
+            key = (district, normalized(node.get_text(' ', strip=True)))
+            place = places[key]
+            place['wikiAnchor'] = anchor
+            seen.add(key)
+        elif node.name == 'table':
+            if place is None:
+                raise ValueError('Route table without a municipality')
+            for row in node.select('tr'):
+                trail = route_from_row(row, revision + '#' + quote(anchor))
+                if trail is None or trail in place['trails']:
+                    continue
                 place['trails'].append(trail)
+                if 'relation' in trail:
+                    relation_names.setdefault(trail['relation'], set()).add(normalized(trail['name']))
+    if seen != set(places):
+        raise ValueError(f'Missing municipality headings: {set(places) - seen}')
+    # A wiki cell can reuse another route's relation by mistake. Link to the
+    # source table in ambiguous cases and retain both named routes.
+    for place in places.values():
+        for trail in place['trails']:
+            relation = trail.get('relation')
+            if relation and len(relation_names[relation]) > 1:
+                del trail['relation']
+                trail['url'] = revision + '#' + quote(place['wikiAnchor'])
     return revision
 
 

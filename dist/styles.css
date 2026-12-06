@@ -120,3 +120,5 @@ dialog .snapshot{font-size:.8rem;margin-top:16px;color:#657263}
  .legend{bottom:inherit;top:50px;left:8px;max-width:83px;background:#fffef6eb;padding:7px}.legend-title{font-size:.65rem;line-height:1.22}.legend-bin{width:auto;display:flex;align-items:center;gap:4px;font-size:.66rem}.legend-bin i{height:7px;width:13px;margin:0}#legend-scale{flex-direction:column;gap:2px}
  .stats{max-width:105px}
 }
+
+.area-source{display:block;width:fit-content;margin:6px 25px 22px;color:#365f45;font-size:.86rem;text-underline-offset:3px}

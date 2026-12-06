@@ -24,7 +24,7 @@ const counts = new Map(places.map(p => [p.id, p.trails.filter(t => t.status === 
 // A shared route can appear under more than one municipality heading.
 const nationalRoutes = new Set(places.flatMap(p => p.trails
   .filter(trail => trail.status === 'listed')
-  .map(trail => [normalize(trail.code), normalize(trail.name), trail.form || ''].join('|'))));
+  .map(trail => trail.relation ? 'relation:' + trail.relation : [normalize(trail.code), normalize(trail.name), trail.form || ''].join('|'))));
 const total = nationalRoutes.size;
 const formatCount = n => n.toLocaleString('en-GB');
 const plural = n => n === 1 ? 'trail' : 'trails';
@@ -173,6 +173,14 @@ $('query').oninput=renderDirectory;
 $('sort').onchange=renderDirectory;
 renderDirectory();
 
+const mappingLabels = {
+  unknown:'Mapping status unknown',
+  '0':'No OSM relation',
+  '1':'Mapping started',
+  '2':'Partially mapped',
+  '3':'Mapped by one contributor',
+  '4':'Mapping checked by two contributors'
+};
 function trailList(trails) {
   const list=el('ul','detail-list');
   for (const t of [...trails].sort((a,b)=>byName(a.code,b.code)||byName(a.name,b.name))) {
@@ -181,9 +189,10 @@ function trailList(trails) {
     link.lang='pt';link.href=t.url;link.target='_blank';link.rel='noopener';
     row.append(el('span','trail-code',t.code),link);
     const facts=[];
-    if (t.km) facts.push(t.km+' km');
+    if (t.distance) facts.push(t.distance+' km');
     if (t.form) facts.push(t.form);
     if (t.status==='closed') facts.push('Flagged unavailable');
+    else facts.push(mappingLabels[t.mapping]);
     if (facts.length) row.append(el('span','trail-meta',facts.join(' · ')));
     list.append(row);
   }
@@ -199,12 +208,16 @@ function renderDetail(p) {
   const content=$('detail-content');
   content.replaceChildren(intro);
   if (active.length) content.append(trailList(active));
-  else content.append(el('p','empty no-trails',closed.length ? 'Every listed PR route here is flagged unavailable.' : 'The Wikipedia list has no numbered PR routes for this municipality.'));
+  else content.append(el('p','empty no-trails',closed.length ? 'Every listed PR route here is flagged unavailable.' : 'The OpenStreetMap Wiki lists no PR routes for this municipality.'));
   if (closed.length) {
     const inactive=el('details','inactive');
     inactive.append(el('summary',null,closed.length+' unavailable '+plural(closed.length)),trailList(closed));
     content.append(inactive);
   }
+  const source=el('a','area-source','View district on the OSM Wiki');
+  source.href=ATLAS.wiki+'#'+encodeURIComponent(p.wikiAnchor);
+  source.target='_blank';source.rel='noopener';
+  content.append(source);
   content.scrollTop=0;
   return title;
 }

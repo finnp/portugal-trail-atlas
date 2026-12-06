@@ -54,17 +54,17 @@
         <div class="detail-tools"><button id="back" class="compact"><svg><use href="#i-list"/></svg>All municipalities</button><button id="view-map" class="compact mobile"><svg><use href="#i-map"/></svg>Map</button></div>
         <div id="detail-content"></div>
       </section>
-      <footer class="panel-note"><span class="info-small" aria-hidden="true">i</span><span>Active counts include listed PR routes without a recorded closure.</span></footer>
+      <footer class="panel-note"><span class="info-small" aria-hidden="true">i</span><span>Active counts include PR routes with no closure recorded on the OpenStreetMap Wiki.</span></footer>
     </aside>
   </main>
   <dialog id="data-dialog" aria-labelledby="dialog-title">
     <div class="dialog-head"><button aria-label="Close data information" id="close-dialog"><svg><use href="#i-close"/></svg></button></div>
     <h2 id="dialog-title">About the data</h2>
     <h3>What counts as active?</h3>
-    <p>The atlas counts numbered PR and PRC entries in the mainland sections of Portuguese Wikipedia. It excludes routes marked closed, unavailable or impassable. An unflagged listing has no verified opening status. A municipality with no entries may still have walking routes.</p>
-    <p>Shared routes appear under each municipality that lists them and count once in the mainland total. Distinct variants listed separately count individually.</p>
+    <p>The atlas counts PR and PRC entries in the mainland section of the OpenStreetMap Wiki. Former routes, entries with the X symbol and routes flagged as unavailable in the notes are excluded from active counts. A listed route can still be closed on the ground.</p>
+    <p>The numbered symbols describe mapping progress. An unmapped route can count as active. A blank municipal list means the wiki has no PR entries there. Shared routes appear under each municipality that lists them and count once in the mainland total.</p>
     <h3>Sources</h3>
-    <p>Trail names and details come from Portuguese Wikipedia contributors, adapted under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. <a id="wiki-source" target="_blank" rel="noopener">View the source revision</a>.</p>
+    <p>Trail names and details come from OpenStreetMap Wiki contributors, adapted under <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>. <a id="wiki-source" target="_blank" rel="noopener">View the source revision</a>.</p>
     <p>Municipal boundaries are simplified from the <a href="https://www.dgterritorio.gov.pt/cartografia/cartografia-tematica/caop" target="_blank" rel="noopener">DGT’s CAOP 2025</a>. Surrounding land uses <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>. Relief uses <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Mapzen terrain tiles and their source datasets</a>.</p>
     <p class="snapshot">Snapshot <time id="snapshot"></time></p>
   </dialog>
