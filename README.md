@@ -1,12 +1,14 @@
 # Trilhos
 
-An interactive atlas of mainland Portugal’s PR and PRC walking routes, drawn from the OpenStreetMap Wiki and Gondomar’s official municipal guide. Open `dist/index.html` in a browser. All map data, fonts and application assets are bundled locally.
+An interactive atlas of mainland Portugal’s PR and PRC walking routes, drawn from the OpenStreetMap Wiki with additional local routes in Gondomar and Santa Maria da Feira. Open `dist/index.html` in a browser. All map data, fonts and application assets are bundled locally.
 
 ## Data
 
 The 278 municipal polygons are drawn from DGT’s CAOP 2025. Trail counts exclude former routes and those flagged as unavailable. Shared entries count once in the mainland total and once in each municipality that lists them. The face beside OSM represents the wiki’s mapping score from 1/4 to 4/4. Unrated, 0/4 and unavailable (X) entries show a question mark. The indicator’s tooltip and accessible label give the exact status.
 
 Gondomar’s additional routes and variants are stored in `scripts/municipal-trails.json`. The importer matches them against wiki entries by OSM relation or normalized code and name, preserving wiki ratings and closure flags. Sources include the [municipal directory](https://visitgondomar.cm-gondomar.pt/ver-e-fazer/explorar-a-natureza-e-as-serras/) and the [municipal walking guide](https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf).
+
+The same file includes Santa Maria da Feira’s PR2. Its distance and circular classification come from the [Sãobartuíma route relation](https://www.openstreetmap.org/relation/19097582). © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
 Trail listings are adapted from [OpenStreetMap Wiki contributors](https://wiki.openstreetmap.org/wiki/Portugal/Percursos_Pedestres) under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). The atlas links the specific revision in its data dialog. Boundaries are simplified from the [Direção-Geral do Território](https://www.dgterritorio.gov.pt/cartografia/cartografia-tematica/caop). Surrounding coastlines come from [Natural Earth](https://www.naturalearthdata.com/). Shaded relief uses [Mapzen terrain tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
 
