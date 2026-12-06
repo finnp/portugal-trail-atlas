@@ -179,12 +179,23 @@ function trailList(trails) {
   const list=el('ul','detail-list');
   for (const t of [...trails].sort((a,b)=>byName(a.code,b.code)||byName(a.name,b.name))) {
     const row=el('li','trail-row');
-    const link=el(t.url ? 'a' : 'span','trail-name',t.name);
-    link.lang='pt';
-    if (t.url) {
-      link.href=t.url;link.target='_blank';link.rel='noopener';
+    const heading=el('div','trail-heading');
+    heading.append(el('span','trail-code',t.code));
+    if (t.relation) {
+      const osm=el('a','osm-link');
+      osm.href='https://www.openstreetmap.org/relation/'+t.relation;
+      osm.target='_blank';osm.rel='noopener';
+      osm.title='View '+t.name+' on OpenStreetMap';
+      osm.setAttribute('aria-label',osm.title);
+      osm.innerHTML='<svg aria-hidden="true"><use href="#i-map"/></svg>OSM';
+      heading.append(osm);
     }
-    row.append(el('span','trail-code',t.code),link);
+    const name=el(t.officialUrl ? 'a' : 'span','trail-name',t.name);
+    name.lang='pt';
+    if (t.officialUrl) {
+      name.href=t.officialUrl;name.target='_blank';name.rel='noopener';
+    }
+    row.append(heading,name);
     const facts=[];
     if (t.distance) facts.push(t.distance+' km');
     if (t.form) facts.push(t.form);

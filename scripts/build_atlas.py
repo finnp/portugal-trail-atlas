@@ -98,12 +98,7 @@ def route_from_row(row):
         relation = RELATION.fullmatch(link['href'])
         if relation:
             trail['relation'] = relation[1]
-            trail['url'] = 'https://www.openstreetmap.org/relation/' + relation[1]
             break
-    else:
-        source_link = cells[1].select_one('a.external[href^="https://"], a.external[href^="http://"]')
-        if source_link:
-            trail['url'] = source_link['href']
     if distance:
         trail['distance'] = distance.replace(',', '.')
     form = re.search(r'\b(circular|linear)\b', notes, re.I)
@@ -154,7 +149,6 @@ def mainland(cache, features):
             relation = trail.get('relation')
             if relation and len(relation_names[relation]) > 1:
                 del trail['relation']
-                del trail['url']
     return revision
 
 
@@ -163,10 +157,16 @@ def build(cache):
     features = boundaries(cache)
     revision = mainland(cache,features)
     guides = json.loads((ROOT / 'scripts' / 'municipal-guides.json').read_text())
+    official_trails = json.loads((ROOT / 'scripts' / 'official-trails.json').read_text())
     for feature in features:
         place = feature['properties']
         if place['id'] in guides:
             place['guide'] = guides[place['id']]
+        links = official_trails.get(place['id'], {})
+        for trail in place['trails']:
+            key = f"{trail['code']} | {trail['name']}"
+            if key in links:
+                trail['officialUrl'] = links[key]
     countries = json.loads(download(NE,cache/'europe.json').read_text())['features']
     land = [rounded(shape(x['geometry']).intersection(box(-19,25,5,49)).simplify(.008)) for x in countries if x['properties']['ADMIN'] in ('Spain','Morocco','France','Algeria')]
     data = dict(date=datetime.now(ZoneInfo('Europe/Lisbon')).date().isoformat(),wiki=revision,land=land,features=features)

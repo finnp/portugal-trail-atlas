@@ -1,0 +1,551 @@
+{
+  "0101": {
+    "PR1AGD | Da Pateira ao Águeda": "https://www.cm-agueda.pt/visite/turismo/turismo-de-natureza/percursos-pedestres-de-agueda/galeria",
+    "PR2AGD | Trilho das Levadas": "https://www.cm-agueda.pt/visite/turismo/turismo-de-natureza/percursos-pedestres-de-agueda/galeria-62"
+  },
+  "0102": {
+    "PR1 ALB | Trilho do Linho": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7276/trilho_do_linho__1_.pdf",
+    "PR2 ALB | Trilho dos Três Rios": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7277/trilho_dos_tres_rios.pdf",
+    "PR3 ALB | Trilho das Cegonhas": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7278/pr3.pdf",
+    "PR4 ALB | Trilho da Pateira de Frossos": "https://www.cm-albergaria.pt/visitar/centro-de-interpretacao-pateira-de-frossos-cipf/centro-interpretacao-pateira-de-frossos/atividades-e-passeios/trilho-da-pateira-de-frossos-pr4-albergaria-a-velha",
+    "PR5 ALB | Trilho dos Açudes": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7280/trilho_dos_acudes.pdf",
+    "PR6 ALB | Trilho do Porto de Riba": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7281/vf_pr6_trilho_porto_riba_12.pdf"
+  },
+  "0104": {
+    "PR1ARC | Caminhos de Montemuro": "https://aroucageopark.pt/percursos/caminhos-de-montemuro/",
+    "PR2ARC | Caminhos do Vale do Urtigosa": "https://aroucageopark.pt/percursos/caminhos-do-vale-do-urtigosa/",
+    "PR3ARC | Caminhos do Sol Nascente": "https://aroucageopark.pt/percursos/caminhos-do-sol-nascente/",
+    "PR4ARC | Cercanias da Freita": "https://aroucageopark.pt/percursos/cercanias-da-freita/",
+    "PR5ARC | Livraria do Paiva": "https://aroucageopark.pt/percursos/livraria-do-paiva/",
+    "PR6ARC | Caminho do Carteiro": "https://aroucageopark.pt/percursos/caminho-do-carteiro/",
+    "PR7ARC | Nas Escarpas da Mizarela": "https://aroucageopark.pt/percursos/nas-escarpas-da-mizarela/",
+    "PR8ARC | Rota do Ouro Negro": "https://aroucageopark.pt/percursos/rota-do-ouro-negro/",
+    "PR10ARC | Rotas dos Aromas": "https://aroucageopark.pt/percursos/rotas-dos-aromas/",
+    "PR11ARC | Trilho das Levadas": "https://aroucageopark.pt/percursos/trilho-das-levadas/",
+    "PR13ARC | Na senda do Paivô": "https://aroucageopark.pt/percursos/pr13/",
+    "PR14ARC | Aldeia Mágica": "https://aroucageopark.pt/percursos/aldeia-magica/",
+    "PR15ARC | Viagem à Pré-História": "https://aroucageopark.pt/percursos/viagem-a-pre-historia/",
+    "PR16ARC | S. Pedro Velho": "https://aroucageopark.pt/percursos/s-pedro-velho/"
+  },
+  "0108": {
+    "PR1 ETR | Percurso de Salreu": "https://www.bioria.com/percurso_salreu",
+    "PR2 ETR | Percurso do Rio Jardim": "https://www.bioria.com/percurso_riojardim",
+    "PR3 ETR | Percurso do Bocage": "https://www.bioria.com/percurso_bocage",
+    "PR4 ETR | Percurso do Rio Antuã": "https://www.bioria.com/percurso_antua",
+    "PR5 ETR | Percurso do Rio Gonde": "https://www.bioria.com/percurso_rio_gonde",
+    "PR6 ETR | Percurso das Ribeiras de Pardilhó": "https://www.bioria.com/percurso_ribeiras_pardilho",
+    "PR7 ETR | Percurso das Ribeiras de Veiros": "https://www.bioria.com/percurso_ribeiras_veiros",
+    "PR8 ETR | Percurso de Fermelã": "https://www.bioria.com/percurso_fermela"
+  },
+  "0109": {
+    "PR1SMF | Trilho do Rio Uíma": "https://cm-feira.pt/rio-u%C3%ADma-caldas-de-s.-jorge"
+  },
+  "0113": {
+    "PR1 OAZ | Percurso dos Espigueiros": "https://www.cm-oaz.pt/turismo.356/o_que_fazer.510/rotas_e_percursos.521/rotas.875/.a6271.html",
+    "PR3 OAZ | Rota do Rey": "https://www.cm-oaz.pt/turismo.356/o_que_fazer.510/rotas_e_percursos.521/rotas.875/rota_do_rey.a4231.html",
+    "PR4 OAZ | Rota do Rio": "https://www.cm-oaz.pt/turismo.356/o_que_fazer.510/rotas_e_percursos.521/rotas.875/rota_do_rio_pr_04_oaz_associacao_figueiredo_de_rey_.a4418.html"
+  },
+  "0115": {
+    "PR1 OVR | Trilho da Floresta": "https://www.walkingportugal.com/z_distritos_portugal/Aveiro/Ovar/OVR_pr1_trilho_da_floresta_folheto.pdf"
+  },
+  "0117": {
+    "PR1 SVV | Caminhos de São Tiago": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/127/caminhos_de_s._tiago_-_1.pdf",
+    "PR2 SVV | Cabreia e Minas do Braçal": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/1879/pr2_frente.pdf",
+    "PR3 SVV | Rota das Laranjeiras": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/129/rota_laranjeiras_pag.1.pdf",
+    "PR4 SVV | Encosta do Castêlo": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/138/informaes.pdf",
+    "PR5 SVV | Rota do Megalítico": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/132/rotamegalitico_1.pdf",
+    "PR6 SVV | Trilho dos Amiais": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/140/pr6informaes.pdf",
+    "PR7 SVV | Trilho da Agualva": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/414/pr_agualva.pdf",
+    "PR8 SVV | Trilho da Pedra Moura": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/144/pr8informao.pdf",
+    "PR9 SVV | Trilho dos Moinhos": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/146/pr9informao.pdf"
+  },
+  "0119": {
+    "PR1VLC | Varandas da Felgueira": "https://www.cm-valedecambra.pt/pages/505",
+    "PR2VLC | À N. Sra da Saúde por caminhos de antigamente": "https://www.cm-valedecambra.pt/pages/506",
+    "PR3VLC | Na Vereda do Pastor": "https://www.cm-valedecambra.pt/pages/507",
+    "PR4VLC | Trebilhadouro": "https://www.cm-valedecambra.pt/pages/508",
+    "PR5VLC | Aldeias do Arestal": "https://www.cm-valedecambra.pt/pages/509",
+    "PR6VLC | Paraduça": "https://www.cm-valedecambra.pt/pages/510",
+    "PR7VLC | Canais de Rega de Burgães": "https://www.cm-valedecambra.pt/pages/691",
+    "PR8VLC | Varandas da Freita": "https://www.cm-valedecambra.pt/pages/834"
+  },
+  "0209": {
+    "PR1MTL | Guadiana, o grande rio do Sul": "https://www.visitmertola.pt/experiencias/outdoors-natureza/trilhos-de-mertola/#section-iconbox-4-8fb33b7",
+    "PR2MTL | Os Canais do Guadiana": "https://www.visitmertola.pt/experiencias/outdoors-natureza/trilhos-de-mertola/#section-iconbox-5-8fb33b7",
+    "PR3MTL | As Margens do Guadiana": "https://www.visitmertola.pt/experiencias/outdoors-natureza/trilhos-de-mertola/#section-iconbox-6-8fb33b7",
+    "PR4MTL | À volta do Montado": "https://www.visitmertola.pt/experiencias/outdoors-natureza/trilhos-de-mertola/#section-iconbox-7-8fb33b7",
+    "PR5MTL | Ao ritmo das águas do Vascão": "https://www.visitmertola.pt/experiencias/outdoors-natureza/trilhos-de-mertola/#section-iconbox-8-8fb33b7",
+    "PR6MTL | Entre a Estepe e o Montado": "https://www.visitmertola.pt/experiencias/outdoors-natureza/trilhos-de-mertola/#section-iconbox-9-8fb33b7",
+    "PR7MTL | Subida à Senhora do Amparo": "https://www.visitmertola.pt/experiencias/outdoors-natureza/trilhos-de-mertola/#section-iconbox-10-8fb33b7",
+    "PR8MTL | Um percurso ribeirinho": "https://www.visitmertola.pt/experiencias/outdoors-natureza/trilhos-de-mertola/#section-iconbox-11-8fb33b7",
+    "PR10MTL | Rota do Minério": "https://www.visitmertola.pt/experiencias/outdoors-natureza/trilhos-de-mertola/#section-iconbox-13-8fb33b7"
+  },
+  "0211": {
+    "PR1ODM | Dunas do Almograve": "https://rotavicentina.com/walking/8-dunas-do-almograve/",
+    "PR2ODM | Hortas de S. Luís": "https://rotavicentina.com/walking/6-hortas-de-s-luis/",
+    "PR3ODM | Troviscais ao Mira": "https://rotavicentina.com/walking/9-troviscais-ao-mira/",
+    "PR4ODM | De Santa Clara à Barragem": "https://rotavicentina.com/walking/13-de-santa-clara-a-barragem/",
+    "PR5ODM | A Caminho de Totenique": "https://rotavicentina.com/walking/12-a-caminho-de-totenique/",
+    "PR7ODM | Charcos Mediterrânicos (curto)": "https://rotavicentina.com/walking/5-charcos-mediterranicos-6-km/",
+    "PR7ODM | Charcos Mediterrânicos (longo)": "https://rotavicentina.com/walking/5-charcos-mediterranicos-12-km/",
+    "PR9ODM | Senhora das Neves (curto)": "https://rotavicentina.com/walking/7-senhora-das-neves-5-km/",
+    "PR9ODM | Senhora das Neves (médio)": "https://rotavicentina.com/walking/7-senhora-das-neves-8-km/",
+    "PR9ODM | Senhora das Neves (longo)": "https://rotavicentina.com/walking/7-senhora-das-neves-13-km/",
+    "PR10ODM | São Martinho das Amoreiras (curto)": "https://rotavicentina.com/walking/10-s-martinho-das-amoreiras-8-km/",
+    "PR10ODM | São Martinho das Amoreiras (longo)": "https://rotavicentina.com/walking/10-s-martinho-das-amoreiras/",
+    "PR11ODM | Charneca de S. Teotónio": "https://rotavicentina.com/walking/11-charneca-de-s-teotonio/"
+  },
+  "0303": {
+    "PR1BRG | Na senda do Castelo de Penafiel de Bastuço": "https://www.cm-braga.pt/archive/doc/Guia_Percursos_de_Braga.pdf#page=15",
+    "PR2BRG | Por Oliveira São Pedro": "https://www.cm-braga.pt/archive/doc/Guia_Percursos_de_Braga.pdf#page=16",
+    "PR3BRG | Trilho da Nascente do Rio Este": "https://www.cm-braga.pt/archive/doc/Guia_Percursos_de_Braga.pdf#page=29",
+    "PR4BRG | A Volta do Rio Este": "https://www.cm-braga.pt/archive/doc/Guia_Percursos_de_Braga.pdf#page=21",
+    "PR5BRG | Trilho da Encosta do Sol": "https://www.cm-braga.pt/archive/doc/Guia_Percursos_de_Braga.pdf#page=9",
+    "PR6BRG | Trilho das Candeias": "https://www.jf-tadim.pt/freguesia/trilhos/1",
+    "PR7BRG | Trilho do Castro das Caldas": "https://www.cm-braga.pt/archive/doc/Guia_Percursos_de_Braga.pdf#page=19",
+    "PR8BRG | Trilho dos Dois Montes": "https://www.cm-braga.pt/archive/doc/Guia_Percursos_de_Braga.pdf#page=12"
+  },
+  "0304": {
+    "PR1CBC | Trilho da Levada da Víbora": "https://www.visitcabeceiras.pt/saiba/o-que-fazer/trilho-da-levada-de-vibora",
+    "PR5CBC | Trilho do Pisão e do Nariz do Mundo": "https://www.visitcabeceiras.pt/saiba/o-que-fazer/trilho-do-pisao-e-nariz-do-mundo"
+  },
+  "0306": {
+    "PR7EPS | Caminho dos Mareantes": "https://www.visitesposende.com/pt/fazer/percursos/pr7-caminho-dos-mareantes"
+  },
+  "0307": {
+    "PR1FAF | Rota do Maroiço": "https://content.cm-fafe.pt/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Ijc4OWFlYzJjLWEyZmYtNGE1ZC1iYjdiLTUwYTE3NWI1Y2NhYiIsInB1ciI6ImJsb2JfaWQifX0=--97e0e8400edaa4ad367e1bc203274da243d21532/pr1-rota-do-maroico.pdf",
+    "PR2FAF | As Aldeias das Margens do Rio Vizela": "https://content.cm-fafe.pt/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImJlZDUyYmQ0LTIyMzMtNDQ3ZS1iYjFmLTFiMzNiNTc1N2NmYiIsInB1ciI6ImJsb2JfaWQifX0=--847ed63bd7007cc4b71e2c677b7ffdf0e491c22e/pr2-as-aldeias-da-margens-do-rio-vizela.pdf",
+    "PR3FAF | Rota de Aboim": "https://content.cm-fafe.pt/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImYwZDk2YTcyLTZkYTctNDE2NC1hNmMyLWNjMGQ1OWVhYTIxZiIsInB1ciI6ImJsb2JfaWQifX0=--e6edcef28be0ff533b98fcd16acefecd7b54c247/pr3-a-descoberta-de-aboim.pdf",
+    "PR4FAF | Trilho Verde da Marginal": "https://content.cm-fafe.pt/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjYyNThlODQ2LWM1YzAtNGJhYS05YmE4LWFhODA2ZDNjOGRlZiIsInB1ciI6ImJsb2JfaWQifX0=--7449dd691beea6ba3db2445cbdbad3fd67bfebc0/pr4-trilho-verde-da-marginal.pdf",
+    "PR5FAF | Rota dos Espigueiros": "https://content.cm-fafe.pt/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjdmYmRiYzQ2LWQ5MDAtNGRhYS1iMjI3LTcwNmQ2NTBlZDUwYyIsInB1ciI6ImJsb2JfaWQifX0=--2a72e679f8d1a08267d6067ab98ed260b2fa0a79/pr5-rota-dos-espigueiros.pdf",
+    "PR6FAF | Levada de Pardelhas": "https://www.walkingportugal.com/z_distritos_portugal/Braga/Fafe/FAF_pr6_levadas_de_pardelhas_folheto.pdf",
+    "PR7FAF | Caminhos de S. João da Ramalheira": "https://content.cm-fafe.pt/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjU5MTgyMTQ0LWQ0YjEtNDQzMi1hYWIyLTZiYzhjMzllNjZmMiIsInB1ciI6ImJsb2JfaWQifX0=--10273eda210e3c3e72ce4ac2e31b33ae906df5da/pr7-caminhos-de-s.-joao-da-ramalheira.pdf",
+    "PR8FAF | Rota dos Romeiros": "https://content.cm-fafe.pt/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImFmMzljMDk5LWYzMDEtNGNkZi1iNTVhLTkwNGJlNmU4MTM3OSIsInB1ciI6ImJsb2JfaWQifX0=--d731cb765d112edc7986c0da714546fb45d14026/pr8-rota-dos-romeiros.pdf",
+    "PR9FAF | Rota do Milénio": "https://content.cm-fafe.pt/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjNjNDI3YzMyLWY1N2UtNDE0OS05ODBiLTBmY2E3OGE0OGE2MyIsInB1ciI6ImJsb2JfaWQifX0=--f3f4864363f0cc4940e45b7073ccc7bd12414e50/pr9-rota-do-milenio.pdf",
+    "PR10FAF | Trilho do Vento": "https://content.cm-fafe.pt/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImQwYzQ4ZjRiLTYwYzQtNDBmOS04YzY1LTU2NDUxNDgyNDlkMSIsInB1ciI6ImJsb2JfaWQifX0=--689de69d6e8e7dca578b609b55fa4439a956d21b/pr10-trilho-do-vento.pdf",
+    "PR11FAF | Trilho dos Apanha Pedrinhas": "https://content.cm-fafe.pt/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjhlN2E4YjFiLTQ1ZTEtNDQzOS05ZjBhLTAxZmZiNGMzMTFhYyIsInB1ciI6ImJsb2JfaWQifX0=--ad7fda020bfcdf1eba30804420d1d632154a8990/pr11-trilho-dos-apanha-pedrinhas_2.pdf"
+  },
+  "0310": {
+    "PR1TBR | Trilho da Calcedónia": "https://turismo.cm-terrasdebouro.pt/listings/pr1-trilho-da-calcedonia/",
+    "PR2TBR | Trilho do Castelo": "https://turismo.cm-terrasdebouro.pt/listings/pr2-trilho-do-castelo/",
+    "PR3TBR | Trilho dos Currais": "https://turismo.cm-terrasdebouro.pt/listings/pr3-trilho-dos-currais/",
+    "PR4TBR | Trilho dos Moinhos e Regadios Tradicionais": "https://turismo.cm-terrasdebouro.pt/listings/pr4-trilho-dos-moinhos-e-regadios-tradicionais/",
+    "PR5TBR | Trilho da Águia do Sarilhão": "https://turismo.cm-terrasdebouro.pt/listings/pr5-trilho-da-aguia-do-sarilhao/",
+    "PR6TBR | Trilho dos Miradouros": "https://turismo.cm-terrasdebouro.pt/listings/pr6-trilho-dos-miradouros/",
+    "PR7TBR | Trilho de São Bento": "https://turismo.cm-terrasdebouro.pt/listings/pr7-trilho-de-sao-bento-da-porta-aberta/",
+    "PR8TBR | Trilho do Couto de Souto": "https://turismo.cm-terrasdebouro.pt/listings/pr8-trilho-do-couto-do-souto/",
+    "PR9TBR | Trilho da Geira": "https://turismo.cm-terrasdebouro.pt/listings/pr9-trilho-da-geira/",
+    "PR10TBR | Trilho da Preguiça": "https://turismo.cm-terrasdebouro.pt/listings/pr10-trilho-da-preguica/",
+    "PR11TBR | Trilho Interpretativa das Silhas dos Ursos": "https://turismo.cm-terrasdebouro.pt/listings/pr11-trilho-da-silha-dos-ursos/",
+    "PR12TBR | Trilho dos Moinhos de Sta. Isabel do Monte": "https://turismo.cm-terrasdebouro.pt/listings/pr12-trilho-dos-moinhos-de-sta-isabel-do-monte/",
+    "PR13TBR | Trilho da Albufeira da Caniçada": "https://turismo.cm-terrasdebouro.pt/listings/pr13-trilho-da-canicada/",
+    "PR14TBR | Trilho do Sobreiral da Ermida do Gerês": "https://natural.pt/protected-areas/parque-nacional-peneda-geres/pathways/trilho-sobreiral-ermida-geres?locale=pt",
+    "PR15TBR | Trilho do Bom Jesus do Monte das Mós": "https://turismo.cm-terrasdebouro.pt/listings/pr15-trilho-do-bom-jesus-do-monte-das-mos/"
+  },
+  "0311": {
+    "PR1VRM | Percurso da Costa dos Castanheiros": "https://cm-vminho.pt/pt/turismo/lazer/percursos/pedestres/pr-1-vrm-percurso-da-costa-dos-castanheiros/",
+    "PR2VRM | Percurso de Campos": "https://cm-vminho.pt/pt/turismo/lazer/percursos/pedestres/pr-2-vrm-percurso-de-campos/",
+    "PR3VRM | Percurso do Cabeço da Vaca": "https://cm-vminho.pt/pt/turismo/lazer/percursos/pedestres/pr-3-vmr-percurso-do-cabeco-da-vaca/",
+    "PR4VRM | Percurso do Turio": "https://cm-vminho.pt/pt/turismo/lazer/percursos/pedestres/pr-4-vrm-percurso-do-turio/"
+  },
+  "0403": {
+    "PR2CRZ | Trilho do Senhor da Boa Morte": "https://valedotua.pt/lista/trilho-do-senhor-da-boa-morte-pr2-crz/"
+  },
+  "0404": {
+    "PR1FEC | Vale da Ribeira do Mosteiro": "https://natural.pt/protected-areas/parque-natural-douro-internacional/pathways/pr1-fec-vale-ribeira-mosteiro?locale=pt"
+  },
+  "0405": {
+    "PR1MCD | Trilho dos Caretos": "https://geoparkterrasdecavaleiros.pt/gprout/79/29",
+    "PR2MCD | Trilho Quercus": "https://geoparkterrasdecavaleiros.pt/gprout/79/33",
+    "PR3MCD | Trilho Ricardo Magalhães": "https://geoparkterrasdecavaleiros.pt/gprout/79/21",
+    "PR4MCD | Trilho dos Fornos Antigos": "https://geoparkterrasdecavaleiros.pt/gprout/79/37",
+    "PR6MCD | Corredor Verde de Vale de Prados": "https://geoparkterrasdecavaleiros.pt/gprout/79/25",
+    "PR7MCD | Rota da Azenha": "https://geoparkterrasdecavaleiros.pt/gprout/79/45",
+    "PR10MCD | Rota Moinho das Olgas": "https://geoparkterrasdecavaleiros.pt/gprout/79/49",
+    "PR12MCD | Rota Fraga dos Corvos": "https://geoparkterrasdecavaleiros.pt/gprout/79/53",
+    "PR14MCD | Rota Pena do Corvo": "https://geoparkterrasdecavaleiros.pt/gprout/79/57",
+    "PR15MCD | Rota da Malhadinha": "https://www.cm-macedodecavaleiros.pt/cmmacedocavaleiros/uploads/document/file/13732/boletim_municipal_n_o_3.pdf#page=30",
+    "PR16MCD | Rota de Balsamão": "https://geoparkterrasdecavaleiros.pt/gprout/79/61",
+    "PR17MCD | Rota Mourisco": "https://geoparkterrasdecavaleiros.pt/gprout/79/65",
+    "PR18MCD | Rota da Castanha": "https://geoparkterrasdecavaleiros.pt/gprout/79/69",
+    "PR19MCD | Rota dos Cogumelos": "https://geoparkterrasdecavaleiros.pt/gprout/79/73",
+    "PR20MCD | Rota do Facho": "https://geoparkterrasdecavaleiros.pt/gprout/79/77",
+    "PR21MCD | Rota do Rio Macedo": "https://geoparkterrasdecavaleiros.pt/gprout/79/81",
+    "PR22MCD | Rota da Ribeira da Burga": "https://www.cm-macedodecavaleiros.pt/uploads/writer_file/document/236/20130308172135793009.pdf",
+    "PR23MCD | Rota Alto da Carvalheira": "https://geoparkterrasdecavaleiros.pt/gprout/79/85"
+  },
+  "0406": {
+    "PR1MDR | De Miranda do Douro ao S. João das Arribas": "https://www.cm-mdouro.pt/visitar/o-que-fazer/percursos-pedestres/poi/miranda-do-douro-sao-joao-das-arribas",
+    "PR2MDR | O Trilho das Cavernas": "https://www.jf-palacoulo.pt/freguesia/trilhos/trilho-das-cavernas",
+    "PR4MDR | Picote - Eiras - Picote _ Camino de ls molinos - Auga": "https://www.cm-mdouro.pt/visitar/o-que-fazer/percursos-pedestres/poi/picote-eiras-picote"
+  },
+  "0407": {
+    "PR1MDL | Trilho do Tua": "https://www.visitmirandela.com/cmmirandela/uploads/writer_file/document/708/PR1.pdf",
+    "PR2MDL | Trilho de Vale de Lobo": "https://www.visitmirandela.com/cmmirandela/uploads/writer_file/document/710/PR2.pdf",
+    "PR3MDL | Trilho Entre Rios": "https://www.visitmirandela.com/cmmirandela/uploads/writer_file/document/712/PR3.pdf",
+    "PR4MDL | Trilho do Vale do Tua": "https://valedotua.pt/lista/trilho-do-vale-do-tua-pr4mdl/",
+    "PR5MDL | Trilho de Santa Catarina": "https://valedotua.pt/lista/trilho-de-santa-catarina-pr5mdl/"
+  },
+  "0409": {
+    "PR1TMC | Rota do Lobo": "https://www.cm-moncorvo.pt/pages/838?poi_id=214",
+    "PR2TMC | Rota do Corço": "https://www.cm-moncorvo.pt/pages/838?poi_id=223",
+    "PR3TMC | Ecopista do Sabor": "https://www.cm-moncorvo.pt/pages/838?poi_id=230",
+    "PR4TMC | Rota da Cigadonha": "https://www.cm-moncorvo.pt/pages/838?poi_id=215",
+    "PR5TMC | Rota da Fonte do Gil": "https://www.cm-moncorvo.pt/pages/838?poi_id=218",
+    "PR6TMC | Rota dos Sobreiros": "https://www.cm-moncorvo.pt/pages/838?poi_id=222",
+    "PR7TMC | Rota das Maias": "https://www.cm-moncorvo.pt/pages/838?poi_id=220",
+    "PR8TMC | Rota do Caldeirão": "https://www.cm-moncorvo.pt/pages/838?poi_id=217",
+    "PR9TMC | Rota da Judiaria": "https://www.cm-moncorvo.pt/pages/838?poi_id=229",
+    "PR10TMC | Rota do Património Histórico": "https://www.cm-moncorvo.pt/pages/838?poi_id=228",
+    "PR11TMC | Rota da Capela dos Anjos": "https://www.cm-moncorvo.pt/pages/838?poi_id=219",
+    "PR12TMC | Rota dos Cerieiros": "https://www.cm-moncorvo.pt/pages/838?poi_id=221",
+    "PR13TMC | Rota das Arribas do Sabor": "https://www.cm-moncorvo.pt/pages/849?news_id=251",
+    "PR14TMC | Rota das Amendoeiras": "https://www.cm-moncorvo.pt/pages/838?poi_id=216",
+    "PR15TMC | Rota dos Moinhos": "https://www.cm-moncorvo.pt/pages/838?poi_id=226",
+    "PR16TMC | Rota das Fragas": "https://www.cm-moncorvo.pt/pages/838?poi_id=227"
+  },
+  "0502": {
+    "PR1CTB | Rota da Gardunha": "https://www.cm-castelobranco.pt/media/3072/folheto_pr1_ctb.pdf"
+  },
+  "0503": {
+    "PR17CVL | Rota das Pontes Cortes do Meio": "https://www.aldeiasdemontanha.pt/documents/63/Folheto_Rota_Pontes_PT.pdf"
+  },
+  "0504": {
+    "PR3FND | Rota da Pedra d’Hera": "https://www.inature.pt/a-visitar/rotas-e-percursos/etapa/?eid=PR3-FND-Rota-da-Pedra-D-Hera"
+  },
+  "0505": {
+    "PR3IDN | Rota dos Fósseis": "https://www.naturtejo.com/conteudos/visitar/explorar/percursos-pedestres/pr3-idn-rota-dos-fosseis",
+    "PR5IDN | Rota dos Barrocais": "https://www.naturtejo.com/conteudos/visitar/explorar/percursos-pedestres/pr5-idn-rota-dos-barrocais",
+    "PR6IDN | Rota do Erges": "https://www.naturtejo.com/conteudos/visitar/explorar/percursos-pedestres/pr6-idn-rota-do-erges"
+  },
+  "0510": {
+    "PR1VLR | Trilho das Cascatas": "https://www.cm-viladerei.pt/images/visitar/cascatas.pdf"
+  },
+  "0601": {
+    "PRAGN | Piodão Peneda da Sombra": "https://www.compartespiodao.com/associacaocompartes.php?pagina=associacao&subpagina=percursopedestre",
+    "PR1AGN | Caminho do Xisto de Benfeita": "https://www.visitarganil.pt/diretorio/pr1-agn-caminho-do-xisto-de-benfeita/"
+  },
+  "0606": {
+    "PR1GOI | Rota das Tradições do Xisto": "https://www.cm-gois.pt/cmgois/uploads/writer_file/document/503/pdf_percursos_pedestres___pr1_goi.pdf",
+    "PR3GOI | Trilho do Vale do Ceira I": "https://www.cm-gois.pt/cmgois/uploads/writer_file/document/658/trilho_do_vale_do_ceira_pr_3_goi.pdf",
+    "PR4GOI | Trilho da Serra do Açor": "https://www.cm-gois.pt/cmgois/uploads/writer_file/document/659/folheto_pr4_atualizado_2021.pdf",
+    "PR5GOI | Trilho das Minas": "https://www.vip360.pt/gois/media/p155.pdf",
+    "PR7GOI | Trilho do Vale do Ceira II": "https://www.cm-gois.pt/cmgois/uploads/writer_file/document/1303/folheto_pr7_2023.pdf",
+    "PR8GOI | Trilho do Papel": "https://visitregiaodecoimbra.pt/turismo-de-natureza/pr8-goi-trilho-do-papel/",
+    "PR9GOI | Trilho do Baile": "https://www.cm-gois.pt/cmgois/uploads/writer_file/document/507/pdf_percursos_pedestres___pr9_goi.pdf"
+  },
+  "0702": {
+    "PR1ARL | Entre Pontos e Colinas de Arraiolos": "https://www.transalentejo.com/b_transalentejo_guiasmapas/transalentejo_guia_alentejo_central_pt.pdf#page=12"
+  },
+  "0704": {
+    "PR4ETZ | Monumental Estremoz": "https://www.transalentejo.com/b_transalentejo_guiasmapas/transalentejo_guia_alentejo_central_pt.pdf#page=8"
+  },
+  "0705": {
+    "PR1EVR | De Évora ao Alto de São Bento": "https://www.transalentejo.com/b_transalentejo_guiasmapas/transalentejo_guia_alentejo_central_pt.pdf#page=18"
+  },
+  "0706": {
+    "PR4MMN | Olivais e Montados de Montemor": "https://www.transalentejo.com/b_transalentejo_guiasmapas/transalentejo_guia_alentejo_central_pt.pdf#page=16"
+  },
+  "0708": {
+    "PR2MOU | Rota do Posto das Ferrarias": "https://www.portugalwalkingfestival.com/transalentejo2022/transalentejo2022_documentos/Folheto%20Mourao-Villanueva%20del%20Fresno%20PT-ES%20FINAL.pdf"
+  },
+  "0712": {
+    "PR1VND | Rota das Bifanas": "https://www.transalentejo.com/b_transalentejo_guiasmapas/transalentejo_guia_alentejo_central_pt.pdf#page=14"
+  },
+  "0713": {
+    "PR1VNT | Rota de Peregrinação a Nossa Senhora de Aires": "https://www.transalentejo.com/b_transalentejo_guiasmapas/transalentejo_guia_alentejo_central_pt.pdf#page=20"
+  },
+  "0714": {
+    "PR1VVC | Descoberta da Estrada Real": "https://www.transalentejo.com/b_transalentejo_guiasmapas/transalentejo_guia_alentejo_central_pt.pdf#page=10"
+  },
+  "0801": {
+    "PR1ABF | Castelo de Paderne": "https://geoparquealgarvensis.pt/explorar-e-conhecer/rotas-e-percursos/item/269-pr1-abf-percurso-do-castelo",
+    "PR2ABF | Cerro de São Vicente": "https://geoparquealgarvensis.pt/explorar-e-conhecer/rotas-e-percursos/item/560-pr2-abf-percurso-do-cerro-de-sao-vicente",
+    "PR3ABF | Cerro Grande": "https://geoparquealgarvensis.pt/explorar-e-conhecer/rotas-e-percursos/item/561-pr3-abf-percurso-do-cerro-grande",
+    "PR5ABF | Entre Aldeias": "https://www.cm-albufeira.pt/artigo/pr5-abf-entre-aldeias-albufeira-soma-mais-um-percurso-pedestre-com-partida-de-paderne"
+  },
+  "0802": {
+    "PR1ACT | Corre, corre... Guadiana": "https://baixoguadiana.com/pt/percursos/pr1-corre-corre-guadiana-alcoutim/",
+    "PR2ACT | Ladeiras do Pontal": "https://baixoguadiana.com/pt/percursos/pr2-ladeiras-do-pontal-alcoutim/",
+    "PR3ACT | Os encantos de Alcoutim": "https://baixoguadiana.com/pt/percursos/pr3-os-encantos-de-alcoutim-alcoutim/",
+    "PR4ACT | Caminhos da Fonte": "https://baixoguadiana.com/pt/percursos/pr4-caminhos-da-fonte-alcoutim/",
+    "PR5ACT | O Viçoso": "https://baixoguadiana.com/pt/percursos/pr5-o-vicoso-alcoutim/",
+    "PR6ACT | Memória Viva": "https://baixoguadiana.com/pt/percursos/pr6-memoria-viva-alcoutim/",
+    "PR7ACT | Cerro acima, Cerro abaixo...": "https://baixoguadiana.com/pt/percursos/pr7-cerro-acima-cerro-abaixo-alcoutim/",
+    "PR8ACT | Em busca do Vale Encantado": "https://baixoguadiana.com/pt/percursos/pr8-em-busca-do-vale-encantado-alcoutim/"
+  },
+  "0803": {
+    "PR2AJZ | Da Bordeira até ao Mar": "https://rotavicentina.com/walking/18-da-bordeira-ate-ao-mar-135-km/",
+    "PR3AJZ | Endiabrada e os Lagos Escondidos": "https://rotavicentina.com/walking/19-endiabrada-e-os-lagos-escondidos-17-km/",
+    "PR4AJZ | Cerros da Carrapateira": "https://rotavicentina.com/walking/21-cerros-da-carrapateira/",
+    "PR5AJZ | Odeceixe-ao-Rio": "https://rotavicentina.com/walking/15-odeceixe-ao-rio-16-km/",
+    "PR7AJZ | Carrascalinho": "https://rotavicentina.com/walking/17-carrascalinho/",
+    "PR8AJZ | Amoreira": "https://rotavicentina.com/walking/16-amoreira/",
+    "PR9AJZ | Pontal da Carrapateira": "https://rotavicentina.com/walking/20-pontal-da-carrapateira/",
+    "PR10AJZ | Odeceixe-ao-Mar": "https://rotavicentina.com/walking/14-odeceixe-ao-mar/",
+    "PR1AJZ | Circuito Histórico-Cultural e Ambiental": "https://api.visitalgarve.pt/uploads/1/1/BrochurasPT/guia%20percursos%20pedestres%202019_PT_web.pdf#page=30"
+  },
+  "0804": {
+    "PR1CTM | Do Passado ao Presente": "https://baixoguadiana.com/pt/percursos/pr1-do-passado-ao-presente-castro-marim/",
+    "PR2CTM | Circuito do Beliche": "https://baixoguadiana.com/pt/percursos/pr2-circuito-do-beliche-castro-marim/",
+    "PR3CTM | Uma janela para o Guadiana": "https://baixoguadiana.com/pt/percursos/pr3-uma-janela-para-o-guadiana-castro-marim/",
+    "PR4CTM | De perto e de longe": "https://baixoguadiana.com/pt/percursos/pr4-de-perto-e-de-longe-castro-marim/",
+    "PR5CTM | Terras da Ordem": "https://baixoguadiana.com/pt/percursos/pr5-terras-da-ordem-castro-marim/",
+    "PR6CTM | Canaviais do Barranco do Ribeirão": "https://baixoguadiana.com/pt/percursos/pr6-canaviais-do-barranco-do-ribeirao-castro-marim/",
+    "PR7CTM | Caminhos da Cabra Algarvia": "https://baixoguadiana.com/pt/percursos/pr7-caminhos-da-cabra-algarvia-castro-marim/",
+    "PR8CTM | Caminho da Amendoeira": "https://baixoguadiana.com/pt/percursos/pr8-caminho-da-amendoeira-castro-marim/",
+    "PR9CTM | Mina e Albufeira": "https://baixoguadiana.com/pt/percursos/pr9-mina-e-albufeira-furnazinhas/",
+    "PR10CTM | Barrancos": "https://baixoguadiana.com/pt/percursos/pr10-barrancos-furnazinhas/"
+  },
+  "0805": {
+    "PR1FAR | Trilhos de Santa Bárbara": "https://api.faro.pt/uploads/1/8/Fazer/roteiros%20e%20percursos/folheto%20pr1-%20Faro.pdf",
+    "PR1.1FAR | Cerro de Guilhim": "https://api.faro.pt/uploads/1/8/Fazer/roteiros%20e%20percursos/folheto%20pr1-%20Faro.pdf#page=2",
+    "PR2FAR | Caminhos de Bordeira": "https://api.faro.pt/uploads/1/8/Fazer/roteiros%20e%20percursos/folheto%20pr2-%20Faro.pdf",
+    "PR3FAR | Pelas Veredas de Gorjões": "https://api.faro.pt/uploads/1/8/Fazer/roteiros%20e%20percursos/folheto%20pr3-%20Faro.pdf"
+  },
+  "0806": {
+    "PR1LGA | Sete Vales Suspensos": "https://www.cm-lagoa.pt/conhecer/percursos/sete-vales-suspensos"
+  },
+  "0807": {
+    "PR1LGS | Pedra do Galo": "https://www.cm-lagos.pt/images/site/cliente/PEDRA_DO_GALO__folheto.compressed.pdf"
+  },
+  "0808": {
+    "PR1LLE | Ameixial": "https://geoparquealgarvensis.pt/explorar-e-conhecer/rotas-e-percursos/item/556-pr1-lle-percurso-ameixial",
+    "PR16LLE | Fonte Benémola": "https://geoparquealgarvensis.pt/explorar-e-conhecer/rotas-e-percursos/item/339-pr16-lle-percurso-fonte-benemola",
+    "PR18LLE | Rocha da Pena": "https://geoparquealgarvensis.pt/explorar-e-conhecer/rotas-e-percursos/item/557-pr18-lle-percurso-rocha-da-pena",
+    "PR4LLE | Revezes": "https://api.visitalgarve.pt/uploads/1/1/BrochurasPT/guia%20percursos%20pedestres%202019_PT_web.pdf#page=136",
+    "PR14LLE | Tôr": "https://api.visitalgarve.pt/uploads/1/1/BrochurasPT/guia%20percursos%20pedestres%202019_PT_web.pdf#page=94",
+    "PR2LLE | Corte de Ouro": "https://cms.cm-loule.pt/upload_files/client_id_1/website_id_1/files/Turismo/percursos/2018/Folheto_Loul%C3%A9_PR2_CortedeOuro_WEB.pdf",
+    "PR5LLE | Montes Novos": "https://cms.cm-loule.pt/upload_files/client_id_1/website_id_1/files/Turismo/percursos/2018/Folheto_Loul%C3%A9_PR5_MontesNovos_WEB.pdf",
+    "PR6LLE | Pé do Coelho": "https://cms.cm-loule.pt/upload_files/client_id_1/website_id_1/files/Turismo/percursos/2018/Folheto_Loul%C3%A9_PR6_P%C3%A9doCoelho_WEB.pdf",
+    "PR8LLE | Vale da Rosa": "https://cms.cm-loule.pt/upload_files/client_id_1/website_id_1/files/Turismo/percursos/2018/Folheto_Loul%C3%A9_PR8_ValedaRosa_WEB.pdf",
+    "PR9LLE/ADV | Azinhal dos Mouros": "https://cms.cm-loule.pt/upload_files/client_id_1/website_id_1/files/Turismo/percursos/2018/Folheto_Loul%C3%A9_PR9_AzinhaldosMouros_WEB.pdf",
+    "PR11LLE | Amendoeira": "https://cms.cm-loule.pt/upload_files/client_id_1/website_id_1/files/Turismo/percursos/2018/Folheto_Loul%C3%A9_PR11_Amendoeira_WEB.pdf",
+    "PR12LLE | 7 Fontes": "https://cms.cm-loule.pt/upload_files/client_id_1/website_id_1/files/Turismo/percursos/2018/Folheto_Loul%C3%A9_PR12_7Fontes_WEB.pdf",
+    "PR13LLE | Serra e Montes": "https://cms.cm-loule.pt/upload_files/client_id_1/website_id_1/files/Turismo/percursos/2018/Folheto_Loul%C3%A9_PR13_SerraeMontes_WEB.pdf",
+    "PR15LLE | Entre o Barrocal e a Serra": "https://viaalgarviana.org/931/pr15-lle-%E2%80%93-entre-o-barrocal-e-a-serra-loule---1760-km"
+  },
+  "0809": {
+    "PR8MCQ | Pelos caminhos de Alferce": "https://jf-alferce.pt/?page_id=2543#:~:text=PR8%20MCQ%20-%20Pelos%20Caminhos%20de%20Alferce",
+    "PR9MCQ | Entre o Vale e o Castelo": "https://jf-alferce.pt/?page_id=2543#:~:text=PR9%20MCQ%20-%20Entre%20o%20Vale%20e%20o%20Castelo",
+    "PR3MCQ | Trilho da Fóia": "https://api.visitalgarve.pt/uploads/1/1/BrochurasPT/guia%20percursos%20pedestres%202019_PT_web.pdf#page=116",
+    "PR4MCQ | Trilho dos Moinhos": "https://api.visitalgarve.pt/uploads/1/1/BrochurasPT/guia%20percursos%20pedestres%202019_PT_web.pdf#page=120",
+    "PR5MCQ | Percurso Pedestre das Cascatas": "https://api.visitalgarve.pt/uploads/1/1/BrochurasPT/guia%20percursos%20pedestres%202019_PT_web.pdf#page=112",
+    "PR2MCQ | Caminho das Caldas - Picota": "https://viaalgarviana.org/526/pr2-mcq---caminho-das-caldas---picota-monchique---18-km",
+    "PR7MCQ | Percurso das Hortas": "https://viaalgarviana.org/pt/872/pr7-mcq---percurso-das-hortas-vegetable-garden-path--monchique---820-km"
+  },
+  "0811": {
+    "PR1PTM | A Rocha Delicada": "https://www.cm-portimao.pt/menus/servicos/ambiente/percursos-naturais/percurso-p1-a-rocha-delicada",
+    "PR2PTM | Ao Sabor da Maré": "https://www.cm-portimao.pt/menus/servicos/ambiente/percursos-naturais/percurso-p2-ao-sabor-da-mare",
+    "PR3PTM | Varandas sobre o Mar": "https://www.cm-portimao.pt/menus/servicos/ambiente/percursos-naturais/percurso-p3-varandas-sobre-o-mar"
+  },
+  "0812": {
+    "PR1SBA | Caminhos e encruzilhadas de ir à fonte": "https://api.visitalgarve.pt/uploads/1/1/BrochurasPT/guia%20percursos%20pedestres%202019_PT_web.pdf#page=102",
+    "PR3SBA | Barranco das Lajes": "https://api.visitalgarve.pt/uploads/1/1/BrochurasPT/guia%20percursos%20pedestres%202019_PT_web.pdf#page=148",
+    "PR2SBA | Entre vales, fontes e memórias da serra do Caldeirão": "https://www.visitsaobrasalportel.pt/pt/menu/1099/pr2--entre-vales-fontes-e-memorias-da-serra-do-caldeirao.aspx",
+    "PR4SBA | O Caminho da Escola": "https://www.visitsaobrasalportel.pt/pt/menu/1103/pr4-o-caminho-da-escola.aspx",
+    "PR5SBA | Trilho do Corotelo": "https://cms.cm-sbras.pt//upload_files/client_id_1/website_id_4/Turismo/percursos/pr5_corotelo/Planimetro_toten_Corotelo.pdf",
+    "PR6SBA | Percurso do Penedo Gordo": "https://cms.cm-sbras.pt//upload_files/client_id_1/website_id_4/Turismo/percursos/pr6_pgordo/Planimetro_toten_PenedoGordo_web.pdf"
+  },
+  "0813": {
+    "PR1SLV | Percurso Cultural de São Bartolomeu de Messines": "https://geoparquealgarvensis.pt/explorar-e-conhecer/rotas-e-percursos/item/558-pr1-slv-percurso-cultural-de-sao-bartolomeu-de-messines",
+    "PR3SLV | Vale Fuzeiros": "https://geoparquealgarvensis.pt/explorar-e-conhecer/rotas-e-percursos/item/559-pr3-slv-percurso-de-vale-fuzeiros",
+    "PR2SLV | Nos Passos do Património": "https://viaalgarviana.org/929/pr2-slv---nos-passos-do-patrimonio-silves--1630-km"
+  },
+  "0814": {
+    "PR1TVR | D.Quixote": "https://in-loco.pt/upload_folder/route/761fa46d-fe4a-4813-a601-adef996d048e/route_pt.pdf",
+    "PR2TVR | Fonte da Zorra": "https://in-loco.pt/upload_folder/route/cf220f1a-ad29-40d9-b433-0da0535135ad/route_pt.pdf",
+    "PR3TVR | Montes Serranos": "https://in-loco.pt/upload_folder/route/0ffccfe2-ea5f-4345-87e1-067c0d75ac42/route_pt.pdf",
+    "PR4TVR | Cerros de Sobro": "https://in-loco.pt/upload_folder/route/014b7865-82a7-4f7b-b38e-b2b74065ea51/route_pt.pdf",
+    "PR5TVR | Reserva": "https://in-loco.pt/upload_folder/route/92140a5e-dad1-4c84-ab71-a0af35e18dde/route_pt.pdf",
+    "PR6TVR | Malhanito": "https://in-loco.pt/upload_folder/route/0d171047-d16d-4b0c-b5d1-da42002ddd94/route_pt.pdf",
+    "PR7TVR | Vale das Hortas": "https://in-loco.pt/upload_folder/route/90a1d9a9-abc1-41bf-8cc1-a2084274a216/route_pt.pdf",
+    "PR8TVR | Masmorra": "https://in-loco.pt/upload_folder/route/d5bb8c8e-a2c6-4a54-b74e-c64051cfa9d9/route_pt.pdf",
+    "PR9TVR | Antas das Pedras Altas": "https://in-loco.pt/upload_folder/route/1d334e63-f92a-41d9-ab4d-13a833734320/route_pt.pdf",
+    "PR10TVR | Moinhos e Hortas": "https://in-loco.pt/upload_folder/route/66c6ecee-ef8b-4db0-8a82-6393f8ed8fcb/route_pt.pdf",
+    "PR11TVR | Telheiros do Barro": "https://in-loco.pt/upload_folder/route/fea2893b-3fb2-4249-8ff1-5c12000d9889/route_pt.pdf",
+    "PR12TVR | Curral da Pedra": "https://in-loco.pt/upload_folder/route/a174e38e-5dfe-4434-80ec-dc4fd99cabaf/route_pt.pdf",
+    "PR13TVR | Morenos": "https://in-loco.pt/upload_folder/route/ecaf4a01-b366-4c05-9668-ce37ee0b25e0/route_pt.pdf",
+    "PR14TVR | Fonte de Águas de Tábuas": "https://in-loco.pt/upload_folder/route/fb0af010-327e-42de-ac5c-3ddb4ed3ffef/route_pt.pdf",
+    "PR15TVR | Serra de Alcaria do Cume": "https://in-loco.pt/upload_folder/route/bd642a2f-8cb5-4fca-8ecb-1bc4802774c7/route_pt.pdf"
+  },
+  "0815": {
+    "PR4VBP | Pelas Encostas da Raposeira": "https://www.cm-viladobispo.pt/uploads/Turismo/O_que_Visitar/Roteiros_Ambientais_e_Culturais/PELASENCOSTASDARAPOSEIRAfolheto.pdf?file=4kqus9mGMcI7qxaknGdNaw",
+    "PR5VBP | Cordoama (curto)": "https://rotavicentina.com/walking/24-cordoama-10-km/",
+    "PR5.1VBP | Cordoama (longo)": "https://rotavicentina.com/walking/24-cordoama-155-km/"
+  },
+  "0816": {
+    "PR1VRS | Boavista": "https://baixoguadiana.com/pt/percursos/pr1-boa-vista-vrsa/",
+    "PR2VRS | Quintas de Cacela": "https://baixoguadiana.com/pt/percursos/pr2-quintas-de-cacela-vrsa/",
+    "PR3VRS | Cidade Pombalina": "https://baixoguadiana.com/pt/percursos/pr3-cidade-pombalina-vrsa/"
+  },
+  "0904": {
+    "PR1FCR | Da Albufeira de Santa Maria de Aguiar ao Santo André das Arribas": "https://www.walkingportugal.com/z_distritos_portugal/Guarda/Figueira_de_Castelo_Rodrigo/FCR_pr1_da_albufeira_de_santa_maria_de_aguiar_ao_santo_andre_das_arribas_folheto.pdf",
+    "PR2FCR | Trilho da Via Sacra": "https://aldeiashistoricasdeportugal.com/percurso/pr2-fcr-trilho-da-via-sacra/",
+    "PR3FCR | Trilho do Convento": "https://aldeiashistoricasdeportugal.com/percurso/pr3-fcr-trilho-do-convento/"
+  },
+  "0908": {
+    "PR1MTG | Rota do Poço do Inferno": "https://manteigastrilhosverdes.com/portfolio_page/poco-do-inferno/",
+    "PR2MTG | Rota do Javali": "https://manteigastrilhosverdes.com/portfolio_page/javali/"
+  },
+  "1016": {
+    "PR9PMS | Estrada Romana": "https://www.walkingportugal.com/z_distritos_portugal/Leiria/Porto_de_Mos/PMS_pr9_estrada_romana_mapa.pdf"
+  },
+  "1105": {
+    "PR1CSC | Rota das Quintas": "https://360.cascais.pt/sites/default/files/2025-11/PR%201%20CSC%20-%20Rota%20das%20Quintas_0.pdf",
+    "PR2CSC | Rota do Cabo Raso": "https://360.cascais.pt/sites/default/files/2025-11/PR%202%20CSC%20-%20Rota%20do%20Cabo%20Raso.pdf",
+    "PR3CSC | Rota das Aldeias": "https://360.cascais.pt/sites/default/files/2025-11/PR%203%20CSC%20-%20Rota%20das%20Aldeias.pdf",
+    "PR4CSC | Rota do Litoral do Guincho": "https://360.cascais.pt/sites/default/files/2025-11/PR%204%20CSC%20-%20Rota%20do%20Litoral%20Guincho.pdf",
+    "PR14CSC-SNT | Rota do Ocidente": "https://360.cascais.pt/sites/default/files/2025-11/PR14.pdf",
+    "PR14-1CSC-SNT | Rota do Ocidente Etapa 1": "https://360.cascais.pt/sites/default/files/2025-11/PR14.pdf",
+    "PR14-2CSC-SNT | Rota do Ocidente Etapa 2": "https://360.cascais.pt/sites/default/files/2025-11/PR14.pdf",
+    "PR14-3CSC-SNT | Rota do Ocidente Etapa 3": "https://360.cascais.pt/sites/default/files/2025-11/PR14.pdf"
+  },
+  "1208": {
+    "PR1FTR | A Descoberta da Ribeira Grande": "https://www.cm-marvao.pt/wp-content/uploads/2022/08/Pr6-PT.pdf#page=24"
+  },
+  "1301": {
+    "PR1AMT | Rota do Marancinho": "https://rotadoromanico.com/pt/experiencias/o-que-ver-e-fazer/rota-do-marancinho-pr1/",
+    "PR2AMT | Rota de São Bento": "https://www.cm-amarante.pt/wp-content/uploads/2025/05/CARTA-DESPORTIVA-CMA.pdf#page=98",
+    "PR3AMT | Trilho dos Caminhos de Água": "https://visitbaiao.pt/pt/pr5-trilho-dos-caminhos-agua/",
+    "PR4BAO-MCN-AMT | Trilho dos Dólmens": "https://aboboreira.douroetamega.pt/rotas-e-percursos/percurso/trilho-dos-dolmens",
+    "PR5 | Trilho das 5 Aldeias e da Água": "https://aboboreira.douroetamega.pt/rotas-e-percursos/percurso/trilho-das-5-aldeias-e-da-agua"
+  },
+  "1302": {
+    "PR1 | Trilho das Florestas Naturais": "https://aboboreira.douroetamega.pt/rotas-e-percursos/percurso/trilho-das-florestas-naturais",
+    "PR3AMT | Trilho dos Caminhos de Água": "https://visitbaiao.pt/pt/pr5-trilho-dos-caminhos-agua/",
+    "PR4BAO-MCN-AMT | Trilho dos Dólmens": "https://aboboreira.douroetamega.pt/rotas-e-percursos/percurso/trilho-dos-dolmens",
+    "PR5AMT-BAO | Trilho das 5 Aldeias e da Água": "https://aboboreira.douroetamega.pt/rotas-e-percursos/percurso/trilho-das-5-aldeias-e-da-agua"
+  },
+  "1304": {
+    "PR3GDM | Trilho de Belói": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=6"
+  },
+  "1307": {
+    "PR1MCN | Pedras Moinhos e Aromas de Santiago": "https://www.cm-marco-canaveses.pt/download/294/o-que-fazer/4191/pr1-pedras-moinhos-e-aromas-de-santiago.pdf",
+    "PR2MCN | Dois Rios, Dois Mosteiros": "https://www.cm-marco-canaveses.pt/download/294/o-que-fazer/4188/pr2-dois-rios-dois-mosteiros.pdf",
+    "PR3MCN | Caminho do Rio": "https://www.cm-marco-canaveses.pt/download/294/o-que-fazer/4196/pr3-caminho-do-rio.pdf",
+    "PR4BAO-MCN-AMT | Trilho dos Dólmens": "https://aboboreira.douroetamega.pt/rotas-e-percursos/percurso/trilho-dos-dolmens",
+    "PR5MCN | Caminhos de Canaveses": "https://www.cm-marco-canaveses.pt/download/294/o-que-fazer/4197/pr5-caminhos-de-canaveses.pdf",
+    "PR6MCN | Caminhos de Tongóbriga": "https://www.cm-marco-canaveses.pt/download/294/o-que-fazer/4198/pr6-caminhos-de-tongobriga.jpg",
+    "PR7MCN | Aldeias e Margens do Rio Ovelha": "https://www.cm-marco-canaveses.pt/download/294/o-que-fazer/5652/pr7-aldeias-e-margens-do-rio-ovelha.pdf",
+    "PR8MCN | Trilhos de Portocarreiro": "https://www.cm-marco-canaveses.pt/download/330/revista-municipal/11880/o-meu-marco-revista-municipal-do-marco-de-canaveses-n-o10-dez-2021.pdf#page=21",
+    "PR9MCN | Caminhos do Zé do Telhado": "https://www.cm-marco-canaveses.pt/download/294/o-que-fazer/10977/pr9-caminhos-do-ze-do-telhado.pdf"
+  },
+  "1313": {
+    "PR1PVZ | Ecomuseu de São Pedro de Rates": "https://www.cm-pvarzim.pt/content/uploads/2019/07/18-ecomuseu-rates-desdobravel.pdf"
+  },
+  "1314": {
+    "PR1STS | Histórico Pré-Industrial": "https://www.cm-stirso.pt/conhecer/planear-experiencias/diversao-bem-estar/rede-percursos-pedestres/pr-1-sts-historico-pre-industrial",
+    "PR5STS | Moinhos do Fojo": "https://www.cm-stirso.pt/conhecer/planear-experiencias/diversao-bem-estar/rede-percursos-pedestres/pr-5-sts-moinhos-do-fojo"
+  },
+  "1315": {
+    "PR4VLG | Porto à Vista": "https://porto.purpleprofile.pt/wp-content/uploads/2025/01/VLG_DESD_PR-04_LR.pdf"
+  },
+  "1413": {
+    "PR4MAC | Rota da Ortigal Sul": "https://www.rotasdemacao.pt/documents/99/Folheto_PR4-ORTIGA_SUL_Out_2020-F_1.pdf"
+  },
+  "1416": {
+    "PR2STR | Do planalto de Santarém ao Rio Tejo": "https://www.visitesantarem.pt/roteiros-e-percursos-pedestres/#1650550746059-cf77a265-083d52c2-f62e"
+  },
+  "1509": {
+    "PR2STC | Santiago Histórico": "https://rotavicentina.com/walking/1-santiago-historico/",
+    "PR3STC | Cercal do Alentejo": "https://rotavicentina.com/walking/4-cercal-do-alentejo/",
+    "PR4STC | Arrozais de Campilhas (curto)": "https://rotavicentina.com/walking/3-arrozais-de-campilhas-8-km/",
+    "PR4STC | Arrozais de Campilhas (longo)": "https://rotavicentina.com/walking/3-arrozais-de-campilhas-13-km/"
+  },
+  "1513": {
+    "PR1SNS | Praia do Sissal": "https://rotavicentina.com/walking/2-praia-do-sissal/"
+  },
+  "1601": {
+    "PR4 AVV | Trilho Interpretativo do Mezio": "https://trilhos.arcosdevaldevez.pt/percursos-pedestres/percurso/pr-4-trilho-interpretativo-do-mezio",
+    "PR17 AVV | Trilho da Peneda": "https://trilhos.arcosdevaldevez.pt/percursos-pedestres/percurso/pr-17-trilho-da-peneda"
+  },
+  "1603": {
+    "PR1 MLG | Lamas de Mouro - Cevide": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_1.pdf",
+    "PR2 MLG | Castro Laboreiro - Lamas de Mouro": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_2.pdf",
+    "PR3 MLG | Trilho Castrejo": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_3.pdf",
+    "PR4 MLG | Trilho Interpretativo de Castro Laboreiro": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_4.pdf",
+    "PR5 MLG | Megalitismo": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_5.pdf",
+    "PR6 MLG | Rio Laboreiro": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_6.pdf",
+    "PR7 MLG | Inverneiras": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_7.pdf",
+    "PR8 MLG | Lamas de Mouro - Dorna": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_8.pdf",
+    "PR9 MLG | Interpretativo de Lamas de Mouro": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_9.pdf",
+    "PR10 MLG | Lamas de Mouro - Parada do Monte": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_10.pdf",
+    "PR11 MLG | Rio Mouro": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_11.pdf",
+    "PR12 MLG | Brandeiro": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_12.pdf",
+    "PR13 MLG | Vale Glaciar do Vez": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_13.pdf",
+    "PR14 MLG | Aveleira": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_14.pdf",
+    "PR15 MLG | Curro da Velha": "https://discovermelgaco.pt/wp-content/uploads/2024/08/Trilho_15.pdf"
+  },
+  "1606": {
+    "PR6 PTB | Trilho de Germil": "https://www.cmpb.pt/cmpontedabarca/uploads/writer_file/document/646/cmpb_germil_2017.pdf"
+  },
+  "1705": {
+    "PR1MDB | Caminhos da Senhora da Graça": "https://visit.mondimdebasto.pt/images/stories/02_turismo/percursos/PR1_PR2_MDB.pdf",
+    "PR2MDB | Levada de Piscaredo": "https://visit.mondimdebasto.pt/images/stories/02_turismo/percursos/PR2-LEVADA-PISCAREDO-PT.pdf",
+    "PR3MDB | Fisgas de Ermelo": "https://visit.mondimdebasto.pt/images/stories/02_turismo/percursos/folheto_PR3_Fisgas_Ermelo.pdf",
+    "PR8MDB | Caminho do Porto Velho": "https://visit.mondimdebasto.pt/images/stories/02_turismo/percursos/PR8_CAMINHO_PORTO_VELHO.pdf",
+    "PR9VRL-MDB | Percurso Pedestre do Alvão Barragens - Barreiro - Lamas de Olo": "https://www.cm-vilareal.pt/images/percursos/PR9VRL_Painel_ICNF_compressed-PT.pdf",
+    "PR10CIMA | Nossa Senhora da Graça (Monte Farinha)": "https://www.retocima.es/por10.htm"
+  },
+  "1706": {
+    "PR1MTR | Trilho do Leiranco": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Montalegre/MTR_pr1_trilho_do_leiranco_folheto.pdf",
+    "PR2MTR | Trilho do Ourigo": "https://altotamega.com/wp-content/uploads/trilho_do_ourigo.pdf",
+    "PR3MTR | Trilho da Serra da Vila": "https://altotamega.com/wp-content/uploads/trilho_serra_da_vila.pdf",
+    "PR4MTR | Trilho do Rio": "https://altotamega.com/wp-content/uploads/trilho_do_rio.pdf",
+    "PR5MTR | Trilho do Rabagão": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Montalegre/MTR_pr5_trilho_do_rabagao_folheto.pdf",
+    "PR6MTR | Rota do Contrabando - Trilho de Tourém": "https://altotamega.com/wp-content/uploads/trilho_do_contrabando_de_tourem.pdf"
+  },
+  "1709": {
+    "PR1RPN | Caminho do Abade": "https://visitribeiradepena.pt/wp-content/uploads/2026/07/PR1-Caminho-do-Abade.pdf",
+    "PR2RPN | Levada de Santo Aleixo": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Ribeira_de_Pena/RPN_pr1_Caminho_do_Abade_pr2_Levada_de_Santo_Aleixo_folheto.pdf"
+  },
+  "1711": {
+    "PR1SMP | Trilho do Corgo": "https://www.cm-smpenaguiao.pt/visitar/trilho-do-corgo-alvacoes-do-corgo/",
+    "PR2SMP | Trilho do Céu e da Terra": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Santa_Marta_de_Penaguiao/SMP_pr2_trilho_do_ceu_e_da_terra_folheto.pdf",
+    "PR3SMP | Trilho do Aguilhão": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Santa_Marta_de_Penaguiao/SMP_pr3_trilho_do_aguilhao_folheto.pdf",
+    "PR4SMP | Trilho das Belas Vistas": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Santa_Marta_de_Penaguiao/SMP_pr4_trilho_das_belas_vistas_folheto.pdf",
+    "PR5SMP | Trilho da Senhora da Serra": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Santa_Marta_de_Penaguiao/SMP_pr5_trilho_da_senhora_da_serra_folheto.pdf",
+    "PR6SMP | Trilho das Portas da Vila": "https://www.cm-smpenaguiao.pt/pr6/"
+  },
+  "1713": {
+    "PR1VPA | Trilho de Soutelo": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr1_trilho_de_soutelo_folheto.pdf",
+    "PR2VPA | Trilho do Castelo": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr2_trilho_do_castelo_folheto.pdf",
+    "PR3VPA | Trilho da Senhora da Conceição": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr3_trilho_da_sra_da_conceicao_folheto.pdf",
+    "PR4VPA | Trilho do Alvão": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr4_trilho_do_alvao_folheto.pdf",
+    "PR5VPA | Trilho da Vreia": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr5_trilho_da_vreia_folheto.pdf",
+    "PR6VPA | Trilho de Tresminas": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr6_trilho_de_tresminas_folheto.pdf",
+    "PR7VPA | Trilho de Cubas": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr7_trilho_de_cubas_folheto.pdf",
+    "PR8VPA | Trilho do Vale do Corgo": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr8_trilho_do_vale_do_corgo_folheto.pdf",
+    "PR9VPA | Trilho da Cabugeira": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr9_trilho_da_cabugueira_folheto.pdf",
+    "PR10VPA | Trilho da Vreia de Bornes": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr10_trilho_da_vreia_de_bornes_folheto.pdf",
+    "PR11VPA | Trilho Entre-Tinhelas": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr11_trilho_entre_tinhelas_folheto.pdf",
+    "PR12VPA | Trilho da Regatinha": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr12_trilho_da_regatinha_folheto.pdf",
+    "PR13VPA | Trilho de Jales": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr13_trilho_de_jales_folheto.pdf",
+    "PR14VPA | Trilho do Pontido": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Pouca_de_Aguiar/VPA_pr14_trilho_do_pontido_folheto.pdf"
+  },
+  "1714": {
+    "PR2VRL | Percurso Pedestre do Corgo Norte": "https://www.cm-vilareal.pt/images/percursos/PR2VRL_Painel_compressed-PT.pdf",
+    "PR3VRL | Percurso Pedestre do Douro Vinhateiro I": "https://www.cm-vilareal.pt/images/percursos/PR3VRL_Painel_compressed-PT.pdf",
+    "PR6VRL | Percurso Pedestre das Florestas do Marão": "https://www.cm-vilareal.pt/images/percursos/PR6VRL_Painel_compressed-PT.pdf",
+    "PR7VRL | Percurso Pedestre do Carvalhal de Gontães": "https://www.cm-vilareal.pt/images/percursos/PR7VRL_Painel_compressed-PT.pdf",
+    "PR8VRL | Percurso Pedestre do Mineiro": "https://www.cm-vilareal.pt/images/percursos/PR8VRL_Painel_compressed-PT.pdf",
+    "PR9VRL-MDB | Percurso Pedestre do Alvão Barragens - Barreiro - Lamas de Olo": "https://www.cm-vilareal.pt/images/percursos/PR9VRL_Painel_ICNF_compressed-PT.pdf",
+    "PR10VRL | Percurso Pedestre do Fojo do Lobo": "https://www.cm-vilareal.pt/images/percursos/PR10VRL_Painel_compressed-PT.pdf",
+    "Ex PR1VRL | Circuito das Três Aldeias": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Real/VRL_pr_roteiro_percurso_pedestres_livro.pdf#page=18",
+    "Ex PR2VRL | Circuito de Constantim": "https://www.walkingportugal.com/z_distritos_portugal/Vila_Real/Vila_Real/VRL_pr_roteiro_percurso_pedestres_livro.pdf#page=24",
+    "PR11-1CIMA | Barragem do Alvão - Vertente Vila Real": "https://www.retocima.es/por11.htm#:~:text=vertiente%20%3A%20VILA%20REAL",
+    "PR11-2CIMA | Barragem do Alvão - Vertente Ponte da Petisqueira": "https://www.retocima.es/por11.htm#:~:text=vertiente%20%3A%20PONTE%20DA%20PETISQUEIRA"
+  },
+  "1816": {
+    "PR1SPS | Rota de Manhouce": "https://www.visitviseudaolafoes.pt/listagem/rota-de-manhouce/",
+    "PR2SPS | Rota das Bétulas": "https://www.visitviseudaolafoes.pt/listagem/rota-das-betulas/",
+    "PR3SPS | Rota da Cárcoda": "https://www.visitviseudaolafoes.pt/listagem/rota-da-carcoda/",
+    "PR4SPS | Rota da Cabra e do Lobo": "https://www.visitviseudaolafoes.pt/listagem/rota-da-cabra-e-do-lobo/",
+    "PR7SPS | Rota de S. João de Jerusalém": "https://www.cm-spsul.pt/cmsaopedrodosul/uploads/writer_file/document/833/desdobravel__pr7___rota_de_s__joao_de_jerusalem.pdf",
+    "PR8SPS | Rota da Laranja": "https://www.cm-spsul.pt/cmsaopedrodosul/uploads/writer_file/document/835/desdobravel__pr8___rota_da_laranja.pdf",
+    "PR10SPS | Rota N.ª Sr.ª das Colmeias": "https://www.cm-spsul.pt/cmsaopedrodosul/uploads/writer_file/document/837/desdobravel__pr10___rota_na_sra_das_colmeias.pdf",
+    "PR11SPS | Rota do Castro do Banho": "https://www.visitviseudaolafoes.pt/listagem/rota-do-castro-do-banho/",
+    "PR12SPS-VZL | Rota do Vouga": "https://www.visitviseudaolafoes.pt/listagem/rota-do-vouga/"
+  }
+}

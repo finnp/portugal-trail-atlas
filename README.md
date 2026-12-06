@@ -10,6 +10,8 @@ Trail listings are adapted from [OpenStreetMap Wiki contributors](https://wiki.o
 
 The municipality detail panel links to verified council, tourism or local park guides where available. The URLs are keyed by CAOP municipality code in `scripts/municipal-guides.json` and travel with the offline snapshot.
 
+Trail names link to official route descriptions or published trail leaflets where available. The OSM button opens the trail’s OpenStreetMap relation. The importer matches links in `scripts/official-trails.json` by municipality, route code and trail name so variants can have their own destinations.
+
 ## Refresh the snapshot
 
 Use Python 3.11 or newer. From this folder, run the following in a virtual environment.

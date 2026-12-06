@@ -85,9 +85,14 @@ select{appearance:none;border:0;background:transparent url("data:image/svg+xml,%
 .detail-meta{color:#4b604f;margin:6px 0 0;font-size:.93rem}
 .detail-list{margin:0;padding:5px 25px 18px;list-style:none}
 .trail-row{border-bottom:1px solid var(--line);padding:14px 0 12px}
+.trail-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.osm-link{display:inline-flex;align-items:center;gap:4px;min-height:26px;padding:0 4px;color:#456244;font-size:.73rem;font-weight:650;text-decoration:none}
+.osm-link svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.osm-link:hover,.osm-link:focus-visible{text-decoration:underline}
 .trail-code{display:inline-block;font-size:.73rem;font-weight:740;letter-spacing:.045em;color:#456244;background:#e8eedf;padding:2px 7px;border-radius:3px}
 .trail-name{display:block;color:var(--ink);font-weight:600;margin:5px 0 2px;text-decoration:none}
-a.trail-name:hover{text-decoration:underline;text-underline-offset:3px}
+a.trail-name{width:fit-content;text-decoration:underline;text-decoration-color:#9bb19b;text-underline-offset:3px}
+a.trail-name:hover,a.trail-name:focus-visible{text-decoration-color:currentColor}
 .trail-meta{font-size:.81rem;color:#5a695b}
 .inactive{margin:0 25px 22px;border-top:1px solid var(--line)}
 .inactive summary{cursor:pointer;font-size:.88rem;color:#6b4c37;padding:12px 0}
