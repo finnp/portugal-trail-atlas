@@ -102,6 +102,11 @@ a.osm-indicator:hover,a.osm-indicator:focus-visible{background:#edf1e8;border-ra
 a.trail-name{width:fit-content;text-decoration:underline;text-decoration-color:#9bb19b;text-underline-offset:3px}
 a.trail-name:hover,a.trail-name:focus-visible{text-decoration-color:currentColor}
 .trail-meta{font-size:.81rem;color:#5a695b}
+.guide-facts{display:flex;flex-wrap:wrap;gap:2px 14px;margin:4px 0 0;font-size:.85rem}
+.guide-facts div{display:flex;align-items:baseline;gap:5px}
+.guide-facts dt{color:#5a695b}
+.guide-facts dd{margin:0;font-weight:600}
+.guide-facts a{color:inherit;text-underline-offset:3px}
 .inactive{margin:0 25px 22px;border-top:1px solid var(--line)}
 .inactive summary{cursor:pointer;font-size:.88rem;color:#6b4c37;padding:12px 0}
 .inactive .detail-list{padding:0}

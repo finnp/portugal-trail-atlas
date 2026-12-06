@@ -175,16 +175,23 @@ def build(cache):
     guides = json.loads((ROOT / 'scripts' / 'municipal-guides.json').read_text())
     municipal_trails = json.loads((ROOT / 'scripts' / 'municipal-trails.json').read_text())
     official_trails = json.loads((ROOT / 'scripts' / 'official-trails.json').read_text())
+    guide_details = json.loads((ROOT / 'scripts' / 'trail-details.json').read_text())
     for feature in features:
         place = feature['properties']
         merge_municipal_trails(place['trails'], municipal_trails.get(place['id'], []))
         if place['id'] in guides:
             place['guide'] = guides[place['id']]
         links = official_trails.get(place['id'], {})
+        details = guide_details.get(place['id'], {})
         for trail in place['trails']:
             key = f"{trail['code']} | {trail['name']}"
             if key in links:
                 trail['officialUrl'] = links[key]
+            if key in details:
+                record = details[key]
+                # Use the itinerary described by the timing source when it differs from the wiki.
+                trail.update(record.get('itinerary', {}))
+                trail['guideDetails'] = {k: v for k, v in record.items() if k != 'itinerary'}
     countries = json.loads(download(NE,cache/'europe.json').read_text())['features']
     land = [rounded(shape(x['geometry']).intersection(box(-19,25,5,49)).simplify(.008)) for x in countries if x['properties']['ADMIN'] in ('Spain','Morocco','France','Algeria')]
     data = dict(date=datetime.now(ZoneInfo('Europe/Lisbon')).date().isoformat(),wiki=revision,land=land,features=features)

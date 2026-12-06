@@ -239,6 +239,28 @@ function osmIndicator(trail) {
   return indicator;
 }
 
+function guideDetails(details,officialUrl) {
+  const list=el('dl','guide-facts');
+  for (const [label,value,source] of [
+    ['Walking time',details.duration,details.source],
+    ['Difficulty',details.difficulty,details.difficultySource || details.source]
+  ]) {
+    if (!value) continue;
+    const item=el('div');
+    const description=el('dd');
+    if (source && source!==officialUrl) {
+      const link=el('a',null,value);
+      link.href=source;link.target='_blank';link.rel='noopener';
+      description.append(link);
+    } else {
+      description.textContent=value;
+    }
+    item.append(el('dt',null,label),description);
+    list.append(item);
+  }
+  return list;
+}
+
 function trailList(trails) {
   const list=el('ul','detail-list');
   for (const t of [...trails].sort((a,b)=>byName(a.code,b.code)||byName(a.name,b.name))) {
@@ -256,6 +278,7 @@ function trailList(trails) {
     if (t.form) facts.push(t.form);
     if (t.status==='closed') facts.push('Flagged unavailable');
     if (facts.length) row.append(el('span','trail-meta',facts.join(' · ')));
+    if (t.guideDetails) row.append(guideDetails(t.guideDetails,t.officialUrl));
     list.append(row);
   }
   return list;

@@ -1,0 +1,242 @@
+{
+  "0101": {
+    "PR1AGD | Da Pateira ao Águeda": {
+      "duration": "4 h",
+      "difficulty": "Low to moderate",
+      "source": "https://www.cm-agueda.pt/visite/turismo/turismo-de-natureza/percursos-pedestres-de-agueda/galeria"
+    },
+    "PR2AGD | Trilho das Levadas": {
+      "duration": "2 h 30 min",
+      "difficulty": "Low",
+      "source": "https://www.cm-agueda.pt/visite/turismo/turismo-de-natureza/percursos-pedestres-de-agueda/galeria-62"
+    }
+  },
+  "0102": {
+    "PR1 ALB | Trilho do Linho": {
+      "duration": "1 h",
+      "difficulty": "Easy",
+      "source": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7276/trilho_do_linho__1_.pdf"
+    },
+    "PR2 ALB | Trilho dos Três Rios": {
+      "duration": "4 h 50 min",
+      "difficulty": "Difficult",
+      "source": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7277/trilho_dos_tres_rios.pdf"
+    },
+    "PR3 ALB | Trilho das Cegonhas": {
+      "duration": "5 h",
+      "difficulty": "Easy",
+      "source": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7278/pr3.pdf"
+    },
+    "PR4 ALB | Trilho da Pateira de Frossos": {
+      "duration": "2 h",
+      "difficulty": "Easy",
+      "source": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7279/pr4_trilho_da_pateira_de_frossos.pdf"
+    },
+    "PR6 ALB | Trilho do Porto de Riba": {
+      "duration": "30 min",
+      "difficulty": "Easy",
+      "source": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7281/vf_pr6_trilho_porto_riba_12.pdf"
+    }
+  },
+  "0104": {
+    "PR1ARC | Caminhos de Montemuro": {
+      "duration": "5 h",
+      "difficulty": "Moderate to high",
+      "source": "https://aroucageopark.pt/percursos/caminhos-de-montemuro/"
+    },
+    "PR2ARC | Caminhos do Vale do Urtigosa": {
+      "duration": "4 h",
+      "difficulty": "Low to moderate",
+      "source": "https://aroucageopark.pt/percursos/caminhos-do-vale-do-urtigosa/"
+    },
+    "PR3ARC | Caminhos do Sol Nascente": {
+      "duration": "4 h",
+      "difficulty": "Moderate to high",
+      "source": "https://aroucageopark.pt/percursos/caminhos-do-sol-nascente/"
+    },
+    "PR4ARC | Cercanias da Freita": {
+      "duration": "4 h",
+      "difficulty": "Moderate to high",
+      "source": "https://aroucageopark.pt/percursos/cercanias-da-freita/"
+    },
+    "PR7ARC | Nas Escarpas da Mizarela": {
+      "duration": "3 h 30 min",
+      "difficulty": "Moderate to high",
+      "source": "https://aroucageopark.pt/percursos/nas-escarpas-da-mizarela/"
+    },
+    "PR8ARC | Rota do Ouro Negro": {
+      "duration": "2 h 30 min one way · 5 h return",
+      "difficulty": "Low to moderate",
+      "source": "https://docs.montanhasmagicas.pt/Archive/Guias/Guia_Turistico-Montanhas_M%C3%A1gicas-WEB.pdf#page=29",
+      "difficultySource": "https://aroucageopark.pt/percursos/rota-do-ouro-negro/",
+      "itinerary": {
+        "form": "Linear"
+      }
+    },
+    "PR11ARC | Trilho das Levadas": {
+      "duration": "4 h",
+      "difficulty": "Moderate to high",
+      "source": "https://aroucageopark.pt/percursos/trilho-das-levadas/",
+      "itinerary": {
+        "distance": "12"
+      }
+    },
+    "PR15ARC | Viagem à Pré-História": {
+      "duration": "5 h",
+      "difficulty": "Moderate to high",
+      "source": "https://aroucageopark.pt/percursos/viagem-a-pre-historia/"
+    }
+  },
+  "0108": {
+    "PR1 ETR | Percurso de Salreu": {
+      "duration": "2 h 30 min",
+      "difficulty": "Easy",
+      "source": "https://www.bioria.com/percurso_salreu"
+    },
+    "PR4 ETR | Percurso do Rio Antuã": {
+      "duration": "2 h",
+      "difficulty": "Easy",
+      "source": "https://www.bioria.com/percurso_antua"
+    },
+    "PR8 ETR | Percurso de Fermelã": {
+      "duration": "3 h",
+      "difficulty": "Easy",
+      "source": "https://www.bioria.com/percurso_fermela"
+    }
+  },
+  "0113": {
+    "PR1 OAZ | Percurso dos Espigueiros": {
+      "difficulty": "Low",
+      "source": "https://www.cm-oaz.pt/turismo.356/o_que_fazer.510/rotas_e_percursos.521/rotas.875/.a6271.html"
+    },
+    "PR3 OAZ | Rota do Rey": {
+      "duration": "2 h",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-oaz.pt/turismo.356/o_que_fazer.510/rotas_e_percursos.521/rotas.875/rota_do_rey.a4231.html"
+    }
+  },
+  "0115": {
+    "PR1 OVR | Trilho da Floresta": {
+      "duration": "2 h 30 min",
+      "difficulty": "Easy",
+      "source": "https://www.walkingportugal.com/z_distritos_portugal/Aveiro/Ovar/OVR_pr1_trilho_da_floresta_folheto.pdf"
+    }
+  },
+  "0117": {
+    "PR1 SVV | Caminhos de São Tiago": {
+      "duration": "4 h",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/127/caminhos_de_s._tiago_-_1.pdf"
+    },
+    "PR2 SVV | Cabreia e Minas do Braçal": {
+      "duration": "2–4 h",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/1879/pr2_frente.pdf"
+    },
+    "PR3 SVV | Rota das Laranjeiras": {
+      "duration": "3 h",
+      "difficulty": "Low",
+      "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/129/rota_laranjeiras_pag.1.pdf"
+    },
+    "PR4 SVV | Encosta do Castêlo": {
+      "duration": "3 h",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/138/informaes.pdf"
+    },
+    "PR5 SVV | Rota do Megalítico": {
+      "duration": "3 h",
+      "difficulty": "Low",
+      "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/132/rotamegalitico_1.pdf"
+    },
+    "PR6 SVV | Trilho dos Amiais": {
+      "duration": "2 h",
+      "difficulty": "Low to moderate",
+      "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/140/pr6informaes.pdf"
+    },
+    "PR7 SVV | Trilho da Agualva": {
+      "duration": "4 h",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/414/pr_agualva.pdf"
+    },
+    "PR8 SVV | Trilho da Pedra Moura": {
+      "duration": "3 h",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/144/pr8informao.pdf"
+    },
+    "PR9 SVV | Trilho dos Moinhos": {
+      "duration": "3 h",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/146/pr9informao.pdf"
+    }
+  },
+  "1304": {
+    "PR3GDM | Trilho de Belói": {
+      "duration": "2 h",
+      "difficulty": "Moderate",
+      "source": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=6"
+    },
+    "PR4 GDM | Trilho das Minas de Antimónio e Ouro": {
+      "duration": "3 h 30 min",
+      "difficulty": "Moderate",
+      "source": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=8"
+    },
+    "PR5 GDM-PRD | Trilho do Castiçal": {
+      "duration": "3 h 30 min",
+      "difficulty": "Difficult",
+      "source": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=10"
+    },
+    "PR7 GDM-PRD | Trilho da Carqueja": {
+      "duration": "3 h 30 min",
+      "difficulty": "Difficult",
+      "source": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=12"
+    }
+  },
+  "1816": {
+    "PR1SPS | Rota de Manhouce": {
+      "duration": "4 h 45 min",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-spsul.pt/cmsaopedrodosul/uploads/writer_file/document/825/desdobravel_pr1___rota_de_manhouce.pdf"
+    },
+    "PR2SPS | Rota das Bétulas": {
+      "duration": "3 h 30 min",
+      "difficulty": "Moderate",
+      "source": "https://www.visitviseudaolafoes.pt/listagem/rota-das-betulas/",
+      "difficultySource": "https://www.cm-spsul.pt/cmsaopedrodosul/uploads/writer_file/document/828/desdobravel__pr2___rota_das_betulas.pdf"
+    },
+    "PR3SPS | Rota da Cárcoda": {
+      "duration": "4 h",
+      "difficulty": "Low to moderate",
+      "source": "https://docs.montanhasmagicas.pt/Archive/2019/02-Fev/MapasIlustrados/Mapa_SaoPedroSul_PT_Low.pdf#page=2"
+    },
+    "PR4SPS | Rota da Cabra e do Lobo": {
+      "duration": "5 h 10 min",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-spsul.pt/cmsaopedrodosul/uploads/writer_file/document/831/desdobravel__pr4___rota_da_cabra_e_do_lobo.pdf"
+    },
+    "PR7SPS | Rota de S. João de Jerusalém": {
+      "duration": "3 h 30 min",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-spsul.pt/cmsaopedrodosul/uploads/writer_file/document/833/desdobravel__pr7___rota_de_s__joao_de_jerusalem.pdf"
+    },
+    "PR8SPS | Rota da Laranja": {
+      "duration": "4 h 30 min",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-spsul.pt/cmsaopedrodosul/uploads/writer_file/document/835/desdobravel__pr8___rota_da_laranja.pdf"
+    },
+    "PR10SPS | Rota N.ª Sr.ª das Colmeias": {
+      "duration": "3 h 30 min",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-spsul.pt/cmsaopedrodosul/uploads/writer_file/document/837/desdobravel__pr10___rota_na_sra_das_colmeias.pdf"
+    },
+    "PR11SPS | Rota do Castro do Banho": {
+      "duration": "4 h 45 min",
+      "difficulty": "Moderate",
+      "source": "https://www.cm-spsul.pt/cmsaopedrodosul/uploads/writer_file/document/839/desdobravel__pr11___rota_do_castro_do_banho.pdf"
+    },
+    "PR12SPS-VZL | Rota do Vouga": {
+      "duration": "2 h 50 min",
+      "difficulty": "Easy",
+      "source": "https://www.cm-spsul.pt/cmsaopedrodosul/uploads/writer_file/document/848/desdobravel__pr12___rota_do_vouga.pdf"
+    }
+  }
+}

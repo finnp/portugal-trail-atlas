@@ -18,6 +18,9 @@ The municipality detail panel links to verified council, tourism or local park g
 
 Trail names link to official route descriptions or published trail leaflets where available. The OSM button opens the trail’s OpenStreetMap relation. The importer matches links in `scripts/official-trails.json` by municipality, route code and trail name so variants can have their own destinations.
 
+Optional walking times and difficulty ratings are stored with their source URLs in `scripts/trail-details.json`, using the same municipality, code and name keys. Each field appears independently when the official guide supplies it. Difficulty labels follow the publisher’s scale.
+Where the guide describes a different distance or route shape, the record can specify that itinerary so the displayed estimate and route agree.
+
 ## Refresh the snapshot
 
 Use Python 3.11 or newer. From this folder, run the following in a virtual environment.
