@@ -4,7 +4,7 @@ An interactive atlas of mainland Portugal’s PR and PRC walking routes, drawn f
 
 ## Data
 
-The 278 municipal polygons are drawn from DGT’s CAOP 2025. Trail counts exclude former routes and those flagged as unavailable. Shared entries count once in the mainland total and once in each municipality that lists them. The 0–4 mapping scores reproduce the wiki’s mapping status. A question mark means no score is recorded. An X reproduces the wiki’s unavailable-route symbol.
+The 278 municipal polygons are drawn from DGT’s CAOP 2025. Trail counts exclude former routes and those flagged as unavailable. Shared entries count once in the mainland total and once in each municipality that lists them. The face beside OSM represents the wiki’s mapping score from 1/4 to 4/4. Unrated, 0/4 and unavailable (X) entries show a question mark. The indicator’s tooltip and accessible label give the exact status.
 
 Gondomar’s additional routes and variants are stored in `scripts/municipal-trails.json`. The importer matches them against wiki entries by OSM relation or normalized code and name, preserving wiki ratings and closure flags. Sources include the [municipal directory](https://visitgondomar.cm-gondomar.pt/ver-e-fazer/explorar-a-natureza-e-as-serras/) and the [municipal walking guide](https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf).
 

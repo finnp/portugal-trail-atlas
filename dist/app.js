@@ -203,26 +203,40 @@ circularOnly.onchange=()=>{
 renderDirectory();
 
 const wikiRatings={
-  '0':'No route relation recorded',
-  '1':'A relation exists, but most of the route still needs mapping',
-  '2':'Significant sections still need mapping',
-  '3':'One mapper reports the route complete, possibly with minor gaps',
-  '4':'Two mappers have verified the route as complete',
-  'X':'The wiki flags this route as abandoned, discontinued or closed indefinitely',
-  '?':'No mapping rating available'
+  '1':{face:'🙁',description:'Most of the route still needs mapping'},
+  '2':{face:'😐',description:'Significant sections still need mapping'},
+  '3':{face:'🙂',description:'One mapper reports completion, possibly with minor gaps'},
+  '4':{face:'😄',description:'Two mappers have verified completion'}
 };
-function mappingBadge(trail) {
-  const score=trail.wikiRating ?? '?';
-  const numeric=/^[0-4]$/.test(score);
-  const value=numeric ? score+'/4' : score;
-  const badge=el('span','mapping-badge');
-  const glyph=el('span','mapping-glyph',numeric ? '' : score);
-  if (numeric) glyph.style.setProperty('--mapped',(Number(score)*25)+'%');
-  badge.append(glyph,document.createTextNode(numeric ? 'Wiki '+value : 'Wiki'));
-  badge.title='OSM Wiki mapping status ('+value+') — '+wikiRatings[score];
-  badge.setAttribute('role','img');
-  badge.setAttribute('aria-label',badge.title);
-  return badge;
+for (const [score,rating] of Object.entries(wikiRatings)) {
+  const item=el('li');
+  const face=el('span','rating-face',rating.face);
+  face.setAttribute('aria-hidden','true');
+  item.append(face,score+'/4 · '+rating.description);
+  $('mapping-legend').append(item);
+}
+function osmIndicator(trail) {
+  const score=trail.wikiRating;
+  const rating=wikiRatings[score];
+  let status='No wiki mapping rating available';
+  if (rating) status='Wiki mapping '+score+'/4 · '+rating.description;
+  else if (score==='0') status='Wiki mapping 0/4 · No route relation recorded';
+  else if (score==='X') status='Wiki status X · Route flagged as unavailable';
+
+  const indicator=el(trail.relation ? 'a' : 'span','osm-indicator');
+  const face=el('span','rating-face',rating?.face ?? '?');
+  face.setAttribute('aria-hidden','true');
+  indicator.append(face,el('span','osm-label','OSM'));
+  if (trail.relation) {
+    indicator.href='https://www.openstreetmap.org/relation/'+trail.relation;
+    indicator.target='_blank';indicator.rel='noopener';
+    indicator.title='View '+trail.name+' on OpenStreetMap. '+status;
+  } else {
+    indicator.setAttribute('role','img');
+    indicator.title='No OpenStreetMap link available. '+status;
+  }
+  indicator.setAttribute('aria-label',indicator.title);
+  return indicator;
 }
 
 function trailList(trails) {
@@ -230,16 +244,7 @@ function trailList(trails) {
   for (const t of [...trails].sort((a,b)=>byName(a.code,b.code)||byName(a.name,b.name))) {
     const row=el('li','trail-row');
     const heading=el('div','trail-heading');
-    heading.append(el('span','trail-code',t.code),mappingBadge(t));
-    if (t.relation) {
-      const osm=el('a','osm-link');
-      osm.href='https://www.openstreetmap.org/relation/'+t.relation;
-      osm.target='_blank';osm.rel='noopener';
-      osm.title='View '+t.name+' on OpenStreetMap';
-      osm.setAttribute('aria-label',osm.title);
-      osm.innerHTML='<svg aria-hidden="true"><use href="#i-map"/></svg>OSM';
-      heading.append(osm);
-    }
+    heading.append(el('span','trail-code',t.code),osmIndicator(t));
     const name=el(t.officialUrl ? 'a' : 'span','trail-name',t.name);
     name.lang='pt';
     if (t.officialUrl) {

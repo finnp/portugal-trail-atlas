@@ -90,12 +90,13 @@ select{appearance:none;border:0;background:transparent url("data:image/svg+xml,%
 .detail-list{margin:0;padding:5px 25px 18px;list-style:none}
 .trail-row{border-bottom:1px solid var(--line);padding:14px 0 12px}
 .trail-heading{display:flex;align-items:center;flex-wrap:wrap;gap:5px 10px}
-.mapping-badge{display:inline-flex;align-items:center;gap:4px;color:#516252;font:600 .75rem/1.4 var(--sans);white-space:nowrap;cursor:help}
-.mapping-glyph{display:inline-grid;place-items:center;width:15px;height:15px;border:1px solid currentColor;border-radius:50%;background:conic-gradient(currentColor var(--mapped,0%),transparent 0);font:700 11px/1 var(--sans)}
-.trail-heading .osm-link{margin-left:auto}
-.osm-link{display:inline-flex;align-items:center;gap:4px;min-height:26px;padding:0 4px;color:#456244;font-size:.73rem;font-weight:650;text-decoration:none}
-.osm-link svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
-.osm-link:hover,.osm-link:focus-visible{text-decoration:underline}
+.osm-indicator{display:inline-flex;align-items:center;gap:5px;margin-left:auto;min-height:28px;padding:0 4px;color:#626e64;font:650 .78rem/1.4 var(--sans);white-space:nowrap}
+.rating-face{display:inline-grid;place-items:center;min-width:1.2em;font-size:1.05rem;font-weight:700;line-height:1.2}
+a.osm-indicator{color:#365f45;text-decoration:none}
+a.osm-indicator .osm-label{text-decoration:underline;text-underline-offset:3px}
+a.osm-indicator:hover,a.osm-indicator:focus-visible{background:#edf1e8;border-radius:4px}
+#mapping-legend{display:grid;gap:5px;list-style:none;padding:0;margin:10px 0}
+#mapping-legend li{display:flex;align-items:baseline;gap:8px;font-size:.9rem}
 .trail-code{display:inline-block;font-size:.73rem;font-weight:740;letter-spacing:.045em;color:#456244;background:#e8eedf;padding:2px 7px;border-radius:3px}
 .trail-name{display:block;color:var(--ink);font-weight:600;margin:5px 0 2px;text-decoration:none}
 a.trail-name{width:fit-content;text-decoration:underline;text-decoration-color:#9bb19b;text-underline-offset:3px}
