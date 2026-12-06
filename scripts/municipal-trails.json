@@ -1,0 +1,63 @@
+{
+  "1304": [
+    {
+      "code": "PR1 GDM",
+      "name": "Linha de Midões e os Moinhos de Jancido",
+      "form": "Linear",
+      "distance": "5.4",
+      "relation": "12878271",
+      "officialUrl": "https://visitgondomar.cm-gondomar.pt/ver-e-fazer/percorrer-a-linha-de-midoes-e-os-moinhos-de-jancido/"
+    },
+    {
+      "code": "PR1.1 GDM",
+      "name": "Linha de Midões e os Moinhos de Jancido — Variante",
+      "officialUrl": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=4"
+    },
+    {
+      "code": "PR3GDM",
+      "name": "Trilho de Belói",
+      "distance": "7.4",
+      "form": "Circular",
+      "relation": "13008301"
+    },
+    {
+      "code": "PR3.1 GDM",
+      "name": "Trilho de Belói — Alternativa de Inverno",
+      "distance": "0.9",
+      "officialUrl": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=6"
+    },
+    {
+      "code": "PR4 GDM",
+      "name": "Trilho das Minas de Antimónio e Ouro",
+      "distance": "9.6",
+      "form": "Circular",
+      "officialUrl": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=8"
+    },
+    {
+      "code": "PR5 GDM-PRD",
+      "name": "Trilho do Castiçal",
+      "distance": "11.6",
+      "form": "Circular",
+      "officialUrl": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=10"
+    },
+    {
+      "code": "PR5 GDM",
+      "name": "Derivação Parque de Merendas do Covelo",
+      "distance": "2",
+      "form": "Linear",
+      "officialUrl": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=10"
+    },
+    {
+      "code": "PR6 VLG-GDM",
+      "name": "Trilho de Silveirinhos — Derivação Piscinas S. Pedro da Cova",
+      "officialUrl": "https://visitgondomar.cm-gondomar.pt/ver-e-fazer/explorar-a-natureza-e-as-serras/#:~:text=PR6%20VLG-GDM"
+    },
+    {
+      "code": "PR7 GDM-PRD",
+      "name": "Trilho da Carqueja",
+      "distance": "10.9",
+      "form": "Circular",
+      "officialUrl": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=12"
+    }
+  ]
+}

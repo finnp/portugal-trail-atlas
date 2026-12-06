@@ -32,7 +32,7 @@
         <div class="zoom-group"><button id="zoom-in" aria-label="Zoom in" title="Zoom in"><svg><use href="#i-plus"/></svg></button><button id="zoom-out" aria-label="Zoom out" title="Zoom out"><svg><use href="#i-minus"/></svg></button></div>
         <button id="fit" aria-label="Fit mainland Portugal" title="Fit mainland Portugal"><svg><use href="#i-fit"/></svg></button>
       </div>
-      <aside class="legend" aria-label="Map legend"><div class="legend-title" id="legend-title">Active trails per municipality</div><div id="legend-scale"></div></aside>
+      <aside class="legend" aria-label="Map legend"><div class="legend-title" id="legend-title">Trails per municipality</div><div id="legend-scale"></div></aside>
       <span class="map-credit">DGT · Natural Earth · Mapzen</span>
     </section>
     <aside class="sidebar" id="sidebar" aria-label="Trail directory">
@@ -41,7 +41,7 @@
           <div class="eyebrow"><span class="route-mark" aria-hidden="true"></span>Pequenas Rotas</div>
           <h1>Trail explorer</h1>
           <p>Select a municipality to explore its short walking routes.</p>
-          <div class="stats" aria-live="polite" aria-atomic="true"><div><strong id="active-total"></strong><span id="active-caption">Active trails in the list</span></div><div><strong id="area-total"></strong><span>Municipalities with trails</span></div></div>
+          <div class="stats" aria-live="polite" aria-atomic="true"><div><strong id="active-total"></strong><span id="active-caption">Trails in the atlas</span></div><div><strong id="area-total"></strong><span>Municipalities with trails</span></div></div>
         </div>
         <div class="directory-tools">
           <div class="section-title"><h2>Municipalities</h2><select id="sort" aria-label="Sort municipalities"><option value="count">Most trails</option><option value="name">Name A–Z</option></select></div>
@@ -60,11 +60,14 @@
   <dialog id="data-dialog" aria-labelledby="dialog-title">
     <div class="dialog-head"><button aria-label="Close data information" id="close-dialog"><svg><use href="#i-close"/></svg></button></div>
     <h2 id="dialog-title">About the data</h2>
-    <h3>What counts as active?</h3>
-    <p>The atlas counts PR and PRC entries in the mainland section of the OpenStreetMap Wiki. Former routes, entries with the X symbol and routes flagged as unavailable in the notes are excluded from active counts. A listed route can still be closed on the ground.</p>
-    <p>The circular filter includes routes marked circular in the wiki. Shared routes appear under each municipality that lists them and count once in the mainland total.</p>
+    <h3>Which trails are counted?</h3>
+    <p>The atlas lists mainland PR and PRC routes from the OpenStreetMap Wiki and adds local routes from Gondomar’s official guide. Former routes and those flagged as unavailable appear separately. Counts include listed variants and count shared routes once in the mainland total.</p>
+    <p>The circular filter includes routes described as circular by their source.</p>
+    <h3>What do the mapping icons mean?</h3>
+    <p>Each icon shows the mapping status reported by the OSM Wiki. The scale runs from 0/4 (no route relation recorded), through 1/4 and 2/4 (partly mapped), to 3/4 (one mapper reports completion) and 4/4 (two mappers verified completion). A question mark means the wiki has no rating. An X marks a route the wiki lists as abandoned, discontinued or closed indefinitely.</p>
     <h3>Sources</h3>
     <p>Trail names and details come from OpenStreetMap Wiki contributors, adapted under <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>. <a id="wiki-source" target="_blank" rel="noopener">View the source revision</a>.</p>
+    <p>Additional Gondomar routes and variants come from the <a href="https://visitgondomar.cm-gondomar.pt/ver-e-fazer/explorar-a-natureza-e-as-serras/" target="_blank" rel="noopener">municipal trail directory</a> and its <a href="https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf" target="_blank" rel="noopener">walking guide</a>.</p>
     <p>Municipal boundaries are simplified from the <a href="https://www.dgterritorio.gov.pt/cartografia/cartografia-tematica/caop" target="_blank" rel="noopener">DGT’s CAOP 2025</a>. Surrounding land uses <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>. Relief uses <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Mapzen terrain tiles and their source datasets</a>.</p>
     <p class="snapshot">Snapshot <time id="snapshot"></time></p>
   </dialog>

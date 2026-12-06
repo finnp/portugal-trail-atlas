@@ -1,10 +1,12 @@
 # Trilhos
 
-An interactive atlas of the PR and PRC walking routes listed on the OpenStreetMap Wiki for mainland Portugal. Open `dist/index.html` in a browser. All map data, fonts and application assets are bundled locally.
+An interactive atlas of mainland Portugal’s PR and PRC walking routes, drawn from the OpenStreetMap Wiki and Gondomar’s official municipal guide. Open `dist/index.html` in a browser. All map data, fonts and application assets are bundled locally.
 
 ## Data
 
-The 278 municipal polygons are drawn from DGT’s CAOP 2025. Each municipality shows the PR routes under its mainland OSM Wiki heading. “Active” means the wiki does not identify a former, abandoned, closed or otherwise unavailable route. The numbered foot symbols indicate mapping completeness. The directory cannot confirm current trail conditions. Shared entries count once in the mainland total and once in each municipality that lists them.
+The 278 municipal polygons are drawn from DGT’s CAOP 2025. Trail counts exclude former routes and those flagged as unavailable. Shared entries count once in the mainland total and once in each municipality that lists them. The 0–4 mapping scores reproduce the wiki’s mapping status. A question mark means no score is recorded. An X reproduces the wiki’s unavailable-route symbol.
+
+Gondomar’s additional routes and variants are stored in `scripts/municipal-trails.json`. The importer matches them against wiki entries by OSM relation or normalized code and name, preserving wiki ratings and closure flags. Sources include the [municipal directory](https://visitgondomar.cm-gondomar.pt/ver-e-fazer/explorar-a-natureza-e-as-serras/) and the [municipal walking guide](https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf).
 
 Trail listings are adapted from [OpenStreetMap Wiki contributors](https://wiki.openstreetmap.org/wiki/Portugal/Percursos_Pedestres) under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). The atlas links the specific revision in its data dialog. Boundaries are simplified from the [Direção-Geral do Território](https://www.dgterritorio.gov.pt/cartografia/cartografia-tematica/caop). Surrounding coastlines come from [Natural Earth](https://www.naturalearthdata.com/). Shaded relief uses [Mapzen terrain tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
 

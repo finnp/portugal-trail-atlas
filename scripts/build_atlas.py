@@ -94,6 +94,8 @@ def route_from_row(row):
         mapping = match[1] or 'unknown'
     unavailable = mapping == 'X' or code.lower().startswith('ex ') or bool(CLOSED.search(notes))
     trail = dict(code=code, name=name, status='closed' if unavailable else 'listed')
+    if mapping != 'unknown':
+        trail['wikiRating'] = mapping
     for link in cells[3].select('a[href]'):
         relation = RELATION.fullmatch(link['href'])
         if relation:
@@ -152,14 +154,30 @@ def mainland(cache, features):
     return revision
 
 
+def merge_municipal_trails(trails, additions):
+    for guide in additions:
+        # Preserve wiki ratings and closure flags when the wiki adds a council route.
+        match = next((t for t in trails if
+                      (guide.get('relation') and guide['relation'] == t.get('relation')) or
+                      (normalized(guide['code']) == normalized(t['code']) and
+                       normalized(guide['name']) == normalized(t['name']))), None)
+        if match is None:
+            trails.append(dict(guide, status='listed'))
+        else:
+            for key, value in guide.items():
+                match.setdefault(key, value)
+
+
 def build(cache):
     cache.mkdir(parents=True,exist_ok=True)
     features = boundaries(cache)
     revision = mainland(cache,features)
     guides = json.loads((ROOT / 'scripts' / 'municipal-guides.json').read_text())
+    municipal_trails = json.loads((ROOT / 'scripts' / 'municipal-trails.json').read_text())
     official_trails = json.loads((ROOT / 'scripts' / 'official-trails.json').read_text())
     for feature in features:
         place = feature['properties']
+        merge_municipal_trails(place['trails'], municipal_trails.get(place['id'], []))
         if place['id'] in guides:
             place['guide'] = guides[place['id']]
         links = official_trails.get(place['id'], {})

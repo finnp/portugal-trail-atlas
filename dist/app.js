@@ -32,8 +32,8 @@ let returnTo = null;
 function matchingTrails(place) {
   return circularOnly.checked ? place.trails.filter(t=>t.form==='Circular') : place.trails;
 }
-function activeCountLabel(n) {
-  return n+' active '+(circularOnly.checked ? 'circular ' : '')+plural(n);
+function trailCountLabel(n) {
+  return n+' '+(circularOnly.checked ? 'circular ' : '')+plural(n);
 }
 function refreshCounts() {
   const nationalRoutes=new Set();
@@ -47,8 +47,8 @@ function refreshCounts() {
   }
   $('active-total').textContent=formatCount(nationalRoutes.size);
   $('area-total').textContent=formatCount(places.filter(p=>counts.get(p.id)>0).length);
-  $('active-caption').textContent=circularOnly.checked ? 'Active circular trails' : 'Active trails in the list';
-  $('legend-title').textContent=circularOnly.checked ? 'Active circular trails per municipality' : 'Active trails per municipality';
+  $('active-caption').textContent=circularOnly.checked ? 'Circular trails' : 'Trails in the atlas';
+  $('legend-title').textContent=circularOnly.checked ? 'Circular trails per municipality' : 'Trails per municipality';
 }
 refreshCounts();
 $('wiki-source').href = ATLAS.wiki;
@@ -102,8 +102,8 @@ const municipalities = L.geoJSON(features,{
     layers.set(p.id,layer);
     layer.bindTooltip(()=>{
       const tip=el('div',null,p.name), n=counts.get(p.id);
-      const empty=circularOnly.checked ? 'No active circular trails listed' : 'No active PR trails listed';
-      tip.append(el('span',null,n ? activeCountLabel(n) : empty));
+      const empty=circularOnly.checked ? 'No circular trails listed' : 'No PR trails counted';
+      tip.append(el('span',null,n ? trailCountLabel(n) : empty));
       return tip;
     },{className:'trail-tip',sticky:true,direction:'top',opacity:1});
     layer.on({
@@ -174,7 +174,7 @@ function renderDirectory() {
     const n=counts.get(p.id);
     const row=el('button','muni');
     row.dataset.id=p.id;
-    row.setAttribute('aria-label',p.name+', '+p.district+', '+activeCountLabel(n));
+    row.setAttribute('aria-label',p.name+', '+p.district+', '+trailCountLabel(n));
     const swatch=el('span','key-swatch');
     swatch.style.setProperty('--tint',tint(n));
     const words=el('span');
@@ -202,12 +202,35 @@ circularOnly.onchange=()=>{
 };
 renderDirectory();
 
+const wikiRatings={
+  '0':'No route relation recorded',
+  '1':'A relation exists, but most of the route still needs mapping',
+  '2':'Significant sections still need mapping',
+  '3':'One mapper reports the route complete, possibly with minor gaps',
+  '4':'Two mappers have verified the route as complete',
+  'X':'The wiki flags this route as abandoned, discontinued or closed indefinitely',
+  '?':'No mapping rating available'
+};
+function mappingBadge(trail) {
+  const score=trail.wikiRating ?? '?';
+  const numeric=/^[0-4]$/.test(score);
+  const value=numeric ? score+'/4' : score;
+  const badge=el('span','mapping-badge');
+  const glyph=el('span','mapping-glyph',numeric ? '' : score);
+  if (numeric) glyph.style.setProperty('--mapped',(Number(score)*25)+'%');
+  badge.append(glyph,document.createTextNode(numeric ? 'Wiki '+value : 'Wiki'));
+  badge.title='OSM Wiki mapping status ('+value+') — '+wikiRatings[score];
+  badge.setAttribute('role','img');
+  badge.setAttribute('aria-label',badge.title);
+  return badge;
+}
+
 function trailList(trails) {
   const list=el('ul','detail-list');
   for (const t of [...trails].sort((a,b)=>byName(a.code,b.code)||byName(a.name,b.name))) {
     const row=el('li','trail-row');
     const heading=el('div','trail-heading');
-    heading.append(el('span','trail-code',t.code));
+    heading.append(el('span','trail-code',t.code),mappingBadge(t));
     if (t.relation) {
       const osm=el('a','osm-link');
       osm.href='https://www.openstreetmap.org/relation/'+t.relation;
@@ -239,7 +262,7 @@ function renderDetail(p) {
   const intro=el('div','detail-intro');
   const title=el('h2','detail-title',p.name);
   title.setAttribute('tabindex','-1');title.lang='pt';
-  intro.append(el('div','eyebrow',p.district+' district'),title,el('p','detail-meta',activeCountLabel(active.length)));
+  intro.append(el('div','eyebrow',p.district+' district'),title,el('p','detail-meta',trailCountLabel(active.length)));
   if (p.guide) {
     const guide=el('a','municipal-guide',p.guide.label || 'Municipal trail guide');
     if (/\.pdf(?:$|[?#])/i.test(p.guide.url)) guide.append(' (PDF)');
@@ -252,8 +275,8 @@ function renderDetail(p) {
   content.replaceChildren(intro);
   if (active.length) content.append(trailList(active));
   else {
-    let message='The OpenStreetMap Wiki lists no PR routes for this municipality.';
-    if (circularOnly.checked) message='No active trails here are marked circular.';
+    let message='The atlas has no PR routes listed for this municipality.';
+    if (circularOnly.checked) message='No trails in this count are marked circular.';
     else if (closed.length) message='Every listed PR route here is flagged unavailable.';
     content.append(el('p','empty no-trails',message));
   }
