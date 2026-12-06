@@ -32,7 +32,7 @@
         <div class="zoom-group"><button id="zoom-in" aria-label="Zoom in" title="Zoom in"><svg><use href="#i-plus"/></svg></button><button id="zoom-out" aria-label="Zoom out" title="Zoom out"><svg><use href="#i-minus"/></svg></button></div>
         <button id="fit" aria-label="Fit mainland Portugal" title="Fit mainland Portugal"><svg><use href="#i-fit"/></svg></button>
       </div>
-      <aside class="legend" aria-label="Map legend"><div class="legend-title">Active trails per municipality</div><div id="legend-scale"></div></aside>
+      <aside class="legend" aria-label="Map legend"><div class="legend-title" id="legend-title">Active trails per municipality</div><div id="legend-scale"></div></aside>
       <span class="map-credit">DGT · Natural Earth · Mapzen</span>
     </section>
     <aside class="sidebar" id="sidebar" aria-label="Trail directory">
@@ -41,16 +41,18 @@
           <div class="eyebrow"><span class="route-mark" aria-hidden="true"></span>Pequenas Rotas</div>
           <h1>Trail explorer</h1>
           <p>Select a municipality to explore its short walking routes.</p>
-          <div class="stats"><div><strong id="active-total"></strong><span>Active trails in the list</span></div><div><strong id="area-total"></strong><span>Municipalities with trails</span></div></div>
+          <div class="stats" aria-live="polite" aria-atomic="true"><div><strong id="active-total"></strong><span id="active-caption">Active trails in the list</span></div><div><strong id="area-total"></strong><span>Municipalities with trails</span></div></div>
         </div>
         <div class="directory-tools">
           <div class="section-title"><h2>Municipalities</h2><select id="sort" aria-label="Sort municipalities"><option value="count">Most trails</option><option value="name">Name A–Z</option></select></div>
           <label class="search"><svg><use href="#i-search"/></svg><input id="query" type="search" placeholder="Find a municipality…" aria-label="Find a municipality or district"></label>
+          <div id="browse-filter"><label class="route-filter" id="route-filter"><input type="checkbox" id="circular-only" autocomplete="off">Circular routes only</label></div>
         </div>
         <div class="directory-scroll" id="places"></div>
       </section>
       <section id="detail" hidden>
         <div class="detail-tools"><button id="back" class="compact"><svg><use href="#i-list"/></svg>All municipalities</button><button id="view-map" class="compact mobile"><svg><use href="#i-map"/></svg>Map</button></div>
+        <div id="detail-filter"></div>
         <div id="detail-content"></div>
       </section>
     </aside>
@@ -60,7 +62,7 @@
     <h2 id="dialog-title">About the data</h2>
     <h3>What counts as active?</h3>
     <p>The atlas counts PR and PRC entries in the mainland section of the OpenStreetMap Wiki. Former routes, entries with the X symbol and routes flagged as unavailable in the notes are excluded from active counts. A listed route can still be closed on the ground.</p>
-    <p>A blank municipal list means the wiki has no PR entries there. Shared routes appear under each municipality that lists them and count once in the mainland total.</p>
+    <p>The circular filter includes routes marked circular in the wiki. Shared routes appear under each municipality that lists them and count once in the mainland total.</p>
     <h3>Sources</h3>
     <p>Trail names and details come from OpenStreetMap Wiki contributors, adapted under <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>. <a id="wiki-source" target="_blank" rel="noopener">View the source revision</a>.</p>
     <p>Municipal boundaries are simplified from the <a href="https://www.dgterritorio.gov.pt/cartografia/cartografia-tematica/caop" target="_blank" rel="noopener">DGT’s CAOP 2025</a>. Surrounding land uses <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>. Relief uses <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Mapzen terrain tiles and their source datasets</a>.</p>

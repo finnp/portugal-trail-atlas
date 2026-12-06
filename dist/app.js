@@ -20,12 +20,8 @@ const tint = count => bins.findLast(bin => count >= bin.min).color;
 const features = ATLAS.features;
 const places = features.map(f => f.properties);
 const byId = new Map(places.map(p => [p.id, p]));
-const counts = new Map(places.map(p => [p.id, p.trails.filter(t => t.status === 'listed').length]));
-// A shared route can appear under more than one municipality heading.
-const nationalRoutes = new Set(places.flatMap(p => p.trails
-  .filter(trail => trail.status === 'listed')
-  .map(trail => trail.relation ? 'relation:' + trail.relation : [normalize(trail.code), normalize(trail.name), trail.form || ''].join('|'))));
-const total = nationalRoutes.size;
+const counts = new Map();
+const circularOnly = $('circular-only');
 const formatCount = n => n.toLocaleString('en-GB');
 const plural = n => n === 1 ? 'trail' : 'trails';
 const mobile = window.matchMedia('(max-width:740px)');
@@ -33,8 +29,28 @@ let selected = null;
 let hover = null;
 let returnTo = null;
 
-$('active-total').textContent = formatCount(total);
-$('area-total').textContent = formatCount(places.filter(place => counts.get(place.id) > 0).length);
+function matchingTrails(place) {
+  return circularOnly.checked ? place.trails.filter(t=>t.form==='Circular') : place.trails;
+}
+function activeCountLabel(n) {
+  return n+' active '+(circularOnly.checked ? 'circular ' : '')+plural(n);
+}
+function refreshCounts() {
+  const nationalRoutes=new Set();
+  for (const p of places) {
+    const active=matchingTrails(p).filter(t=>t.status==='listed');
+    counts.set(p.id,active.length);
+    // Shared routes count once nationally and once in each participating municipality.
+    for (const t of active) {
+      nationalRoutes.add(t.relation ? 'relation:'+t.relation : [normalize(t.code),normalize(t.name),t.form || ''].join('|'));
+    }
+  }
+  $('active-total').textContent=formatCount(nationalRoutes.size);
+  $('area-total').textContent=formatCount(places.filter(p=>counts.get(p.id)>0).length);
+  $('active-caption').textContent=circularOnly.checked ? 'Active circular trails' : 'Active trails in the list';
+  $('legend-title').textContent=circularOnly.checked ? 'Active circular trails per municipality' : 'Active trails per municipality';
+}
+refreshCounts();
 $('wiki-source').href = ATLAS.wiki;
 $('snapshot').dateTime = ATLAS.date;
 $('snapshot').textContent = new Intl.DateTimeFormat('en-GB',{dateStyle:'long',timeZone:'UTC'}).format(new Date(ATLAS.date));
@@ -84,9 +100,12 @@ const municipalities = L.geoJSON(features,{
   onEachFeature(f,layer) {
     const p=f.properties;
     layers.set(p.id,layer);
-    const tip=el('div',null,p.name), n=counts.get(p.id);
-    tip.append(el('span',null,n ? n+' active '+plural(n) : 'No active PR trails listed'));
-    layer.bindTooltip(tip,{className:'trail-tip',sticky:true,direction:'top',opacity:1});
+    layer.bindTooltip(()=>{
+      const tip=el('div',null,p.name), n=counts.get(p.id);
+      const empty=circularOnly.checked ? 'No active circular trails listed' : 'No active PR trails listed';
+      tip.append(el('span',null,n ? activeCountLabel(n) : empty));
+      return tip;
+    },{className:'trail-tip',sticky:true,direction:'top',opacity:1});
     layer.on({
       mouseover() { hover=p.id;restyle(p.id);if(!selected)layer.bringToFront(); },
       mouseout() { hover=null;restyle(p.id); },
@@ -147,7 +166,7 @@ new ResizeObserver(()=>{
 
 function renderDirectory() {
   const term=normalize($('query').value.trim());
-  const filtered=places.filter(p=>normalize(p.name+' '+p.district).includes(term));
+  const filtered=places.filter(p=>(!circularOnly.checked || counts.get(p.id)>0) && normalize(p.name+' '+p.district).includes(term));
   const order=$('sort').value;
   filtered.sort((a,b)=>(order==='count' ? counts.get(b.id)-counts.get(a.id) : 0) || byName(a.name,b.name));
   const fragment=document.createDocumentFragment();
@@ -155,7 +174,7 @@ function renderDirectory() {
     const n=counts.get(p.id);
     const row=el('button','muni');
     row.dataset.id=p.id;
-    row.setAttribute('aria-label',p.name+', '+p.district+', '+n+' active '+plural(n));
+    row.setAttribute('aria-label',p.name+', '+p.district+', '+activeCountLabel(n));
     const swatch=el('span','key-swatch');
     swatch.style.setProperty('--tint',tint(n));
     const words=el('span');
@@ -173,6 +192,14 @@ $('places').onclick=event=>{
 };
 $('query').oninput=renderDirectory;
 $('sort').onchange=renderDirectory;
+circularOnly.onchange=()=>{
+  refreshCounts();
+  municipalities.setStyle(f=>style(f.properties));
+  if (hover) layers.get(hover).getTooltip().update();
+  redrawLabels();
+  renderDirectory();
+  if (selected) renderDetail(byId.get(selected));
+};
 renderDirectory();
 
 function trailList(trails) {
@@ -206,13 +233,14 @@ function trailList(trails) {
   return list;
 }
 function renderDetail(p) {
-  const active=p.trails.filter(t=>t.status==='listed');
-  const closed=p.trails.filter(t=>t.status==='closed');
+  const matching=matchingTrails(p);
+  const active=matching.filter(t=>t.status==='listed');
+  const closed=matching.filter(t=>t.status==='closed');
   const intro=el('div','detail-intro');
   const title=el('h2','detail-title',p.name);
   title.setAttribute('tabindex','-1');title.lang='pt';
-  intro.append(el('div','eyebrow',p.district+' district'),title,el('p','detail-meta',active.length+' active '+plural(active.length)));
-  if (active.length && p.guide) {
+  intro.append(el('div','eyebrow',p.district+' district'),title,el('p','detail-meta',activeCountLabel(active.length)));
+  if (p.guide) {
     const guide=el('a','municipal-guide',p.guide.label || 'Municipal trail guide');
     if (/\.pdf(?:$|[?#])/i.test(p.guide.url)) guide.append(' (PDF)');
     guide.href=p.guide.url;
@@ -223,7 +251,12 @@ function renderDetail(p) {
   const content=$('detail-content');
   content.replaceChildren(intro);
   if (active.length) content.append(trailList(active));
-  else content.append(el('p','empty no-trails',closed.length ? 'Every listed PR route here is flagged unavailable.' : 'The OpenStreetMap Wiki lists no PR routes for this municipality.'));
+  else {
+    let message='The OpenStreetMap Wiki lists no PR routes for this municipality.';
+    if (circularOnly.checked) message='No active trails here are marked circular.';
+    else if (closed.length) message='Every listed PR route here is flagged unavailable.';
+    content.append(el('p','empty no-trails',message));
+  }
   if (closed.length) {
     const inactive=el('details','inactive');
     inactive.append(el('summary',null,closed.length+' unavailable '+plural(closed.length)),trailList(closed));
@@ -241,6 +274,7 @@ function selectPlace(id,{zoom=false,scroll=false,focus=false,history=true}={}) {
   const layer=layers.get(id);
   layer.bringToFront();
   layer.closeTooltip();
+  $('detail-filter').append($('route-filter'));
   $('browse').hidden=true;$('detail').hidden=false;
   const title=renderDetail(byId.get(id));
   if (zoom) map.fitBounds(layer.getBounds(),{padding:[50,55],maxZoom:10,animate:false});
@@ -250,6 +284,7 @@ function selectPlace(id,{zoom=false,scroll=false,focus=false,history=true}={}) {
 }
 function overview({focus=false}={}) {
   const previous=selected;selected=null;restyle(previous);
+  $('browse-filter').append($('route-filter'));
   $('browse').hidden=false;$('detail').hidden=true;home();
   if (focus) ($('places').querySelector('[data-id="'+returnTo+'"]') || $('query')).focus({preventScroll:true});
 }
