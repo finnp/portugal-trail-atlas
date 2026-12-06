@@ -169,6 +169,72 @@
       "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/146/pr9informao.pdf"
     }
   },
+  "0603": {
+    "PR1 CBR | Percurso Interpretativo da Mata Nacional de Vale de Canas": {
+      "duration": "45 min",
+      "source": "https://visitregiaodecoimbra.pt/turismo-de-natureza/pr1-cbr-percurso-interpretativo-mata-nacional-de-vale-de-canas/"
+    },
+    "PR2 CBR | Mata Nacional de Vale de Canas / Praia Fluvial de Palheiros-Zorro": {
+      "duration": "1 h 15 min",
+      "source": "https://visitregiaodecoimbra.pt/turismo-de-natureza/pr2-cbr-mata-nacional-de-vale-de-canas-praia-fluvial-de-palheiros-zorro/"
+    },
+    "PR3 CBR | Percurso Pedestre Ribeirinho": {
+      "duration": "2 h 30 min",
+      "source": "https://visitregiaodecoimbra.pt/turismo-de-natureza/pr3-cbr-percurso-pedestre-ribeirinho/"
+    }
+  },
+  "0607": {
+    "PR1 LSA | Rota dos Moinhos": {
+      "duration": "2 h",
+      "difficulty": "2/5",
+      "source": "https://cm-lousa.pt/wp-content/uploads/2024/02/FolhetoGeralRedePercursosPedestresLousaNET.pdf"
+    },
+    "PR2 LSA | Rota das Aldeias do Xisto": {
+      "duration": "3 h 30 min",
+      "difficulty": "Moderate",
+      "source": "https://cm-lousa.pt/wp-content/uploads/2024/02/FolhetoGeralRedePercursosPedestresLousaNET.pdf"
+    },
+    "PR3 LSA | Rota da Levada": {
+      "duration": "4 h 45 min",
+      "difficulty": "Moderate",
+      "source": "https://cm-lousa.pt/wp-content/uploads/2024/02/FolhetoGeralRedePercursosPedestresLousaNET.pdf"
+    },
+    "PR4 LSA | Rota do Trevim": {
+      "duration": "5 h 45 min",
+      "difficulty": "Difficult",
+      "source": "https://cm-lousa.pt/wp-content/uploads/2024/02/FolhetoGeralRedePercursosPedestresLousaNET.pdf"
+    },
+    "PR5 LSA | Bosques do Catarredor": {
+      "duration": "3 h 30 min",
+      "difficulty": "Difficult",
+      "source": "https://cm-lousa.pt/wp-content/uploads/2024/02/FolhetoGeralRedePercursosPedestresLousaNET.pdf"
+    },
+    "PR6 LSA | Trilho dos Moleiros": {
+      "duration": "3 h 15 min",
+      "difficulty": "Difficult",
+      "source": "https://cm-lousa.pt/wp-content/uploads/2024/02/FolhetoGeralRedePercursosPedestresLousaNET.pdf"
+    },
+    "PR7 LSA | À Descoberta da Floresta": {
+      "duration": "2 h 30 min",
+      "difficulty": "Very easy",
+      "source": "https://cm-lousa.pt/wp-content/uploads/2024/02/FolhetoGeralRedePercursosPedestresLousaNET.pdf"
+    },
+    "PR8 LSA | Rota do Marigo": {
+      "duration": "1 h 20 min",
+      "difficulty": "Difficult",
+      "source": "https://cm-lousa.pt/wp-content/uploads/2024/02/FolhetoGeralRedePercursosPedestresLousaNET.pdf"
+    },
+    "PR9 LSA | Mata do Sobral": {
+      "duration": "2 h 45 min",
+      "difficulty": "Easy",
+      "source": "https://cm-lousa.pt/wp-content/uploads/2024/02/Folheto-PR9-LSA-Mata-do-Sobral.pdf"
+    },
+    "PR10 LSA | Da Senhora da Graça à Epigenia do Ceira": {
+      "duration": "1 h 15 min",
+      "difficulty": "Very easy",
+      "source": "https://cm-lousa.pt/wp-content/uploads/2024/02/Folheto-PR10-Da-Senhora-da-Graça-à-Epigenia-do-Ceira.pdf"
+    }
+  },
   "1304": {
     "PR3GDM | Trilho de Belói": {
       "duration": "2 h",

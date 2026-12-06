@@ -86,8 +86,16 @@
   "0601": {
     "url": "https://www.visitarganil.pt/categoria-de-diretorio/fazer/rotas-percursos-e-circuitos/"
   },
+  "0603": {
+    "url": "https://www.jf-torresdomondego.pt/freguesia/8-roteiro-turistico/body",
+    "label": "Torres do Mondego trail guide"
+  },
   "0606": {
     "url": "https://www.cm-gois.pt/visitgois/experiencias/rotas-e-percursos/percursos-pedestres"
+  },
+  "0607": {
+    "url": "https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/",
+    "label": "Lousã municipal trail guide"
   },
   "0702": {
     "url": "https://visitarraiolos.pt/menu/125/percursos--trilhos"

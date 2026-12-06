@@ -8,6 +8,155 @@
       "relation": "19097582"
     }
   ],
+  "0603": [
+    {
+      "code": "PR1 CBR",
+      "name": "Percurso Interpretativo da Mata Nacional de Vale de Canas",
+      "form": "Circular",
+      "distance": "1.1",
+      "officialUrl": "https://visitregiaodecoimbra.pt/turismo-de-natureza/pr1-cbr-percurso-interpretativo-mata-nacional-de-vale-de-canas/"
+    },
+    {
+      "code": "PR2 CBR",
+      "name": "Mata Nacional de Vale de Canas / Praia Fluvial de Palheiros-Zorro",
+      "form": "Linear",
+      "distance": "3.2",
+      "relation": "14001381",
+      "officialUrl": "https://visitregiaodecoimbra.pt/turismo-de-natureza/pr2-cbr-mata-nacional-de-vale-de-canas-praia-fluvial-de-palheiros-zorro/"
+    },
+    {
+      "code": "PR3 CBR",
+      "name": "Percurso Pedestre Ribeirinho",
+      "form": "Linear",
+      "distance": "3.75",
+      "officialUrl": "https://visitregiaodecoimbra.pt/turismo-de-natureza/pr3-cbr-percurso-pedestre-ribeirinho/"
+    }
+  ],
+  "0607": [
+    {
+      "code": "PR1 LSA",
+      "name": "Rota dos Moinhos",
+      "form": "Circular",
+      "distance": "5.3",
+      "relation": "19886436",
+      "officialUrl": "https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/pr1-lsa-rota-dos-moinhos/"
+    },
+    {
+      "code": "PR1.1 LSA",
+      "name": "Rota dos Moinhos — Variante",
+      "form": "Linear",
+      "distance": "0.777",
+      "officialUrl": "https://cm-lousa.pt/wp-content/uploads/2023/09/FolhetoNetPR1.pdf"
+    },
+    {
+      "code": "PR2 LSA",
+      "name": "Rota das Aldeias do Xisto",
+      "form": "Circular",
+      "distance": "5.7",
+      "relation": "12830022",
+      "officialUrl": "https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/pr2-lsa-rota-das-aldeias-do-xisto-schist-villages-route/"
+    },
+    {
+      "code": "PR2.1 LSA",
+      "name": "Rota das Aldeias do Xisto — Variante de regresso ao Castelo",
+      "form": "Linear",
+      "distance": "1.05",
+      "officialUrl": "https://cm-lousa.pt/wp-content/uploads/2023/09/FolhetoNetPR2.pdf"
+    },
+    {
+      "code": "PR2.2 LSA",
+      "name": "Rota das Aldeias do Xisto — Variante para Casal Novo",
+      "form": "Linear",
+      "distance": "1.35",
+      "officialUrl": "https://cm-lousa.pt/wp-content/uploads/2023/09/FolhetoNetPR2.pdf"
+    },
+    {
+      "code": "PR3 LSA",
+      "name": "Rota da Levada",
+      "form": "Circular",
+      "distance": "10.8",
+      "relation": "14352242",
+      "officialUrl": "https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/pr3-lsa-rota-da-levada-levada-trail/"
+    },
+    {
+      "code": "PR4 LSA",
+      "name": "Rota do Trevim",
+      "form": "Circular",
+      "distance": "14.5",
+      "relation": "19886961",
+      "officialUrl": "https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/pr4-lsa-rota-do-trevim-trevim-route/"
+    },
+    {
+      "code": "PR5 LSA",
+      "name": "Bosques do Catarredor",
+      "form": "Circular",
+      "distance": "6.4",
+      "officialUrl": "https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/pr5-lsa-bosques-do-catarredor-groves-of-catarredor/"
+    },
+    {
+      "code": "PR5.1 LSA",
+      "name": "Bosques do Catarredor — Variante",
+      "form": "Linear",
+      "distance": "1",
+      "officialUrl": "https://cm-lousa.pt/wp-content/uploads/2023/10/FolhetoNetPR5.pdf"
+    },
+    {
+      "code": "PR6 LSA",
+      "name": "Trilho dos Moleiros",
+      "form": "Linear",
+      "distance": "5.4",
+      "officialUrl": "https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/pr6-lsa-trilho-dos-moleiros-millers-trail/"
+    },
+    {
+      "code": "PR7 LSA",
+      "name": "À Descoberta da Floresta",
+      "form": "Circular",
+      "distance": "7",
+      "officialUrl": "https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/pr7-lsa-descoberta-da-floresta-discovering-the-forest/"
+    },
+    {
+      "code": "PR8 LSA",
+      "name": "Rota do Marigo",
+      "form": "Circular",
+      "distance": "1.8",
+      "officialUrl": "https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/pr8-lsa-rota-do-marigo-marigos-route/"
+    },
+    {
+      "code": "PR9 LSA",
+      "name": "Mata do Sobral",
+      "form": "Circular",
+      "distance": "7.65",
+      "officialUrl": "https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/pr9-lsa-mata-do-sobral-sobral-woods/"
+    },
+    {
+      "code": "PR10 LSA",
+      "name": "Da Senhora da Graça à Epigenia do Ceira",
+      "form": "Linear",
+      "distance": "3.6",
+      "officialUrl": "https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/pr10-lsa-da-senhora-da-graca-epigenia-do-ceira/"
+    },
+    {
+      "code": "PR11 LSA",
+      "name": "Rota dos Obeliscos",
+      "form": "Circular",
+      "distance": "2",
+      "officialUrl": "https://app.pr-fozdearouceecasaldeermio.pt/pr11/"
+    },
+    {
+      "code": "PR12 LSA",
+      "name": "Rota da Estrada Real",
+      "form": "Circular",
+      "distance": "2.75",
+      "officialUrl": "https://app.pr-fozdearouceecasaldeermio.pt/pr12/"
+    },
+    {
+      "code": "PR13 LSA",
+      "name": "Rota Foz de Arouce",
+      "form": "Circular",
+      "distance": "6.3",
+      "officialUrl": "https://app.pr-fozdearouceecasaldeermio.pt/pr13/"
+    }
+  ],
   "1304": [
     {
       "code": "PR1 GDM",
