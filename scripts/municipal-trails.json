@@ -68,5 +68,14 @@
       "form": "Circular",
       "officialUrl": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=12"
     }
+  ],
+  "1317": [
+    {
+      "code": "PR1 VNG",
+      "name": "Trilho do Rio Febros",
+      "distance": "4.5",
+      "form": "Linear",
+      "relation": "17637058"
+    }
   ]
 }
