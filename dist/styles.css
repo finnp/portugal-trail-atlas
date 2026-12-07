@@ -72,6 +72,10 @@ select{appearance:none;border:0;background:transparent url("data:image/svg+xml,%
 #terrain-credit{font-size:.75rem;background:#fffef6f5;pointer-events:auto}
 #terrain-credit a{color:inherit;text-underline-offset:2px}
 .terrain-view .municipality-tip{display:none}
+.terrain-view .leaflet-municipalities-pane,.terrain-view .leaflet-grid-pane{opacity:0}
+.leaflet-streetDetail-pane{mix-blend-mode:multiply;filter:saturate(.25) contrast(.87) brightness(1.15);opacity:.74}
+/* Overlap tile edges slightly at fractional zooms to avoid hairline gaps. */
+.leaflet-streetDetail-pane .leaflet-tile,.leaflet-terrainTiles-pane .leaflet-tile{width:256.5px!important;height:256.5px!important}
 #legend-scale[hidden]+#track-key{margin:0;padding:0;border:0}
 .leaflet-control-scale{margin-bottom:20px!important;margin-right:12px!important}
 .leaflet-control-scale-line{border-color:#54675c;background:#f8faf2ab;color:#34473f;text-shadow:none}

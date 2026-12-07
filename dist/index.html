@@ -7,7 +7,7 @@
   <meta name="description" content="Explore mainland Portugal’s short walking routes by municipality.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c3d31'/%3E%3Cpath d='M6 9h20v6H6z' fill='%23f1c74c'/%3E%3Cpath d='M6 18h20v6H6z' fill='%23dd6145'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="styles.css">
-  <script defer src="vendor/leaflet.js"></script><script defer src="atlas-data.js"></script><script defer src="tracks/0607.js"></script><script defer src="app.js"></script>
+  <script defer src="vendor/leaflet.js"></script><script defer src="atlas-data.js"></script><script defer src="tracks/0607.js"></script><script defer src="terrain.js"></script><script defer src="app.js"></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -36,7 +36,7 @@
         <div id="track-key" hidden><span>GPX track</span><span class="approximate" hidden>Approximate</span></div>
       </aside>
       <span class="map-credit" id="atlas-credit">DGT · Natural Earth · Mapzen</span>
-      <span class="map-credit" id="terrain-credit" hidden><span id="terrain-unavailable" role="status" hidden>Terrain tiles unavailable · </span><a href="https://github.com/sletuffe/OpenTopoMap" target="_blank" rel="noopener">© OpenTopoMap-R</a> · <a href="https://openmaps.fr/donate" target="_blank" rel="noopener">♥ Donation</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></span>
+      <span class="map-credit" id="terrain-credit" hidden><span id="terrain-unavailable" role="status" hidden>Live relief unavailable · </span><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Mapzen Terrain Tiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></span>
     </section>
     <aside class="sidebar" id="sidebar" aria-label="Trail directory">
       <section id="browse">
@@ -66,7 +66,7 @@
     <h3>Which trails are counted?</h3>
     <p>The atlas lists mainland PR and PRC routes from the OpenStreetMap Wiki, with additional local routes from the sources below. Former routes and those flagged as unavailable appear separately. Counts include listed variants and count shared routes once in the mainland total.</p>
     <p>The circular filter includes routes described as circular by their source.</p>
-    <p>Zoom in on Lousã to see individual tracks. Select a route outline in the sidebar to locate it on the map. Dashed tracks (PR11–PR13) were traced from the parish map and are approximate.</p>
+    <p>Zoom in to switch from municipality boundaries to shaded terrain. In Lousã, select a route outline in the sidebar to locate the track. Dashed tracks (PR11–PR13) were traced from the parish map and are approximate.</p>
     <h3>What do the mapping icons mean?</h3>
     <p>The face beside OSM shows how completely the OpenStreetMap Wiki says the trail is mapped.</p>
     <ul id="mapping-legend"></ul>
@@ -78,6 +78,7 @@
     <p>Lousã routes come from the <a href="https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/" target="_blank" rel="noopener">municipal walking network</a> and the <a href="https://pr-fozdearouceecasaldeermio.pt/" target="_blank" rel="noopener">Foz de Arouce e Casal de Ermio parish guide</a>. Coimbra routes come from the <a href="https://www.jf-torresdomondego.pt/freguesia/8-roteiro-turistico/body" target="_blank" rel="noopener">Torres do Mondego trail directory</a> and its regional tourism guides.</p>
     <p>Vila Nova de Gaia’s PR1 follows the <a href="https://www.openstreetmap.org/relation/17637058" target="_blank" rel="noopener">Trilho do Rio Febros</a>. Its length and linear classification come from <a href="https://www.academia.edu/30313311/O_Trilho_do_Febros_um_percurso_que_a_Hist%C3%B3ria_revelou_" target="_blank" rel="noopener">Paulo Sousa Costa’s account of the trail</a>.</p>
     <p>Municipal boundaries are simplified from the <a href="https://www.dgterritorio.gov.pt/cartografia/cartografia-tematica/caop" target="_blank" rel="noopener">DGT’s CAOP 2025</a>. Surrounding land uses <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>. Relief uses <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Mapzen terrain tiles and their source datasets</a>.</p>
+    <p>The close-up map shades elevation from <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Terrain Tiles on AWS</a> and displays roads, paths and labels from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. The bundled Lousã relief also uses <a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a> and <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>.</p>
     <p class="snapshot">Snapshot <time id="snapshot"></time></p>
   </dialog>
   <noscript>Enable JavaScript to explore the map and trail lists.</noscript>

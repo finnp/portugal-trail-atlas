@@ -74,8 +74,11 @@ function pane(name,z) {
 }
 pane('land',205);
 pane('grid',210);
+pane('municipalities',400);
 pane('relief',430);
+pane('localRelief',431);
 pane('terrainTiles',432);
+pane('streetDetail',433);
 pane('trackCasings',435);
 pane('trackLines',440);
 pane('trackHits',445);
@@ -84,25 +87,21 @@ L.geoJSON(ATLAS.land.map(geometry=>({type:'Feature',geometry})),{
   pane:'land',interactive:false,style:{stroke:true,color:'#b7baa4',weight:.65,fill:true,fillColor:'#e9e9d9',fillOpacity:1}
 }).addTo(map);
 L.imageOverlay('relief.webp',[[34.307143856288036,-14.0625],[47.04018214480666,0]],{pane:'relief',interactive:false,opacity:.83}).addTo(map);
-const terrainZoom=12;
-const terrain=L.tileLayer('https://tile.openmaps.fr/opentopomap/{z}/{x}/{y}.png',{
-  pane:'terrainTiles',minZoom:terrainZoom,maxZoom:17,noWrap:true,updateWhenIdle:true,
-  referrerPolicy:'strict-origin-when-cross-origin'
-});
-terrain.on('load',()=>{
-  const tiles=terrain.getContainer()?.querySelectorAll('img');
-  $('terrain-unavailable').hidden=!tiles?.length || [...tiles].some(tile=>tile.naturalWidth>0);
-});
-function updateTerrain() {
-  const show=map.getZoom()>=terrainZoom && /^https?:$/.test(location.protocol);
-  if (show && !map.hasLayer(terrain)) terrain.addTo(map);
-  if (!show && map.hasLayer(terrain)) terrain.remove();
-  $('map').classList.toggle('terrain-view',show);
-  $('terrain-credit').hidden=!show;
-  $('atlas-credit').hidden=show;
-  if (!show) $('terrain-unavailable').hidden=true;
+const detailZoom=10;
+const tileOptions={minZoom:detailZoom,maxZoom:17,noWrap:true,updateWhenIdle:true};
+const terrain=L.layerGroup([
+  L.imageOverlay('lousa-relief.webp',[[40.003,-8.410],[40.225,-8.070]],{pane:'localRelief',interactive:false,alt:''})
+]);
+if (/^https?:$/.test(location.protocol)) {
+  const relief=new ElevationRelief({...tileOptions,pane:'terrainTiles',maxNativeZoom:14});
+  relief.addTo(terrain);
+  relief.on('load',()=>{
+    $('terrain-unavailable').hidden=!map.hasLayer(terrain) || !!relief.getContainer()?.querySelector('[data-shaded]');
+  });
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+    ...tileOptions,pane:'streetDetail',referrerPolicy:'strict-origin-when-cross-origin'
+  }).addTo(terrain);
 }
-map.on('zoomend',updateTerrain);
 for (let lng=-15;lng<=0;lng++) L.polyline([[32,lng],[48,lng]],{pane:'grid',interactive:false,color:'#77948f',opacity:.21,weight:.6,dashArray:'2 4'}).addTo(map);
 for (let lat=32;lat<=48;lat++) L.polyline([[lat,-17],[lat,2]],{pane:'grid',interactive:false,color:'#77948f',opacity:.21,weight:.6,dashArray:'2 4'}).addTo(map);
 
@@ -119,6 +118,7 @@ function restyle(id) {
   if (layers.has(id)) layers.get(id).setStyle(style(byId.get(id)));
 }
 const municipalities = L.geoJSON(features,{
+  pane:'municipalities',
   style:f=>style(f.properties),
   onEachFeature(f,layer) {
     const p=f.properties;
@@ -132,11 +132,10 @@ const municipalities = L.geoJSON(features,{
     layer.on({
       mouseover() { hover=p.id;restyle(p.id);if(!selected)layer.bringToFront(); },
       mouseout() { hover=null;restyle(p.id); },
-      click() { selectPlace(p.id,{zoom:trackedPlaces.has(p.id) && map.getZoom()<trackZoom,scroll:true}); }
+      click() { selectPlace(p.id,{zoom:trackedPlaces.has(p.id) && map.getZoom()<detailZoom,scroll:true}); }
     });
   }
 }).addTo(map);
-const trackZoom=10;
 const trackColors=['#953c27','#14616a','#624483','#845711','#196846','#864567','#375b86'];
 const tracks=new Map();
 const trackedPlaces=new Set();
@@ -167,8 +166,15 @@ for (const place of places) {
   }
 }
 function updateTrackLayers() {
+  const detailed=map.getZoom()>=detailZoom;
+  if (detailed && !map.hasLayer(terrain)) terrain.addTo(map);
+  if (!detailed && map.hasLayer(terrain)) terrain.remove();
+  $('map').classList.toggle('terrain-view',detailed);
+  $('terrain-credit').hidden=!detailed;
+  $('atlas-credit').hidden=detailed;
+  if (!detailed) $('terrain-unavailable').hidden=true;
   for (const {trail,group} of tracks.values()) {
-    const show=map.getZoom()>=trackZoom && (!circularOnly.checked || trail.form==='Circular');
+    const show=detailed && (!circularOnly.checked || trail.form==='Circular');
     if (show && !map.hasLayer(group)) group.addTo(map);
     if (!show && map.hasLayer(group)) group.remove();
   }
@@ -213,9 +219,9 @@ function label(latlng,text,cls,anchor,width) {
 function redrawLabels() {
   labelLayer.clearLayers();
   const zoom=map.getZoom();
-  const visibleTracks=zoom<trackZoom ? [] : [...tracks.values()].filter(track=>
-    map.hasLayer(track.group) && map.getBounds().intersects(track.line.getBounds()));
   const terrainView=map.hasLayer(terrain);
+  const visibleTracks=!terrainView ? [] : [...tracks.values()].filter(track=>
+    map.hasLayer(track.group) && map.getBounds().intersects(track.line.getBounds()));
   $('legend-title').hidden=terrainView;
   $('legend-scale').hidden=terrainView;
   $('map-legend').hidden=terrainView && !visibleTracks.length;
@@ -229,7 +235,7 @@ function redrawLabels() {
     const bounds=map.getBounds();
     for (const [id,layer] of layers) {
       const count=counts.get(id);
-      if (count===0 || (zoom>=trackZoom && trackedPlaces.has(id))) continue;
+      if (count===0) continue;
       const centre=layer.getCenter();
       if (!bounds.contains(centre)) continue;
       const rect=layer.getBounds();
