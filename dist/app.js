@@ -447,8 +447,8 @@ function trailHash(place,trail) {
   return trail===group.main ? page : page+'?option='+trailSlug(trail);
 }
 const kmlUrls=new WeakMap();
-function trailAction(tag,cls,symbol,label) {
-  const action=el(tag,'trail-action '+cls);
+function trailAction(cls,symbol,label) {
+  const action=el('a','trail-action '+cls);
   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
   svg.setAttribute('aria-hidden','true');
   const use=document.createElementNS(svg.namespaceURI,'use');
@@ -457,8 +457,7 @@ function trailAction(tag,cls,symbol,label) {
   action.append(svg,el('span',null,label));
   return action;
 }
-function kmlDownload(place,trail,label='Download KML') {
-  const record=window.ATLAS_TRACKS[place.id][trail.code];
+function kmlDownload(place,trail,record) {
   if (!kmlUrls.has(trail)) {
     const ns='http://www.opengis.net/kml/2.2';
     const doc=document.implementation.createDocument(ns,'kml');
@@ -486,43 +485,23 @@ function kmlDownload(place,trail,label='Download KML') {
     const file=new Blob([xml],{type:'application/vnd.google-earth.kml+xml;charset=utf-8'});
     kmlUrls.set(trail,URL.createObjectURL(file));
   }
-  const link=trailAction('a','kml-download','download',label);
+  const link=trailAction('kml-download','download','Download KML');
   link.href=kmlUrls.get(trail);
   link.download=trailSlug(trail)+(record.approximate?'-approximate':'')+'.kml';
   link.setAttribute('aria-label','Download KML for '+trail.code+' · '+trail.name);
   return link;
 }
-function trailActions(place,trail,group=null) {
-  const options=group ? group.options.filter(t=>!circularOnly.checked || t.form==='Circular') : [trail];
-  const mapped=options.filter(t=>window.ATLAS_TRACKS?.[place.id]?.[t.code]);
-  if (group && !mapped.length) return null;
+function trailActions(place,trail) {
   const actions=el('div','trail-actions');
   const guideUrl=trail.officialUrl || place.guide?.url;
   if (guideUrl) {
     const label=trail.officialUrl ? 'Official trail guide' : (place.guide.label || 'Municipal trail guide');
-    const guide=trailAction('a','guide-action','book',/\.pdf(?:$|[?#])/i.test(guideUrl) ? label+' (PDF)' : label);
+    const guide=trailAction('guide-action','book',/\.pdf(?:$|[?#])/i.test(guideUrl) ? label+' (PDF)' : label);
     guide.href=guideUrl;guide.target='_blank';guide.rel='noopener';
     actions.append(guide);
   }
-  if (mapped.length===1 && mapped[0]===trail) {
-    actions.append(kmlDownload(place,trail));
-  } else if (mapped.length) {
-    const toggle=trailAction('button','kml-toggle','download','Download KML');
-    toggle.type='button';
-    const choices=el('div','kml-options');
-    choices.id='kml-options-'+place.id+'-'+trailSlug(group);
-    choices.hidden=true;
-    for (const option of mapped) {
-      choices.append(kmlDownload(place,option,option.code+' · '+routeOptionLabel(group,option)));
-    }
-    toggle.setAttribute('aria-controls',choices.id);
-    toggle.setAttribute('aria-expanded','false');
-    toggle.onclick=()=>{
-      choices.hidden=!choices.hidden;
-      toggle.setAttribute('aria-expanded',String(!choices.hidden));
-    };
-    actions.append(toggle,choices);
-  }
+  const record=window.ATLAS_TRACKS?.[place.id]?.[trail.code];
+  if (record) actions.append(kmlDownload(place,trail,record));
   return actions.childElementCount ? actions : null;
 }
 function trailList(place,groups) {
@@ -559,8 +538,6 @@ function trailList(place,groups) {
       row.append(preview);
     }
     row.append(copy);
-    const actions=trailActions(place,t,group);
-    if (actions) row.append(actions);
     list.append(row);
   }
   return list;
