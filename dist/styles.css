@@ -169,6 +169,16 @@ dialog .snapshot{font-size:.8rem;margin-top:16px;color:#657263}
 .trail-title{font-size:clamp(2rem,3vw,2.6rem);overflow-wrap:anywhere}
 .trail-status{margin:10px 0 0;color:#824127;font-weight:650}
 .trail-overview{display:grid;gap:18px;padding:22px 25px}
+.route-options{display:grid;gap:5px}
+.route-options h3{margin:0 0 3px;font-size:.95rem}
+.route-option{display:flex;align-items:center;gap:10px;padding:8px 11px;border:1px solid var(--line);border-radius:5px;color:var(--ink);text-decoration:none;font-size:.92rem}
+.route-option:hover{background:#f2f5eb}
+.route-option[aria-current]{background:#eaf1e4;border-color:#789674}
+.route-option::before{content:"";flex:none;width:10px;height:10px;border:1px solid #81927f;border-radius:50%}
+.route-option[aria-current]::before{background:var(--forest);border-color:var(--forest)}
+.option-words{display:grid;gap:1px;font-weight:600;min-width:0}
+.option-code,.option-length{color:var(--muted);font-size:.8rem}
+.option-length{margin-left:auto;white-space:nowrap}
 .overview-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin:0;padding:0 0 18px;border-bottom:1px solid var(--line)}
 .overview-facts dt{color:var(--muted);font-size:.88rem}
 .overview-facts dd{margin:3px 0 0;font-weight:650}

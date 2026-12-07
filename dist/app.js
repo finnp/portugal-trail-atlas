@@ -20,6 +20,8 @@ const tint = count => bins.findLast(bin => count >= bin.min).color;
 const features = ATLAS.features;
 const places = features.map(f => f.properties);
 const byId = new Map(places.map(p => [p.id, p]));
+const groupForTrail=new Map();
+const groupsByPlace=new Map(places.map(p=>[p.id,groupTrails(p.trails)]));
 const counts = new Map();
 const circularOnly = $('circular-only');
 const formatCount = n => n.toLocaleString('en-GB');
@@ -31,8 +33,47 @@ let selectedTrail = null;
 let hover = null;
 let returnTo = null;
 
-function matchingTrails(place) {
-  return circularOnly.checked ? place.trails.filter(t=>t.form==='Circular') : place.trails;
+function baseCode(code) {
+  return code.replace(/^(PRC?\s*\d+)[.-]\d+(?=\s*[A-Z]|$)/i,'$1');
+}
+function groupTrails(trails) {
+  const groups=new Map();
+  const codeKey=code=>code.replace(/\s+/g,'').toUpperCase();
+  for (const trail of trails) {
+    const ref=codeKey(trail.code);
+    const parent=codeKey(trail.parentCode || baseCode(trail.code));
+    const candidates=parent===ref ? [] : trails.filter(t=>codeKey(t.code)===parent);
+    const main=candidates.length===1 ? candidates[0] : trail;
+    // Length alternatives and named approaches can share a trail without a designated main option.
+    const name=main.name.replace(/\s+\((?:curto|médio|longo)\)$|\s+[-–—]\s+Vertente\s+.+$/i,'');
+    const peers=name!==main.name;
+    const key=peers ? codeKey(baseCode(main.code))+'|'+name : main;
+    if (!groups.has(key)) groups.set(key,{name,main,peers,options:[]});
+    const group=groups.get(key);
+    group.options.push(trail);
+    groupForTrail.set(trail,group);
+  }
+  for (const group of groups.values()) {
+    if (group.options.length===1) {
+      group.name=group.main.name;
+      group.peers=false;
+    }
+    if (group.peers) {
+      group.options.sort((a,b)=>Number(a.distance)-Number(b.distance) || byName(a.name,b.name));
+      group.main=group.options[0];
+    } else {
+      group.options.sort((a,b)=>Number(b===group.main)-Number(a===group.main) || byName(a.code,b.code));
+    }
+    group.code=group.peers ? baseCode(group.main.code) : group.main.code;
+  }
+  return [...groups.values()];
+}
+function listOption(group) {
+  const options=circularOnly.checked ? group.options.filter(t=>t.form==='Circular') : group.options;
+  return options.find(t=>t.status==='listed') || options[0];
+}
+function matchingGroups(place,status='listed') {
+  return groupsByPlace.get(place.id).filter(g=>listOption(g)?.status===status);
 }
 function trailCountLabel(n) {
   return n+' '+(circularOnly.checked ? 'circular ' : '')+plural(n);
@@ -40,10 +81,10 @@ function trailCountLabel(n) {
 function refreshCounts() {
   const nationalRoutes=new Set();
   for (const p of places) {
-    const active=matchingTrails(p).filter(t=>t.status==='listed');
+    const active=matchingGroups(p);
     counts.set(p.id,active.length);
     // Shared routes count once nationally and once in each participating municipality.
-    for (const t of active) {
+    for (const {main:t} of active) {
       nationalRoutes.add(t.relation ? 'relation:'+t.relation : [normalize(t.code),normalize(t.name),t.form || ''].join('|'));
     }
   }
@@ -397,30 +438,40 @@ function trackOutline(track) {
   return svg;
 }
 
-function trailHash(place,trail) {
-  const slug=normalize(trail.code+' '+trail.name).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-  return '#'+place.id+'/'+slug;
+function trailSlug(trail) {
+  return normalize(trail.code+' '+trail.name).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 }
-
-function trailList(place,trails) {
+function trailHash(place,trail) {
+  const group=groupForTrail.get(trail);
+  const page='#'+place.id+'/'+trailSlug(group);
+  return trail===group.main ? page : page+'?option='+trailSlug(trail);
+}
+function trailList(place,groups) {
   const list=el('ul','detail-list');
-  for (const t of [...trails].sort((a,b)=>byName(a.code,b.code)||byName(a.name,b.name))) {
+  for (const group of [...groups].sort((a,b)=>byName(a.code,b.code)||byName(a.name,b.name))) {
+    const t=listOption(group);
     const row=el('li','trail-row');
     const track=tracks.get(t);
     const copy=el('div','trail-copy');
     const heading=el('div','trail-heading');
-    heading.append(el('span','trail-code',t.code),osmIndicator(t));
-    const name=el('a','trail-name',t.name);
+    heading.append(el('span','trail-code',group.code));
+    if (!group.peers) heading.append(osmIndicator(t));
+    const name=el('a','trail-name',group.name);
     name.lang='pt';
     name.href=trailHash(place,t);
+    name.dataset.group=trailSlug(group);
     copy.append(heading,name);
     const facts=[];
-    if (t.distance) facts.push(t.distance+' km');
-    if (t.form) facts.push(t.form);
+    if (group.peers) {
+      const distances=group.options.map(option=>Number(option.distance));
+      if (distances.every(n=>Number.isFinite(n) && n>0)) facts.push(Math.min(...distances)+'–'+Math.max(...distances)+' km');
+    } else if (t.distance) facts.push(t.distance+' km');
+    if (t.form && (!group.peers || group.options.every(option=>option.form===t.form))) facts.push(t.form);
+    if (group.options.length>1) facts.push(group.options.length+' route options');
     if (t.status==='closed') facts.push('Flagged unavailable');
     if (track?.record.approximate) facts.push('Approximate track');
     if (facts.length) copy.append(el('span','trail-meta',facts.join(' · ')));
-    if (t.guideDetails) copy.append(trailFacts(t));
+    if (t.guideDetails && !group.peers) copy.append(trailFacts(t));
     if (track) {
       row.classList.add('with-track');
       const preview=el('span','track-preview');
@@ -434,9 +485,8 @@ function trailList(place,trails) {
   return list;
 }
 function renderDetail(p) {
-  const matching=matchingTrails(p);
-  const active=matching.filter(t=>t.status==='listed');
-  const closed=matching.filter(t=>t.status==='closed');
+  const active=matchingGroups(p);
+  const closed=matchingGroups(p,'closed');
   const intro=el('div','detail-intro');
   const title=el('h2','detail-title',p.name);
   title.setAttribute('tabindex','-1');title.lang='pt';
@@ -466,15 +516,40 @@ function renderDetail(p) {
   content.scrollTop=0;
   return title;
 }
+function routeOptions(place,group,selectedOption) {
+  const nav=el('nav','route-options');
+  nav.setAttribute('aria-label','Route options');
+  nav.append(el('h3',null,'Route options'));
+  for (const option of group.options) {
+    let label=option.name;
+    if (option.name.startsWith(group.name)) {
+      label=option.name.slice(group.name.length).replace(/^\s*[-–—]\s*/,'').trim();
+      const lengths={'(curto)':'Short route','(médio)':'Medium route','(longo)':'Long route'};
+      label=lengths[label] || label || 'Main route';
+    }
+    const link=el('a','route-option');
+    link.href=trailHash(place,option);
+    if (option===selectedOption) link.setAttribute('aria-current','true');
+    const words=el('span','option-words');
+    words.append(el('span','option-code',option.code),el('span',null,label));
+    link.append(words);
+    if (option.distance) link.append(el('span','option-length',option.distance+' km'));
+    nav.append(link);
+  }
+  return nav;
+}
+
 function renderTrail(place,trail) {
+  const group=groupForTrail.get(trail);
   const intro=el('div','detail-intro');
-  const title=el('h2','detail-title trail-title',trail.name);
+  const title=el('h2','detail-title trail-title',group.name);
   title.tabIndex=-1;
   title.lang='pt';
-  intro.append(el('span','trail-code',trail.code),title,el('p','detail-meta',place.name+' · '+place.district+' district'));
+  intro.append(el('span','trail-code',group.code),title,el('p','detail-meta',place.name+' · '+place.district+' district'));
   if (trail.status==='closed') intro.append(el('p','trail-status','Flagged unavailable'));
 
   const body=el('div','trail-overview');
+  if (group.options.length>1) body.append(routeOptions(place,group,trail));
   const facts=trailFacts(trail,true);
   if (facts.childElementCount) body.append(facts);
   const track=tracks.get(trail);
@@ -522,7 +597,7 @@ function selectPlace(id,{trail=null,zoom=false,scroll=false,focus=false,history=
   $('back-label').textContent=trail ? place.name+' trails' : 'All municipalities';
   $('browse').hidden=true;$('detail').hidden=false;
   const title=trail ? renderTrail(place,trail) : renderDetail(place);
-  document.title=(trail ? trail.name+' · ' : '')+place.name+' · Trilhos';
+  document.title=(trail ? groupForTrail.get(trail).name+' · ' : '')+place.name+' · Trilhos';
   if (zoom) {
     if (activeTrack) zoomToTrack(activeTrack);
     else map.fitBounds(layer.getBounds(),{padding:mobile.matches?[24,30]:[50,55],maxZoom:trackedPlaces.has(id)?detailZoom:10,animate:false});
@@ -535,12 +610,14 @@ function selectPlace(id,{trail=null,zoom=false,scroll=false,focus=false,history=
   if (focus) {
     title.classList.toggle('keyboard-selection',focus==='keyboard');
     const origin=!trail && previous===id && previousTrail &&
-      $('detail-content').querySelector('.trail-name[href="'+trailHash(place,previousTrail)+'"]');
+      $('detail-content').querySelector('.trail-name[data-group="'+trailSlug(groupForTrail.get(previousTrail))+'"]');
     if (origin) {
       const closedList=origin.closest('details');
       if (closedList) closedList.open=true;
       origin.focus({preventScroll:true});
       origin.scrollIntoView({block:'nearest'});
+    } else if (trail && previousTrail && groupForTrail.get(trail)===groupForTrail.get(previousTrail)) {
+      ($('detail-content').querySelector('.route-option[aria-current]') || title).focus({preventScroll:true});
     } else title.focus({preventScroll:true});
   }
 }
@@ -563,10 +640,15 @@ $('back').onclick=()=>{
 };
 $('view-map').onclick=()=>$('map').scrollIntoView({block:'start'});
 function restoreLocation(focus=false) {
-  const [id]=location.hash.slice(1).split('/');
+  const [path,query]=location.hash.slice(1).split('?');
+  const [id,slug]=path.split('/');
   const place=byId.get(id);
   if (!place) return overview({focus});
-  const trail=place.trails.find(t=>trailHash(place,t)===location.hash);
+  const group=groupsByPlace.get(id).find(g=>trailSlug(g)===slug);
+  const option=new URLSearchParams(query).get('option');
+  const trail=group ? group.options.find(t=>trailSlug(t)===option) || group.main
+                    : place.trails.find(t=>trailSlug(t)===slug);
+  if (trail && trailHash(place,trail)!==location.hash) window.history.replaceState(null,'',trailHash(place,trail));
   selectPlace(id,{trail,zoom:true,focus,scroll:!!trail,history:false});
 }
 window.addEventListener('hashchange',()=>restoreLocation(true));

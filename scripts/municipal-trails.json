@@ -201,6 +201,7 @@
     {
       "code": "PR5 GDM",
       "name": "Derivação Parque de Merendas do Covelo",
+      "parentCode": "PR5 GDM-PRD",
       "distance": "2",
       "form": "Linear",
       "officialUrl": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=10"
