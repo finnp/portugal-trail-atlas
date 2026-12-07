@@ -7,7 +7,7 @@
   <meta name="description" content="Explore mainland Portugal’s short walking routes by municipality.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c3d31'/%3E%3Cpath d='M6 9h20v6H6z' fill='%23f1c74c'/%3E%3Cpath d='M6 18h20v6H6z' fill='%23dd6145'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="styles.css">
-  <script defer src="vendor/leaflet.js"></script><script defer src="atlas-data.js"></script><script defer src="app.js"></script>
+  <script defer src="vendor/leaflet.js"></script><script defer src="atlas-data.js"></script><script defer src="tracks/0607.js"></script><script defer src="app.js"></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -32,8 +32,11 @@
         <div class="zoom-group"><button id="zoom-in" aria-label="Zoom in" title="Zoom in"><svg><use href="#i-plus"/></svg></button><button id="zoom-out" aria-label="Zoom out" title="Zoom out"><svg><use href="#i-minus"/></svg></button></div>
         <button id="fit" aria-label="Fit mainland Portugal" title="Fit mainland Portugal"><svg><use href="#i-fit"/></svg></button>
       </div>
-      <aside class="legend" aria-label="Map legend"><div class="legend-title" id="legend-title">Trails per municipality</div><div id="legend-scale"></div></aside>
-      <span class="map-credit">DGT · Natural Earth · Mapzen</span>
+      <aside class="legend" id="map-legend" aria-label="Map legend"><div class="legend-title" id="legend-title">Trails per municipality</div><div id="legend-scale"></div>
+        <div id="track-key" hidden><span>GPX track</span><span class="approximate" hidden>Approximate</span></div>
+      </aside>
+      <span class="map-credit" id="atlas-credit">DGT · Natural Earth · Mapzen</span>
+      <span class="map-credit" id="terrain-credit" hidden><span id="terrain-unavailable" role="status" hidden>Terrain tiles unavailable · </span><a href="https://github.com/sletuffe/OpenTopoMap" target="_blank" rel="noopener">© OpenTopoMap-R</a> · <a href="https://openmaps.fr/donate" target="_blank" rel="noopener">♥ Donation</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></span>
     </section>
     <aside class="sidebar" id="sidebar" aria-label="Trail directory">
       <section id="browse">
@@ -63,6 +66,7 @@
     <h3>Which trails are counted?</h3>
     <p>The atlas lists mainland PR and PRC routes from the OpenStreetMap Wiki, with additional local routes from the sources below. Former routes and those flagged as unavailable appear separately. Counts include listed variants and count shared routes once in the mainland total.</p>
     <p>The circular filter includes routes described as circular by their source.</p>
+    <p>Zoom in on Lousã to see individual tracks. Select a route outline in the sidebar to locate it on the map. Dashed tracks (PR11–PR13) were traced from the parish map and are approximate.</p>
     <h3>What do the mapping icons mean?</h3>
     <p>The face beside OSM shows how completely the OpenStreetMap Wiki says the trail is mapped.</p>
     <ul id="mapping-legend"></ul>
