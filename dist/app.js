@@ -74,7 +74,7 @@ function pane(name,z) {
 }
 pane('land',205);
 pane('grid',210);
-pane('municipalities',400);
+pane('municipalities','var(--municipality-pane-z, 400)');
 pane('relief',430);
 pane('localRelief',431);
 pane('terrainTiles',432);
@@ -87,7 +87,7 @@ L.geoJSON(ATLAS.land.map(geometry=>({type:'Feature',geometry})),{
   pane:'land',interactive:false,style:{stroke:true,color:'#b7baa4',weight:.65,fill:true,fillColor:'#e9e9d9',fillOpacity:1}
 }).addTo(map);
 L.imageOverlay('relief.webp',[[34.307143856288036,-14.0625],[47.04018214480666,0]],{pane:'relief',interactive:false,opacity:.83}).addTo(map);
-const detailZoom=10;
+const detailZoom=12;
 const tileOptions={minZoom:detailZoom,maxZoom:17,noWrap:true,updateWhenIdle:true};
 const terrain=L.layerGroup([
   L.imageOverlay('lousa-relief.webp',[[40.003,-8.410],[40.225,-8.070]],{pane:'localRelief',interactive:false,alt:''})
@@ -224,8 +224,8 @@ function redrawLabels() {
     map.hasLayer(track.group) && map.getBounds().intersects(track.line.getBounds()));
   $('legend-title').hidden=terrainView;
   $('legend-scale').hidden=terrainView;
-  $('map-legend').hidden=terrainView && !visibleTracks.length;
-  $('track-key').hidden=!visibleTracks.length;
+  $('track-key').hidden=!terrainView;
+  $('gpx-key').hidden=!visibleTracks.length;
   $('track-key').querySelector('.approximate').hidden=!visibleTracks.some(track=>track.record.approximate);
   if (zoom<8.5) {
     for (const [name,lat,lng,min] of placesOnMap) if (zoom>=min) label([lat,lng],name,'city-label',[5,8],name.length*7+18);

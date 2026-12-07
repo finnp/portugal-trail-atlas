@@ -1,6 +1,6 @@
 # Trilhos
 
-An interactive atlas of mainland Portugal’s PR and PRC walking routes, drawn from the OpenStreetMap Wiki and supplemented with local route records. At zoom level 10 the municipality shading gives way to terrain and available GPX tracks. The hosted map shades [Mapzen elevation tiles on AWS](https://registry.opendata.aws/terrain-tiles/) and overlays roads, paths and place names from OpenStreetMap. The municipality map, GPX tracks and a Lousã relief image also work offline by opening `dist/index.html`.
+An interactive atlas of mainland Portugal’s PR and PRC walking routes, drawn from the OpenStreetMap Wiki and supplemented with local route records. At zoom level 12 the municipality shading gives way to terrain and available GPX tracks. Concelho boundaries remain visible as purple outlines beneath the tracks. The hosted map shades [Mapzen elevation tiles on AWS](https://registry.opendata.aws/terrain-tiles/) and overlays roads, paths and place names from OpenStreetMap. The municipality map, GPX tracks and a Lousã relief image also work offline by opening `dist/index.html`.
 
 ## Data
 
@@ -12,7 +12,7 @@ The same file includes Santa Maria da Feira’s PR2. Its distance and circular c
 
 Lousã’s PR1–PR10 and their numbered variants come from the [municipal walking network](https://cm-lousa.pt/atividades-municipais/desporto/rede-percursos-pedestres-da-lousa/). The [Foz de Arouce e Casal de Ermio parish guide](https://pr-fozdearouceecasaldeermio.pt/) covers PR11–PR13. Coimbra’s routes are listed in the [Torres do Mondego parish directory](https://www.jf-torresdomondego.pt/freguesia/8-roteiro-turistico/body) with technical details from Turismo Região de Coimbra.
 
-Lousã’s 17 GPX outlines appear from zoom level 10. Each sidebar thumbnail uses the same geometry and zooms to that route. PR11–PR13 are approximate parish-map tracings and use dashed lines. To refresh the offline geometry from the existing Lousã trail map, run `python3 scripts/import_gpx.py 0607 ../lousa-trail-map/dist/routes.json`. This preserves GPX track segments and route points, keyed by municipality and trail code.
+Lousã’s 17 GPX tracks each have a sidebar thumbnail that uses the same geometry and zooms to that route. PR11–PR13 are approximate parish-map tracings and use dashed lines. To refresh the offline geometry from the existing Lousã trail map, run `python3 scripts/import_gpx.py 0607 ../lousa-trail-map/dist/routes.json`. This preserves GPX track segments and route points, keyed by municipality and trail code.
 
 Vila Nova de Gaia’s PR1 is mapped in the [Trilho do Rio Febros route relation](https://www.openstreetmap.org/relation/17637058). The 4.5 km linear itinerary is described in [Paulo Sousa Costa’s account of the trail](https://www.academia.edu/30313311/O_Trilho_do_Febros_um_percurso_que_a_Hist%C3%B3ria_revelou_).
 

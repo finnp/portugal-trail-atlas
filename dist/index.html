@@ -33,7 +33,7 @@
         <button id="fit" aria-label="Fit mainland Portugal" title="Fit mainland Portugal"><svg><use href="#i-fit"/></svg></button>
       </div>
       <aside class="legend" id="map-legend" aria-label="Map legend"><div class="legend-title" id="legend-title">Trails per municipality</div><div id="legend-scale"></div>
-        <div id="track-key" hidden><span>GPX track</span><span class="approximate" hidden>Approximate</span></div>
+        <div id="track-key" hidden><span class="boundary">Concelho boundary</span><span id="gpx-key" hidden>GPX track</span><span class="approximate" hidden>Approximate</span></div>
       </aside>
       <span class="map-credit" id="atlas-credit">DGT · Natural Earth · Mapzen</span>
       <span class="map-credit" id="terrain-credit" hidden><span id="terrain-unavailable" role="status" hidden>Live relief unavailable · </span><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Mapzen Terrain Tiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></span>
@@ -66,7 +66,7 @@
     <h3>Which trails are counted?</h3>
     <p>The atlas lists mainland PR and PRC routes from the OpenStreetMap Wiki, with additional local routes from the sources below. Former routes and those flagged as unavailable appear separately. Counts include listed variants and count shared routes once in the mainland total.</p>
     <p>The circular filter includes routes described as circular by their source.</p>
-    <p>Zoom in to switch from municipality boundaries to shaded terrain. In Lousã, select a route outline in the sidebar to locate the track. Dashed tracks (PR11–PR13) were traced from the parish map and are approximate.</p>
+    <p>At zoom level 12, shaded terrain and available GPX tracks appear. Thin purple lines mark concelho boundaries. In Lousã, select a route outline in the sidebar to locate the track. Dashed tracks (PR11–PR13) were traced from the parish map and are approximate.</p>
     <h3>What do the mapping icons mean?</h3>
     <p>The face beside OSM shows how completely the OpenStreetMap Wiki says the trail is mapped.</p>
     <ul id="mapping-legend"></ul>
