@@ -63,9 +63,8 @@ for (const bin of bins) {
 }
 
 const map = L.map('map', {
-  zoomControl:false, attributionControl:false, zoomSnap:.05, zoomDelta:.75,
-  minZoom:5,maxZoom:17, maxBounds:[[30,-20],[48,4]], maxBoundsViscosity:.85,
-  scrollWheelZoom:!mobile.matches
+  zoomControl:false, attributionControl:false,
+  minZoom:5,maxZoom:17, maxBounds:[[30,-20],[48,4]], maxBoundsViscosity:.85
 });
 function pane(name,z) {
   const p = map.createPane(name);
@@ -87,7 +86,7 @@ L.geoJSON(ATLAS.land.map(geometry=>({type:'Feature',geometry})),{
   pane:'land',interactive:false,style:{stroke:true,color:'#b7baa4',weight:.65,fill:true,fillColor:'#e9e9d9',fillOpacity:1}
 }).addTo(map);
 L.imageOverlay('relief.webp',[[34.307143856288036,-14.0625],[47.04018214480666,0]],{pane:'relief',interactive:false,opacity:.83}).addTo(map);
-const detailZoom=12;
+const detailZoom=11;
 const tileOptions={minZoom:detailZoom,maxZoom:17,noWrap:true,updateWhenIdle:true};
 const terrain=L.layerGroup([
   L.imageOverlay('lousa-relief.webp',[[40.003,-8.410],[40.225,-8.070]],{pane:'localRelief',interactive:false,alt:''})
@@ -236,9 +235,10 @@ function redrawLabels() {
     for (const [id,layer] of layers) {
       const count=counts.get(id);
       if (count===0) continue;
+      const rect=layer.getBounds();
+      if (!bounds.intersects(rect)) continue;
       const centre=layer.getCenter();
       if (!bounds.contains(centre)) continue;
-      const rect=layer.getBounds();
       const span=map.latLngToLayerPoint(rect.getNorthEast()).subtract(map.latLngToLayerPoint(rect.getSouthWest()));
       if (Math.abs(span.x)<18 || Math.abs(span.y)<15) continue;
       label(centre,String(count),'count-label',[10,10],20);
@@ -285,7 +285,7 @@ function renderDirectory() {
 }
 $('places').onclick=event=>{
   const row=event.target.closest('button[data-id]');
-  if (row) selectPlace(row.dataset.id,{zoom:true,focus:true});
+  if (row) selectPlace(row.dataset.id,{zoom:true,focus:event.detail===0?'keyboard':'pointer'});
 };
 $('query').oninput=renderDirectory;
 $('sort').onchange=renderDirectory;
@@ -467,9 +467,12 @@ function selectPlace(id,{zoom=false,scroll=false,focus=false,history=true}={}) {
   $('detail-filter').append($('route-filter'));
   $('browse').hidden=true;$('detail').hidden=false;
   const title=renderDetail(byId.get(id));
-  if (zoom) map.fitBounds(layer.getBounds(),{padding:mobile.matches?[24,30]:[50,55],maxZoom:trackedPlaces.has(id)?11.5:10,animate:false});
+  if (zoom) map.fitBounds(layer.getBounds(),{padding:mobile.matches?[24,30]:[50,55],maxZoom:trackedPlaces.has(id)?detailZoom:10,animate:false});
   if (history && location.hash!=='#'+id) window.history.pushState(null,'','#'+id);
-  if (focus) title.focus({preventScroll:true});
+  if (focus) {
+    title.classList.toggle('keyboard-selection',focus==='keyboard');
+    title.focus({preventScroll:true});
+  }
   if (scroll && mobile.matches) $('sidebar').scrollIntoView({block:'start'});
 }
 function overview({focus=false}={}) {
