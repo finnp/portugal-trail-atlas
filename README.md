@@ -18,6 +18,8 @@ Lousã’s 17 GPX tracks each have a sidebar thumbnail that uses the same geomet
 
 Vila Nova de Gaia’s PR1 is mapped in the [Trilho do Rio Febros route relation](https://www.openstreetmap.org/relation/17637058). The 4.5 km linear itinerary is described in [Paulo Sousa Costa’s account of the trail](https://www.academia.edu/30313311/O_Trilho_do_Febros_um_percurso_que_a_Hist%C3%B3ria_revelou_).
 
+Valongo’s offline PR4 track follows the [Porto à Vista route on OpenStreetMap](https://www.openstreetmap.org/relation/12913065) from Santa Justa to Couce. The mapped line measures 5.71 km. The [park’s archived leaflet](https://arquivo.pt/noFrame/replay/20250917184950id_/http://serrasdoporto.pt/wp-content/uploads/2022/03/VLG_DESD_PR-04_LR.pdf) lists the walk as 5.8 km. Track data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 Trail listings are adapted from [OpenStreetMap Wiki contributors](https://wiki.openstreetmap.org/wiki/Portugal/Percursos_Pedestres) under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). The atlas links the specific revision in its data dialog. Boundaries are simplified from the [Direção-Geral do Território](https://www.dgterritorio.gov.pt/cartografia/cartografia-tematica/caop). Surrounding coastlines come from [Natural Earth](https://www.naturalearthdata.com/). Shaded relief uses [Mapzen terrain tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
 
 The municipality detail panel links to verified council, tourism or local park guides where available. The URLs are keyed by CAOP municipality code in `scripts/municipal-guides.json` and travel with the offline snapshot.
