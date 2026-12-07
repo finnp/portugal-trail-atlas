@@ -126,6 +126,18 @@ a.osm-indicator:hover,a.osm-indicator:focus-visible{background:#edf1e8;border-ra
 a.trail-name{width:fit-content;text-decoration:underline;text-decoration-color:#9bb19b;text-underline-offset:3px}
 a.trail-name::after{content:"";position:absolute;inset:0}
 .trail-row .osm-indicator,.trail-row .guide-facts a{position:relative;z-index:1}
+.trail-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;align-items:stretch}
+.trail-row .trail-actions{grid-column:1/-1;position:relative;z-index:1}
+.trail-action{display:flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px;border:1px solid #264d3a;border-radius:6px;background:#264d3a;color:#fffef6;font:650 .83rem/1.25 var(--sans);text-align:center;text-decoration:none}
+.trail-action:hover{background:#193b2d}
+.trail-action svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.guide-action,.kml-options .trail-action{color:#2e503b;border-color:#a6b69e;background:#f7f9f0}
+.guide-action:hover,.kml-options .trail-action:hover{background:#e8efdf;border-color:#6f8569}
+.trail-action:only-child{grid-column:1/-1;justify-self:start;padding-inline:14px}
+.kml-toggle::after{content:"";width:5px;height:5px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(45deg);margin:-3px 0 0 1px}
+.kml-toggle[aria-expanded=true]::after{transform:rotate(225deg);margin-top:3px}
+.kml-options{grid-column:1/-1;display:grid;gap:5px}
+.kml-options .trail-action{justify-content:flex-start;text-align:left}
 a.trail-name:hover,a.trail-name:focus-visible{text-decoration-color:currentColor}
 .trail-meta{font-size:.81rem;color:#5a695b}
 .guide-facts{display:flex;flex-wrap:wrap;gap:2px 14px;margin:4px 0 0;font-size:.85rem}
@@ -186,7 +198,7 @@ dialog .snapshot{font-size:.8rem;margin-top:16px;color:#657263}
 .overview-track{margin:0;aspect-ratio:auto;padding:12px;gap:6px}
 .overview-track svg{width:145px;max-width:100%;height:100px;stroke-width:1.6}
 .overview-track span{color:var(--ink);font-size:.9rem;font-weight:650}
-.trail-overview .municipal-guide,.trail-overview .osm-indicator{justify-self:start;margin:0}
+.trail-overview .osm-indicator{justify-self:start;margin:0}
 .trail-overview .osm-indicator{padding:0;font-size:.9rem}
 .trail-overview .trail-meta{margin:-10px 0 0}
 .map-context{margin:0;color:var(--muted);font-size:.92rem}

@@ -446,6 +446,85 @@ function trailHash(place,trail) {
   const page='#'+place.id+'/'+trailSlug(group);
   return trail===group.main ? page : page+'?option='+trailSlug(trail);
 }
+const kmlUrls=new WeakMap();
+function trailAction(tag,cls,symbol,label) {
+  const action=el(tag,'trail-action '+cls);
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('aria-hidden','true');
+  const use=document.createElementNS(svg.namespaceURI,'use');
+  use.setAttribute('href','#i-'+symbol);
+  svg.append(use);
+  action.append(svg,el('span',null,label));
+  return action;
+}
+function kmlDownload(place,trail,label='Download KML') {
+  const record=window.ATLAS_TRACKS[place.id][trail.code];
+  if (!kmlUrls.has(trail)) {
+    const ns='http://www.opengis.net/kml/2.2';
+    const doc=document.implementation.createDocument(ns,'kml');
+    function append(parent,tag,value) {
+      const node=doc.createElementNS(ns,tag);
+      if (value!==undefined) node.textContent=value;
+      parent.appendChild(node);
+      return node;
+    }
+    const mark=append(doc.documentElement,'Placemark');
+    append(mark,'name',trail.code+' · '+trail.name);
+    const notes=[place.name];
+    if (record.approximate) notes.push('Approximate track traced from the parish map.');
+    if (trail.status==='closed') notes.push('Flagged unavailable.');
+    if (trail.officialUrl) notes.push('Trail guide: '+trail.officialUrl);
+    if (trail.relation) notes.push('© OpenStreetMap contributors · https://www.openstreetmap.org/relation/'+trail.relation);
+    append(mark,'description',notes.join('\n'));
+    const geometry=record.parts.length>1 ? append(mark,'MultiGeometry') : mark;
+    for (const part of record.parts) {
+      const line=append(geometry,'LineString');
+      append(line,'tessellate','1');
+      append(line,'coordinates',part.map(([lat,lon])=>lon+','+lat).join(' '));
+    }
+    const xml=new XMLSerializer().serializeToString(doc);
+    const file=new Blob([xml],{type:'application/vnd.google-earth.kml+xml;charset=utf-8'});
+    kmlUrls.set(trail,URL.createObjectURL(file));
+  }
+  const link=trailAction('a','kml-download','download',label);
+  link.href=kmlUrls.get(trail);
+  link.download=trailSlug(trail)+(record.approximate?'-approximate':'')+'.kml';
+  link.setAttribute('aria-label','Download KML for '+trail.code+' · '+trail.name);
+  return link;
+}
+function trailActions(place,trail,group=null) {
+  const options=group ? group.options.filter(t=>!circularOnly.checked || t.form==='Circular') : [trail];
+  const mapped=options.filter(t=>window.ATLAS_TRACKS?.[place.id]?.[t.code]);
+  if (group && !mapped.length) return null;
+  const actions=el('div','trail-actions');
+  const guideUrl=trail.officialUrl || place.guide?.url;
+  if (guideUrl) {
+    const label=trail.officialUrl ? 'Official trail guide' : (place.guide.label || 'Municipal trail guide');
+    const guide=trailAction('a','guide-action','book',/\.pdf(?:$|[?#])/i.test(guideUrl) ? label+' (PDF)' : label);
+    guide.href=guideUrl;guide.target='_blank';guide.rel='noopener';
+    actions.append(guide);
+  }
+  if (mapped.length===1 && mapped[0]===trail) {
+    actions.append(kmlDownload(place,trail));
+  } else if (mapped.length) {
+    const toggle=trailAction('button','kml-toggle','download','Download KML');
+    toggle.type='button';
+    const choices=el('div','kml-options');
+    choices.id='kml-options-'+place.id+'-'+trailSlug(group);
+    choices.hidden=true;
+    for (const option of mapped) {
+      choices.append(kmlDownload(place,option,option.code+' · '+routeOptionLabel(group,option)));
+    }
+    toggle.setAttribute('aria-controls',choices.id);
+    toggle.setAttribute('aria-expanded','false');
+    toggle.onclick=()=>{
+      choices.hidden=!choices.hidden;
+      toggle.setAttribute('aria-expanded',String(!choices.hidden));
+    };
+    actions.append(toggle,choices);
+  }
+  return actions.childElementCount ? actions : null;
+}
 function trailList(place,groups) {
   const list=el('ul','detail-list');
   for (const group of [...groups].sort((a,b)=>byName(a.code,b.code)||byName(a.name,b.name))) {
@@ -480,6 +559,8 @@ function trailList(place,groups) {
       row.append(preview);
     }
     row.append(copy);
+    const actions=trailActions(place,t,group);
+    if (actions) row.append(actions);
     list.append(row);
   }
   return list;
@@ -516,22 +597,22 @@ function renderDetail(p) {
   content.scrollTop=0;
   return title;
 }
+function routeOptionLabel(group,option) {
+  if (!option.name.startsWith(group.name)) return option.name;
+  const suffix=option.name.slice(group.name.length).replace(/^\s*[-–—]\s*/,'').trim();
+  const lengths={'(curto)':'Short route','(médio)':'Medium route','(longo)':'Long route'};
+  return lengths[suffix] || suffix || 'Main route';
+}
 function routeOptions(place,group,selectedOption) {
   const nav=el('nav','route-options');
   nav.setAttribute('aria-label','Route options');
   nav.append(el('h3',null,'Route options'));
   for (const option of group.options) {
-    let label=option.name;
-    if (option.name.startsWith(group.name)) {
-      label=option.name.slice(group.name.length).replace(/^\s*[-–—]\s*/,'').trim();
-      const lengths={'(curto)':'Short route','(médio)':'Medium route','(longo)':'Long route'};
-      label=lengths[label] || label || 'Main route';
-    }
     const link=el('a','route-option');
     link.href=trailHash(place,option);
     if (option===selectedOption) link.setAttribute('aria-current','true');
     const words=el('span','option-words');
-    words.append(el('span','option-code',option.code),el('span',null,label));
+    words.append(el('span','option-code',option.code),el('span',null,routeOptionLabel(group,option)));
     link.append(words);
     if (option.distance) link.append(el('span','option-length',option.distance+' km'));
     nav.append(link);
@@ -565,13 +646,8 @@ function renderTrail(place,trail) {
     body.append(preview);
     if (track.record.approximate) body.append(el('p','trail-meta','Approximate track traced from the parish map.'));
   } else body.append(el('p','map-context','The map shows the municipality boundary.'));
-  const guideUrl=trail.officialUrl || place.guide?.url;
-  if (guideUrl) {
-    const label=trail.officialUrl ? 'Official trail guide' : (place.guide.label || 'Municipal trail guide');
-    const guide=el('a','municipal-guide',/\.pdf(?:$|[?#])/i.test(guideUrl) ? label+' (PDF)' : label);
-    guide.href=guideUrl;guide.target='_blank';guide.rel='noopener';
-    body.append(guide);
-  }
+  const actions=trailActions(place,trail);
+  if (actions) body.append(actions);
   if (trail.relation || trail.wikiRating) body.append(osmIndicator(trail,'OpenStreetMap'));
   const content=$('detail-content');
   content.replaceChildren(intro,body);
