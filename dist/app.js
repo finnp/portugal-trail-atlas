@@ -25,7 +25,9 @@ const circularOnly = $('circular-only');
 const formatCount = n => n.toLocaleString('en-GB');
 const plural = n => n === 1 ? 'trail' : 'trails';
 const mobile = window.matchMedia('(max-width:740px)');
+const atlasTitle = document.title;
 let selected = null;
+let selectedTrail = null;
 let hover = null;
 let returnTo = null;
 
@@ -138,7 +140,6 @@ const municipalities = L.geoJSON(features,{
 const trackColors=['#953c27','#14616a','#624483','#845711','#196846','#864567','#375b86'];
 const tracks=new Map();
 const trackedPlaces=new Set();
-const previewButtons=new Map();
 let activeTrack=null;
 for (const place of places) {
   const records=window.ATLAS_TRACKS?.[place.id];
@@ -159,7 +160,7 @@ for (const place of places) {
       if (record.approximate) tip.append(el('span',null,'Approximate track'));
       return tip;
     },{className:'trail-tip',sticky:true,direction:'top'});
-    hit.on('click',()=>focusTrack(track,true));
+    hit.on('click',()=>selectPlace(place.id,{trail,zoom:true,scroll:true,focus:true}));
     tracks.set(trail,track);
     trackedPlaces.add(place.id);
   }
@@ -173,32 +174,19 @@ function updateTrackLayers() {
   $('atlas-credit').hidden=detailed;
   if (!detailed) $('terrain-unavailable').hidden=true;
   for (const {trail,group} of tracks.values()) {
-    const show=detailed && (!circularOnly.checked || trail.form==='Circular');
+    const show=detailed && (!circularOnly.checked || trail.form==='Circular' || trail===selectedTrail);
     if (show && !map.hasLayer(group)) group.addTo(map);
     if (!show && map.hasLayer(group)) group.remove();
   }
   if (activeTrack) activeTrack.line.bringToFront();
 }
 function setActiveTrack(track) {
-  if (activeTrack) {
-    activeTrack.line.setStyle({weight:3});
-    previewButtons.get(activeTrack)?.setAttribute('aria-pressed','false');
-  }
+  if (activeTrack) activeTrack.line.setStyle({weight:3});
   activeTrack=track;
-  if (track) {
-    track.line.setStyle({weight:5}).bringToFront();
-    previewButtons.get(track)?.setAttribute('aria-pressed','true');
-  }
+  if (track) track.line.setStyle({weight:5}).bringToFront();
 }
-function focusTrack(track,fromMap) {
-  if (selected!==track.place.id) selectPlace(track.place.id);
-  setActiveTrack(track);
-  if (fromMap) {
-    previewButtons.get(track)?.closest('li').scrollIntoView({block:'nearest'});
-  } else {
-    map.fitBounds(track.line.getBounds(),{padding:[35,40],maxZoom:16,animate:false});
-    if (mobile.matches) $('map').scrollIntoView({block:'start'});
-  }
+function zoomToTrack(track) {
+  map.fitBounds(track.line.getBounds(),{padding:[35,40],maxZoom:16,animate:false});
 }
 map.on('zoomend',updateTrackLayers);
 L.control.scale({position:'bottomright',imperial:false,maxWidth:78}).addTo(map);
@@ -293,11 +281,10 @@ circularOnly.onchange=()=>{
   refreshCounts();
   municipalities.setStyle(f=>style(f.properties));
   if (hover) layers.get(hover).getTooltip().update();
-  if (activeTrack && circularOnly.checked && activeTrack.trail.form!=='Circular') setActiveTrack(null);
   updateTrackLayers();
   redrawLabels();
   renderDirectory();
-  if (selected) renderDetail(byId.get(selected));
+  if (selected && !selectedTrail) renderDetail(byId.get(selected));
 };
 renderDirectory();
 
@@ -314,7 +301,7 @@ for (const [score,rating] of Object.entries(wikiRatings)) {
   item.append(face,score+'/4 · '+rating.description);
   $('mapping-legend').append(item);
 }
-function osmIndicator(trail) {
+function osmIndicator(trail,label='OSM') {
   const score=trail.wikiRating;
   const rating=wikiRatings[score];
   let status='No wiki mapping rating available';
@@ -325,7 +312,7 @@ function osmIndicator(trail) {
   const indicator=el(trail.relation ? 'a' : 'span','osm-indicator');
   const face=el('span','rating-face',rating?.face ?? '?');
   face.setAttribute('aria-hidden','true');
-  indicator.append(face,el('span','osm-label','OSM'));
+  indicator.append(face,el('span','osm-label',label));
   if (trail.relation) {
     indicator.href='https://www.openstreetmap.org/relation/'+trail.relation;
     indicator.target='_blank';indicator.rel='noopener';
@@ -338,16 +325,19 @@ function osmIndicator(trail) {
   return indicator;
 }
 
-function guideDetails(details,officialUrl) {
-  const list=el('dl','guide-facts');
-  for (const [label,value,source] of [
+function trailFacts(trail,full=false) {
+  const details=trail.guideDetails || {};
+  const list=el('dl',full?'overview-facts':'guide-facts');
+  const fields=[
     ['Walking time',details.duration,details.source],
     ['Difficulty',details.difficulty,details.difficultySource || details.source]
-  ]) {
+  ];
+  if (full) fields.unshift(['Distance',trail.distance && trail.distance+' km'],['Route type',trail.form]);
+  for (const [label,value,source] of fields) {
     if (!value) continue;
     const item=el('div');
     const description=el('dd');
-    if (source && source!==officialUrl) {
+    if (source && source!==trail.officialUrl) {
       const link=el('a',null,value);
       link.href=source;link.target='_blank';link.rel='noopener';
       description.append(link);
@@ -360,16 +350,7 @@ function guideDetails(details,officialUrl) {
   return list;
 }
 
-function trackPreview(track) {
-  const button=el('button','track-preview');
-  const label='Show '+track.trail.code+' · '+track.trail.name+' on the map';
-  button.type='button';
-  button.title=label;
-  button.setAttribute('aria-label',label);
-  button.setAttribute('aria-pressed',String(track===activeTrack));
-  button.style.setProperty('--track-color',track.color);
-  button.onclick=()=>focusTrack(track,false);
-
+function trackOutline(track) {
   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
   svg.setAttribute('viewBox','0 0 76 60');
   svg.setAttribute('aria-hidden','true');
@@ -385,12 +366,15 @@ function trackPreview(track) {
   }).join(' '));
   if (track.record.approximate) path.setAttribute('stroke-dasharray','3 3');
   svg.append(path);
-  button.append(svg);
-  previewButtons.set(track,button);
-  return button;
+  return svg;
 }
 
-function trailList(trails) {
+function trailHash(place,trail) {
+  const slug=normalize(trail.code+' '+trail.name).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  return '#'+place.id+'/'+slug;
+}
+
+function trailList(place,trails) {
   const list=el('ul','detail-list');
   for (const t of [...trails].sort((a,b)=>byName(a.code,b.code)||byName(a.name,b.name))) {
     const row=el('li','trail-row');
@@ -398,11 +382,9 @@ function trailList(trails) {
     const copy=el('div','trail-copy');
     const heading=el('div','trail-heading');
     heading.append(el('span','trail-code',t.code),osmIndicator(t));
-    const name=el(t.officialUrl ? 'a' : 'span','trail-name',t.name);
+    const name=el('a','trail-name',t.name);
     name.lang='pt';
-    if (t.officialUrl) {
-      name.href=t.officialUrl;name.target='_blank';name.rel='noopener';
-    }
+    name.href=trailHash(place,t);
     copy.append(heading,name);
     const facts=[];
     if (t.distance) facts.push(t.distance+' km');
@@ -410,10 +392,13 @@ function trailList(trails) {
     if (t.status==='closed') facts.push('Flagged unavailable');
     if (track?.record.approximate) facts.push('Approximate track');
     if (facts.length) copy.append(el('span','trail-meta',facts.join(' · ')));
-    if (t.guideDetails) copy.append(guideDetails(t.guideDetails,t.officialUrl));
+    if (t.guideDetails) copy.append(trailFacts(t));
     if (track) {
       row.classList.add('with-track');
-      row.append(trackPreview(track));
+      const preview=el('span','track-preview');
+      preview.style.setProperty('--track-color',track.color);
+      preview.append(trackOutline(track));
+      row.append(preview);
     }
     row.append(copy);
     list.append(row);
@@ -421,7 +406,6 @@ function trailList(trails) {
   return list;
 }
 function renderDetail(p) {
-  previewButtons.clear();
   const matching=matchingTrails(p);
   const active=matching.filter(t=>t.status==='listed');
   const closed=matching.filter(t=>t.status==='closed');
@@ -439,7 +423,7 @@ function renderDetail(p) {
   }
   const content=$('detail-content');
   content.replaceChildren(intro);
-  if (active.length) content.append(trailList(active));
+  if (active.length) content.append(trailList(p,active));
   else {
     let message='The atlas has no PR routes listed for this municipality.';
     if (circularOnly.checked) message='No trails in this count are marked circular.';
@@ -448,16 +432,57 @@ function renderDetail(p) {
   }
   if (closed.length) {
     const inactive=el('details','inactive');
-    inactive.append(el('summary',null,closed.length+' unavailable '+plural(closed.length)),trailList(closed));
+    inactive.append(el('summary',null,closed.length+' unavailable '+plural(closed.length)),trailList(p,closed));
     content.append(inactive);
   }
   content.scrollTop=0;
   return title;
 }
-function selectPlace(id,{zoom=false,scroll=false,focus=false,history=true}={}) {
-  if (!byId.has(id)) return;
+function renderTrail(place,trail) {
+  const intro=el('div','detail-intro');
+  const title=el('h2','detail-title trail-title',trail.name);
+  title.tabIndex=-1;
+  title.lang='pt';
+  intro.append(el('span','trail-code',trail.code),title,el('p','detail-meta',place.name+' · '+place.district+' district'));
+  if (trail.status==='closed') intro.append(el('p','trail-status','Flagged unavailable'));
+
+  const body=el('div','trail-overview');
+  const facts=trailFacts(trail,true);
+  if (facts.childElementCount) body.append(facts);
+  const track=tracks.get(trail);
+  if (track) {
+    const preview=el('button','track-preview overview-track');
+    preview.type='button';
+    preview.style.setProperty('--track-color',track.color);
+    preview.append(trackOutline(track),el('span',null,'Show track on map'));
+    preview.onclick=()=>{
+      zoomToTrack(track);
+      if (mobile.matches) $('map').scrollIntoView({block:'start'});
+    };
+    body.append(preview);
+    if (track.record.approximate) body.append(el('p','trail-meta','Approximate track traced from the parish map.'));
+  } else body.append(el('p','map-context','The map shows the municipality boundary.'));
+  const guideUrl=trail.officialUrl || place.guide?.url;
+  if (guideUrl) {
+    const label=trail.officialUrl ? 'Official trail guide' : (place.guide.label || 'Municipal trail guide');
+    const guide=el('a','municipal-guide',/\.pdf(?:$|[?#])/i.test(guideUrl) ? label+' (PDF)' : label);
+    guide.href=guideUrl;guide.target='_blank';guide.rel='noopener';
+    body.append(guide);
+  }
+  if (trail.relation || trail.wikiRating) body.append(osmIndicator(trail,'OpenStreetMap'));
+  const content=$('detail-content');
+  content.replaceChildren(intro,body);
+  content.scrollTop=0;
+  return title;
+}
+
+function selectPlace(id,{trail=null,zoom=false,scroll=false,focus=false,history=true}={}) {
+  const place=byId.get(id);
+  if (!place) return;
   const previous=selected;
-  if (previous!==id) setActiveTrack(null);
+  const previousTrail=selectedTrail;
+  selectedTrail=trail;
+  setActiveTrack(tracks.get(trail) || null);
   selected=id;
   returnTo=id;
   restyle(previous);restyle(id);
@@ -465,34 +490,58 @@ function selectPlace(id,{zoom=false,scroll=false,focus=false,history=true}={}) {
   layer.bringToFront();
   layer.closeTooltip();
   $('detail-filter').append($('route-filter'));
+  $('detail-filter').hidden=!!trail;
+  $('back-label').textContent=trail ? place.name+' trails' : 'All municipalities';
   $('browse').hidden=true;$('detail').hidden=false;
-  const title=renderDetail(byId.get(id));
-  if (zoom) map.fitBounds(layer.getBounds(),{padding:mobile.matches?[24,30]:[50,55],maxZoom:trackedPlaces.has(id)?detailZoom:10,animate:false});
-  if (history && location.hash!=='#'+id) window.history.pushState(null,'','#'+id);
+  const title=trail ? renderTrail(place,trail) : renderDetail(place);
+  document.title=(trail ? trail.name+' · ' : '')+place.name+' · Trilhos';
+  if (zoom) {
+    if (activeTrack) zoomToTrack(activeTrack);
+    else map.fitBounds(layer.getBounds(),{padding:mobile.matches?[24,30]:[50,55],maxZoom:trackedPlaces.has(id)?detailZoom:10,animate:false});
+  }
+  updateTrackLayers();
+  redrawLabels();
+  const hash=trail ? trailHash(place,trail) : '#'+id;
+  if (history && location.hash!==hash) window.history.pushState(null,'',hash);
+  if (scroll && mobile.matches) $('sidebar').scrollIntoView({block:'start'});
   if (focus) {
     title.classList.toggle('keyboard-selection',focus==='keyboard');
-    title.focus({preventScroll:true});
+    const origin=!trail && previous===id && previousTrail &&
+      $('detail-content').querySelector('.trail-name[href="'+trailHash(place,previousTrail)+'"]');
+    if (origin) {
+      const closedList=origin.closest('details');
+      if (closedList) closedList.open=true;
+      origin.focus({preventScroll:true});
+      origin.scrollIntoView({block:'nearest'});
+    } else title.focus({preventScroll:true});
   }
-  if (scroll && mobile.matches) $('sidebar').scrollIntoView({block:'start'});
 }
 function overview({focus=false}={}) {
+  selectedTrail=null;
   setActiveTrack(null);
+  document.title=atlasTitle;
   const previous=selected;selected=null;restyle(previous);
   $('browse-filter').append($('route-filter'));
   $('browse').hidden=false;$('detail').hidden=true;home();
   if (focus) ($('places').querySelector('[data-id="'+returnTo+'"]') || $('query')).focus({preventScroll:true});
 }
 $('back').onclick=()=>{
+  if (selectedTrail) {
+    selectPlace(selected,{zoom:true,focus:true,scroll:true});
+    return;
+  }
   window.history.pushState(null,'',location.pathname+location.search);
   overview({focus:true});
 };
 $('view-map').onclick=()=>$('map').scrollIntoView({block:'start'});
-function restoreLocation() {
-  const id=location.hash.slice(1);
-  if(byId.has(id)) selectPlace(id,{zoom:true,history:false});
-  else overview();
+function restoreLocation(focus=false) {
+  const [id]=location.hash.slice(1).split('/');
+  const place=byId.get(id);
+  if (!place) return overview({focus});
+  const trail=place.trails.find(t=>trailHash(place,t)===location.hash);
+  selectPlace(id,{trail,zoom:true,focus,scroll:!!trail,history:false});
 }
-window.addEventListener('popstate',restoreLocation);
+window.addEventListener('hashchange',()=>restoreLocation(true));
 if (location.hash) restoreLocation();
 
 const dialog=$('data-dialog');

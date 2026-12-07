@@ -24,7 +24,7 @@ Trail listings are adapted from [OpenStreetMap Wiki contributors](https://wiki.o
 
 The municipality detail panel links to verified council, tourism or local park guides where available. The URLs are keyed by CAOP municipality code in `scripts/municipal-guides.json` and travel with the offline snapshot.
 
-Trail names link to official route descriptions or published trail leaflets where available. The OSM button opens the trail’s OpenStreetMap relation. The importer matches links in `scripts/official-trails.json` by municipality, route code and trail name so variants can have their own destinations.
+Each trail has a shareable sidebar overview. Selecting its directory entry or map track opens the overview and fits the available track on the map. The overview includes route facts and links to the official guide and OpenStreetMap relation where available. The importer matches guide links in `scripts/official-trails.json` by municipality, route code and trail name so variants can have their own destinations.
 
 Optional walking times and difficulty ratings are stored with their source URLs in `scripts/trail-details.json`, using the same municipality, code and name keys. Each field appears independently when the official guide supplies it. Difficulty labels follow the publisher’s scale.
 Where the guide describes a different distance or route shape, the record can specify that itinerary so the displayed estimate and route agree.
