@@ -26,7 +26,7 @@ The municipality detail panel links to verified council, tourism or local park g
 
 Each trail has a shareable sidebar overview. Selecting its directory entry or map track opens the overview and fits the available track on the map. The overview includes route facts and links to the official guide and OpenStreetMap relation where available. The importer matches guide links in `scripts/official-trails.json` by municipality, route code and trail name so variants can have their own destinations.
 
-Optional walking times and difficulty ratings are stored with their source URLs in `scripts/trail-details.json`, using the same municipality, code and name keys. Each field appears independently when the official guide supplies it. Difficulty labels follow the publisher’s scale.
+Optional walking times and guide difficulty ratings are stored with their source URLs in `scripts/trail-details.json`, using the same municipality, code and name keys. Each field appears independently when the guide supplies it. The list and overview show an atlas grade from 1 (Very easy) to 5 (Very difficult). FCMP I–V map directly to 1–5, with III labelled Medium. Other one-based numeric scales use `1 + round(4 × (rating − 1) / (maximum − 1))`, with ties rounded upward. For example, 2/3 maps to 3/5. Low, low to moderate, moderate, moderate to high and high map to 1, 2, 3, 4 and 5 respectively. The overview also preserves the guide rating and its source.
 Where the guide describes a different distance or route shape, the record can specify that itinerary so the displayed estimate and route agree.
 
 ## Refresh the snapshot

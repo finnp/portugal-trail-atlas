@@ -325,13 +325,41 @@ function osmIndicator(trail,label='OSM') {
   return indicator;
 }
 
+const difficultyScale=[
+  {label:'Very easy',grades:['muito facil','low','baixo','baixa']},
+  {label:'Easy',grades:['facil','low to moderate','medio/baixo','media/baixa','baixo/medio','baixa/media']},
+  {label:'Medium',grades:['algo dificil','somewhat difficult','moderate','medio','media','moderado','moderada']},
+  {label:'Difficult',grades:['dificil','hard','moderate to high','medio/alto','media/alta']},
+  {label:'Very difficult',grades:['muito dificil','very hard','high','alto','alta']}
+];
+const fcmpLevels=['i','ii','iii','iv','v'];
+
+function atlasDifficulty(grade) {
+  if (!grade) return null;
+  const text=normalize(String(grade)).trim();
+  const fraction=text.match(/^(\d+)\s*\/\s*(\d+)$/);
+  if (fraction) {
+    const level=Number(fraction[1]), max=Number(fraction[2]);
+    if (max<2 || level<1 || level>max || !Number.isSafeInteger(max)) return null;
+    return 1+Math.round(4*(level-1)/(max-1));
+  }
+  const levelText=text.replace(/^fcmp\b[\s:–-]*/,'').replace(/^(?:level|nivel)\s+/,'');
+  if (text.startsWith('fcmp') && /^[1-5]$/.test(levelText)) return Number(levelText);
+  const roman=levelText.match(/\((?:nivel|level) ([iv]+)\)$/)?.[1] || levelText;
+  const fcmpIndex=fcmpLevels.indexOf(roman);
+  if (fcmpIndex!==-1) return fcmpIndex+1;
+  const index=difficultyScale.findIndex(({label,grades})=>label.toLowerCase()===text || grades.includes(text));
+  return index===-1 ? null : index+1;
+}
+
 function trailFacts(trail,full=false) {
   const details=trail.guideDetails || {};
   const list=el('dl',full?'overview-facts':'guide-facts');
-  const fields=[
-    ['Walking time',details.duration,details.source],
-    ['Difficulty',details.difficulty,details.difficultySource || details.source]
-  ];
+  const fields=[['Walking time',details.duration,details.source]];
+  const gradeSource=details.difficultySource || details.source;
+  const level=atlasDifficulty(details.difficulty);
+  if (level) fields.push(['Atlas difficulty',level+'/5 · '+difficultyScale[level-1].label,full ? null : gradeSource]);
+  if (full || !level) fields.push(['Guide rating',details.difficulty,gradeSource]);
   if (full) fields.unshift(['Distance',trail.distance && trail.distance+' km'],['Route type',trail.form]);
   for (const [label,value,source] of fields) {
     if (!value) continue;
