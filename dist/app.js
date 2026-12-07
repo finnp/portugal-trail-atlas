@@ -187,7 +187,7 @@ for (const place of places) {
   if (!records) continue;
   for (const trail of place.trails) {
     const record=records[trail.code];
-    if (!record || trail.status!=='listed') continue;
+    if (!record) continue;
     const family=Number(trail.code.match(/\d+/)?.[0] || 1);
     const color=trackColors[(family-1)%trackColors.length] || trackColors[0];
     const casing=L.polyline(record.parts,{pane:'trackCasings',interactive:false,color:'#fffbee',weight:5.5,opacity:.94});
@@ -215,7 +215,7 @@ function updateTrackLayers() {
   $('atlas-credit').hidden=detailed;
   if (!detailed) $('terrain-unavailable').hidden=true;
   for (const {trail,group} of tracks.values()) {
-    const show=detailed && (!circularOnly.checked || trail.form==='Circular' || trail===selectedTrail);
+    const show=detailed && (trail===selectedTrail || (trail.status==='listed' && (!circularOnly.checked || trail.form==='Circular')));
     if (show && !map.hasLayer(group)) group.addTo(map);
     if (!show && map.hasLayer(group)) group.remove();
   }
@@ -470,8 +470,9 @@ function kmlDownload(place,trail,record) {
     const mark=append(doc.documentElement,'Placemark');
     append(mark,'name',trail.code+' · '+trail.name);
     const notes=[place.name];
+    if (record.note) notes.push(record.note);
     if (record.approximate) notes.push('Approximate track traced from the parish map.');
-    if (trail.status==='closed') notes.push('Flagged unavailable.');
+    if (trail.status==='closed') notes.push(trail.closureUrl ? 'Trail closed. Closure notice: '+trail.closureUrl : 'Flagged unavailable.');
     if (trail.officialUrl) notes.push('Trail guide: '+trail.officialUrl);
     if (record.source) notes.push('Track source: '+record.source);
     else if (trail.relation) notes.push('© OpenStreetMap contributors · https://www.openstreetmap.org/relation/'+trail.relation);
@@ -605,7 +606,15 @@ function renderTrail(place,trail) {
   title.tabIndex=-1;
   title.lang='pt';
   intro.append(el('span','trail-code',group.code),title,el('p','detail-meta',place.name+' · '+place.district+' district'));
-  if (trail.status==='closed') intro.append(el('p','trail-status','Flagged unavailable'));
+  if (trail.status==='closed') {
+    const status=el('p','trail-status',trail.closureUrl ? 'Trail closed. ' : 'Flagged unavailable');
+    if (trail.closureUrl) {
+      const notice=el('a',null,'Closure notice');
+      notice.href=trail.closureUrl;notice.target='_blank';notice.rel='noopener';
+      status.append(notice);
+    }
+    intro.append(status);
+  }
 
   const body=el('div','trail-overview');
   if (group.options.length>1) body.append(routeOptions(place,group,trail));
@@ -622,6 +631,7 @@ function renderTrail(place,trail) {
       if (mobile.matches) $('map').scrollIntoView({block:'start'});
     };
     body.append(preview);
+    if (track.record.note) body.append(el('p','trail-meta',track.record.note));
     if (track.record.approximate) body.append(el('p','trail-meta','Approximate track traced from the parish map.'));
   } else body.append(el('p','map-context','The map shows the municipality boundary.'));
   const actions=trailActions(place,trail);

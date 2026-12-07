@@ -59,6 +59,15 @@
       "difficulty": "Moderate to high",
       "source": "https://aroucageopark.pt/percursos/cercanias-da-freita/"
     },
+    "PR6ARC | Caminho do Carteiro": {
+      "duration": "4 h",
+      "difficulty": "High",
+      "source": "https://aroucageopark.pt/percursos/caminho-do-carteiro/",
+      "itinerary": {
+        "status": "closed",
+        "closureUrl": "https://aroucageopark.pt/percursos/"
+      }
+    },
     "PR7ARC | Nas Escarpas da Mizarela": {
       "duration": "3 h 30 min",
       "difficulty": "Moderate to high",
@@ -70,7 +79,19 @@
       "source": "https://docs.montanhasmagicas.pt/Archive/Guias/Guia_Turistico-Montanhas_M%C3%A1gicas-WEB.pdf#page=29",
       "difficultySource": "https://aroucageopark.pt/percursos/rota-do-ouro-negro/",
       "itinerary": {
-        "form": "Linear"
+        "form": "Linear",
+        "status": "closed",
+        "closureUrl": "https://aroucageopark.pt/percursos/"
+      }
+    },
+    "PR10ARC | Rotas dos Aromas": {
+      "duration": "3 h 30 min",
+      "difficulty": "Low to moderate",
+      "source": "https://aroucageopark.pt/percursos/rotas-dos-aromas/",
+      "itinerary": {
+        "form": "Circular",
+        "status": "closed",
+        "closureUrl": "https://aroucageopark.pt/percursos/"
       }
     },
     "PR11ARC | Trilho das Levadas": {

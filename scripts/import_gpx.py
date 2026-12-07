@@ -39,6 +39,8 @@ def main():
         track = {"parts": read_parts(args.manifest.parent / route["gpx"])}
         if route.get("source"):
             track["source"] = route["source"]
+        if route.get("note"):
+            track["note"] = route["note"]
         if route.get("approximate"):
             track["approximate"] = True
         tracks[code] = track
