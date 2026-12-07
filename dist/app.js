@@ -473,7 +473,8 @@ function kmlDownload(place,trail,record) {
     if (record.approximate) notes.push('Approximate track traced from the parish map.');
     if (trail.status==='closed') notes.push('Flagged unavailable.');
     if (trail.officialUrl) notes.push('Trail guide: '+trail.officialUrl);
-    if (trail.relation) notes.push('© OpenStreetMap contributors · https://www.openstreetmap.org/relation/'+trail.relation);
+    if (record.source) notes.push('Track source: '+record.source);
+    else if (trail.relation) notes.push('© OpenStreetMap contributors · https://www.openstreetmap.org/relation/'+trail.relation);
     append(mark,'description',notes.join('\n'));
     const geometry=record.parts.length>1 ? append(mark,'MultiGeometry') : mark;
     for (const part of record.parts) {

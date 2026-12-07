@@ -37,6 +37,8 @@ def main():
         if code in tracks:
             raise ValueError(f"Duplicate route code {code}")
         track = {"parts": read_parts(args.manifest.parent / route["gpx"])}
+        if route.get("source"):
+            track["source"] = route["source"]
         if route.get("approximate"):
             track["approximate"] = True
         tracks[code] = track

@@ -258,9 +258,35 @@
     }
   },
   "1315": {
+    "PR1 VLG | Corredor Ecológico": {
+      "duration": "3 h",
+      "difficulty": "Média",
+      "source": "https://arquivo.pt/noFrame/replay/20230901002909id_/http://serrasdoporto.pt/wp-content/uploads/2022/03/VLG_DESD_PR-01_LR.pdf"
+    },
+    "PR2 VLG | Trilho dos Romanos": {
+      "duration": "2 h",
+      "difficulty": "Média",
+      "source": "https://arquivo.pt/noFrame/replay/20250917184947id_/http://serrasdoporto.pt/wp-content/uploads/2022/03/VLG_DESD_PR-02_LR.pdf"
+    },
+    "PR3 VLG | Trilho do Castelo": {
+      "duration": "1 h",
+      "difficulty": "Média",
+      "source": "https://arquivo.pt/noFrame/replay/20230901002920id_/http://serrasdoporto.pt/wp-content/uploads/2022/03/VLG_DESD_PR-03_LR.pdf"
+    },
     "PR4VLG | Porto à Vista": {
+      "duration": "2 h",
       "difficulty": "Média",
       "source": "https://arquivo.pt/noFrame/replay/20250917184950id_/http://serrasdoporto.pt/wp-content/uploads/2022/03/VLG_DESD_PR-04_LR.pdf"
+    },
+    "PR5 VLG | Trilho de Pias": {
+      "duration": "1 h 30 min",
+      "difficulty": "Média",
+      "source": "https://arquivo.pt/noFrame/replay/20230901002928id_/http://serrasdoporto.pt/wp-content/uploads/2022/03/VLG_DESD_PR-05_LR.pdf"
+    },
+    "PR6 VLG-GDM | Trilho de Silveirinhos": {
+      "duration": "2 h",
+      "difficulty": "Média",
+      "source": "https://arquivo.pt/noFrame/replay/20230901002933id_/http://serrasdoporto.pt/wp-content/uploads/2022/03/VLG_DESD_PR-06_LR.pdf"
     }
   },
   "1816": {
