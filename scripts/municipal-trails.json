@@ -479,6 +479,12 @@
       "officialUrl": "https://geocatalogo.icnf.pt/catalogo_tema6.html"
     },
     {
+      "code": "PR12 ESP",
+      "name": "Trilho das Masseiras",
+      "officialUrl": "https://natural.pt/protected-areas/parque-natural-litoral-norte/pathways/tirlho-masseiras-vento-homem?locale=pt",
+      "distance": "6.9"
+    },
+    {
       "code": "PR1 EPS",
       "name": "Entre o Neiva e o Atlântico",
       "officialUrl": "https://natural.pt/protected-areas/parque-natural-litoral-norte/pathways/entre-neiva-atlantico-vento-ceu?locale=pt",
@@ -526,12 +532,6 @@
       "name": "Margens do Neiva",
       "relation": "6551186",
       "distance": "13.54"
-    },
-    {
-      "code": "PR12 ESP",
-      "name": "Trilho das Masseiras",
-      "relation": "6552743",
-      "distance": "7.4"
     },
     {
       "code": "PR11 ESP",
@@ -756,6 +756,13 @@
       "form": "Circular"
     },
     {
+      "code": "PR15 VMS-BGC",
+      "name": "Rota dos Mineiros de Argozelo",
+      "form": "Linear",
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr-15-vms-bgc-rota-dos-mineiros-de-argozelo",
+      "sharedRoute": "mineiros-de-argozelo"
+    },
+    {
       "code": "PR12 BGC",
       "name": "Rota da Veiga de Gostei",
       "officialUrl": "https://geoxxi.pt/percursos-pedestres-e-valorizacao-patrimonio-natural-cultural/"
@@ -855,6 +862,13 @@
       "code": "PR5 CRZ",
       "name": "Trilho de Vilarinho da Castanheira",
       "officialUrl": "https://www.arcgis.com/home/webmap/viewer.html?webmap=95786a5f90c34d2a8c03e23d4f8e8710"
+    },
+    {
+      "code": "PR5 CRZ",
+      "name": "Trilho das Quedas d'alto",
+      "officialUrl": "https://www.dareyouspot.com/Routes/Details/376/pr5-crz-trilho-das-quedas-d-alto",
+      "form": "Circular",
+      "distance": "13.03"
     }
   ],
   "0404": [
@@ -973,47 +987,42 @@
     {
       "code": "PR1 MGD",
       "name": "Trilho de São Cristovão",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/281/pr1-mgd-trilho-de-sao-cristovao",
-      "form": "Circular",
-      "distance": "10.94"
+      "officialUrl": "https://www.cm-mogadouro.pt/visitar/o-que-ver/percursos-pedestres?folders_list_67_folder_id=265"
     },
     {
       "code": "PR2 MGD",
       "name": "Trilho do Monóptero",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/287/pr2-mgd-trilho-do-monoptero",
-      "form": "Circular",
-      "distance": "16.18"
-    },
-    {
-      "code": "PR4 MGD",
-      "name": "Trilho da Faia da Água Alta",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/289/pr4-mgd-trilho-da-faia-da-agua-alta",
-      "form": "Circular",
-      "distance": "8.72"
-    },
-    {
-      "code": "PR5 MGD",
-      "name": "Trilho das Lendas",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/291/pr5-mgd-trilho-das-lendas",
-      "form": "Circular",
-      "distance": "10.48"
+      "officialUrl": "https://www.cm-mogadouro.pt/visitar/o-que-ver/percursos-pedestres?folders_list_67_folder_id=266"
     },
     {
       "code": "PR3 MGD",
       "name": "Trilho de São Fagundo",
-      "officialUrl": "https://natural.pt/protected-areas/parque-natural-douro-internacional/pathways/pr3-mgd-trilho-sao-fagundo?locale=pt",
-      "distance": "14.4",
-      "form": "Circular"
+      "officialUrl": "https://www.cm-mogadouro.pt/visitar/o-que-ver/percursos-pedestres?folders_list_67_folder_id=267"
+    },
+    {
+      "code": "PR4 MGD",
+      "name": "Trilho da Faia da Água Alta",
+      "officialUrl": "https://www.cm-mogadouro.pt/visitar/o-que-ver/percursos-pedestres?folders_list_67_folder_id=268"
+    },
+    {
+      "code": "PR5 MGD",
+      "name": "Trilho das Lendas",
+      "officialUrl": "https://www.cm-mogadouro.pt/visitar/o-que-ver/percursos-pedestres?folders_list_67_folder_id=269"
+    },
+    {
+      "code": "PR6 MGD",
+      "name": "Trilho do Castro e do Contrabando",
+      "officialUrl": "https://www.cm-mogadouro.pt/visitar/o-que-ver/percursos-pedestres?folders_list_67_folder_id=270"
     },
     {
       "code": "PR7 MGD",
       "name": "Trilho da Fraga do Sapato",
-      "relation": "19715389"
+      "officialUrl": "https://www.cm-mogadouro.pt/visitar/o-que-ver/percursos-pedestres?folders_list_67_folder_id=271"
     },
     {
       "code": "PR8 MGD",
       "name": "Trilho do Quartel",
-      "relation": "19715454"
+      "officialUrl": "https://www.cm-mogadouro.pt/visitar/o-que-ver/percursos-pedestres?folders_list_67_folder_id=272"
     }
   ],
   "0410": [
@@ -1026,39 +1035,73 @@
   ],
   "0411": [
     {
+      "code": "PR15 VMS-BGC",
+      "name": "Rota dos Mineiros de Argozelo",
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr-15-vms-bgc-rota-dos-mineiros-de-argozelo",
+      "form": "Linear",
+      "sharedRoute": "mineiros-de-argozelo"
+    },
+    {
+      "code": "PR15.1 VMS-BGC",
+      "name": "Rota dos Mineiros de Argozelo – Variante 15.1",
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr-15-vms-bgc-rota-dos-mineiros-de-argozelo",
+      "parentName": "Rota dos Mineiros de Argozelo",
+      "form": "Linear"
+    },
+    {
+      "code": "PR15 VMS-BGC",
+      "name": "Derivação São Bartolomeu",
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr-15-vms-bgc-rota-dos-mineiros-de-argozelo",
+      "parentName": "Rota dos Mineiros de Argozelo",
+      "form": "Linear"
+    },
+    {
       "code": "PR1 VMS",
       "name": "Pelas Margens do Rio Angueira",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/694/pr1-vms-pelas-margens-do-rio-angueira",
-      "form": "Circular",
-      "distance": "25.82"
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr1-vms-pelas-margens-do-rio-angueira"
     },
     {
       "code": "PR2 VMS",
       "name": "Pelas Ladeiras do Rio Sabor",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/695/pr2-vms-pelas-ladeiras-do-rio-sabor",
-      "form": "Circular",
-      "distance": "23.8"
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr2-vms-pelas-ladeiras-do-rio-sabor"
     },
     {
       "code": "PR3 VMS",
       "name": "Dos Pombais de Uva ao Castelo de Algoso",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/696/pr3-vms-dos-pombais-de-uva-ao-castelo-de-algoso",
-      "form": "Circular",
-      "distance": "19.09"
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr3-vms-dos-pombais-de-uva-ao-castelo-de-algoso"
+    },
+    {
+      "code": "PR3 VMS",
+      "name": "Variante Mora",
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr3-vms-dos-pombais-de-uva-ao-castelo-de-algoso",
+      "parentName": "Dos Pombais de Uva ao Castelo de Algoso",
+      "form": "Linear"
+    },
+    {
+      "code": "PR3 VMS",
+      "name": "Variante Algoso",
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr3-vms-dos-pombais-de-uva-ao-castelo-de-algoso",
+      "parentName": "Dos Pombais de Uva ao Castelo de Algoso",
+      "form": "Linear"
+    },
+    {
+      "code": "PR3 VMS",
+      "name": "Ramal Castelo de Algoso",
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr3-vms-dos-pombais-de-uva-ao-castelo-de-algoso",
+      "parentName": "Dos Pombais de Uva ao Castelo de Algoso",
+      "form": "Linear"
     },
     {
       "code": "PR4 VMS",
       "name": "Trilho do Castelo de Algoso",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/697/pr4-vms-trilho-do-castelo-de-algoso",
-      "form": "Circular",
-      "distance": "6.87"
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr4-vms-trilho-do-castelo-de-algoso",
+      "form": "Circular"
     },
     {
       "code": "PR6 VMS",
       "name": "Rota do Lobo Ibérico",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/698/pr6-vms-rota-do-lobo-iberico",
-      "form": "Circular",
-      "distance": "31.38"
+      "officialUrl": "https://www.valesdevimioso.pt/percursos-pedestres/poi/pr-6-vms-rota-do-lobo-iberico",
+      "form": "Circular"
     }
   ],
   "0412": [
@@ -1133,6 +1176,20 @@
   ],
   "0502": [
     {
+      "code": "PR3 CTB",
+      "name": "Caminho do Xisto de Sarzedas - Nos poços mineiros",
+      "distance": "14.9",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=2ce7c6bb-d4b7-403e-a8b4-aa6b9fb7b341",
+      "status": "closed",
+      "closureUrl": "https://www.outdooractive.pt/pt/route/caminhada/castelo-branco/pr3-ctb-caminho-do-xisto-de-sarzedas-nos-pocos-mineiros/36733409/"
+    },
+    {
+      "code": "PR2 CTB",
+      "name": "Caminho do Xisto de Martim Branco - Pela Ribeira de Almaceda",
+      "distance": "10.7",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=3241d756-8a37-4d5c-9479-1d5bfc742f67"
+    },
+    {
       "code": "PR4 CTB",
       "name": "Rota da Marateca",
       "distance": "13.5",
@@ -1154,12 +1211,6 @@
       "name": "Rota das Fontes e do Azeite",
       "officialUrl": "https://geoxxi.pt/percursos-pedestres-e-valorizacao-patrimonio-natural-cultural/",
       "distance": "11.4"
-    },
-    {
-      "code": "PR2 CTB",
-      "name": "Caminho do Xisto de Martim Branco - Pela Ribeira de Almaceda",
-      "distance": "10.7",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/castelo-branco/pr2-ctb-caminho-do-xisto-de-martim-branco-pela-ribeira-de-almaceda/36733369/"
     },
     {
       "code": "PR7 CTB",
@@ -1186,14 +1237,6 @@
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/castelo-branco/pr9-ctb-rota-ribeira-da-magueija/806287262/"
     },
     {
-      "code": "PR3 CTB",
-      "name": "Caminho do Xisto de Sarzedas - Nos poços mineiros",
-      "distance": "14.9",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/castelo-branco/pr3-ctb-caminho-do-xisto-de-sarzedas-nos-pocos-mineiros/36733409/",
-      "status": "closed",
-      "closureUrl": "https://www.outdooractive.pt/pt/route/caminhada/castelo-branco/pr3-ctb-caminho-do-xisto-de-sarzedas-nos-pocos-mineiros/36733409/"
-    },
-    {
       "code": "PR10 CTB",
       "name": "Rota da Sr.ª da Orada",
       "distance": "12.3",
@@ -1217,6 +1260,13 @@
     }
   ],
   "0503": [
+    {
+      "code": "PR1 CVL",
+      "name": "Caminho do Xisto de Sobral de São Miguel",
+      "distance": "10.1",
+      "form": "Circular",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=f19a53a4-15d5-4ed5-acf5-cbc485386f71"
+    },
     {
       "code": "PR14 CVL",
       "name": "Rota da Varanda dos Pastores",
@@ -1310,13 +1360,6 @@
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/covilha/pr9.1-cvl-variante-da-rota-dos-castanheiros/804379545/"
     },
     {
-      "code": "PR1 CVL",
-      "name": "Caminho do Xisto de Sobral de São Miguel",
-      "distance": "10.1",
-      "form": "Circular",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/covilha/pr1-cvl-caminho-do-xisto-de-sobral-de-sao-miguel/36733966/"
-    },
-    {
       "code": "PR16 CVL",
       "name": "Rota das Canadas  de Unhais",
       "officialUrl": "https://www.dareyouspot.com/Routes/Details/516/pr16-cvl-rota-das-canadas-de-unhais",
@@ -1344,6 +1387,18 @@
       "form": "Linear",
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/fundao/pr8-fnd-rota-do-carvalhal/805613356/",
       "distance": "2.1"
+    },
+    {
+      "code": "PR1 FND",
+      "name": "Caminho do Xisto da Barroca - Rota das gravuras rupestres",
+      "distance": "9.2",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=3040d4be-0ab4-4db9-814e-381de1d19755"
+    },
+    {
+      "code": "PR2 FND",
+      "name": "Caminho do Xisto de Janeiro de Cima - Ó da Barca!",
+      "distance": "10",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=ce4a950c-8560-4e0e-91ca-5cd6c7b7520d"
     },
     {
       "code": "PR13 FND",
@@ -1380,18 +1435,6 @@
       "name": "Caminho Histórico de Castelo Novo",
       "distance": "2.6",
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/fundao/pr11-fnd-caminho-historico-de-castelo-novo/806287333/"
-    },
-    {
-      "code": "PR1 FND",
-      "name": "Caminho do Xisto da Barroca - Rota das gravuras rupestres",
-      "distance": "9.2",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/fundao/pr1-fnd-caminho-do-xisto-da-barroca-rota-das-gravuras-rupestres/36733974/"
-    },
-    {
-      "code": "PR2 FND",
-      "name": "Caminho do Xisto de Janeiro de Cima - Ó da Barca!",
-      "distance": "10",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/fundao/pr-2-fnd-caminho-do-xisto-de-janeiro-de-cima-o-da-barca-/36733982/"
     },
     {
       "code": "PR4 FND",
@@ -1440,24 +1483,24 @@
   ],
   "0506": [
     {
-      "code": "PR3 OLR",
-      "name": "GeoRota do Orvalho",
-      "distance": "8.6",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/oleiros/pr3-olr-georota-do-orvalho/805613279/"
+      "code": "PR2 OLR",
+      "name": "Caminho do Xisto de Álvaro - Mui Nobre Villa",
+      "distance": "7.3",
+      "form": "Circular",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=72942984-1680-4af3-aad5-0152d0fd5a86"
     },
     {
       "code": "PR1 OLR",
       "name": "Caminho do Xisto de Álvaro - Nos Meandros do Zêzere",
       "distance": "6.4",
       "form": "Circular",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/oleiros/pr1-olr-caminho-do-xisto-de-alvaro-nos-meandros-do-zezere/36736521/"
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=48231fb7-bd35-475c-bc52-032387504681"
     },
     {
-      "code": "PR2 OLR",
-      "name": "Caminho do Xisto de Álvaro - Mui Nobre Villa",
-      "distance": "7.3",
-      "form": "Circular",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/oleiros/pr2-olr-caminho-do-xisto-de-alvaro-mui-nobre-villa/55348612/"
+      "code": "PR3 OLR",
+      "name": "GeoRota do Orvalho",
+      "distance": "8.6",
+      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/oleiros/pr3-olr-georota-do-orvalho/805613279/"
     },
     {
       "code": "PR4 OLR",
@@ -1535,6 +1578,12 @@
   ],
   "0508": [
     {
+      "code": "PR8 PNV",
+      "name": "Caminho do Xisto de Figueira - Por Muros de Xisto",
+      "distance": "6.4",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=0ef457e7-4d37-48d8-bf0f-68802fcdda33"
+    },
+    {
       "code": "PR2 PNV",
       "name": "Os Segredos do Vale do Almourão",
       "distance": "6.2",
@@ -1545,12 +1594,6 @@
       "name": "Rota das Conheiras",
       "distance": "10.7",
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/proenca-a-nova/pr3-pnv-rota-das-conheiras/805613289/"
-    },
-    {
-      "code": "PR8 PNV",
-      "name": "Caminho do Xisto de Figueira - Por Muros de Xisto",
-      "distance": "6.4",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/proenca-a-nova/pr8-pnv-caminho-do-xisto-de-figueira-por-muros-de-xisto/36736744/"
     },
     {
       "code": "PR7 PNV",
@@ -1700,12 +1743,46 @@
   ],
   "0601": [
     {
-      "code": "PR2 AGN",
-      "name": "Percurso Pedestre Os Povos das Ribeiras de Piodam",
+      "code": "PR2.1 AGN",
+      "name": "Percurso Pedestre Os Povos das Ribeiras de Piodam — Variante 2.1",
       "officialUrl": "https://www.visitarganil.pt/diretorio/pr2-agn-percurso-pedestre-os-povos-das-ribeiras-de-piodam/",
       "status": "closed",
-      "distance": "12.4",
+      "closureUrl": "https://www.visitarganil.pt/diretorio/pr2-agn-percurso-pedestre-os-povos-das-ribeiras-de-piodam/",
+      "distance": "2.6"
+    },
+    {
+      "code": "PR2 AGN",
+      "name": "Percurso Pedestre Os Povos das Ribeiras de Piodam",
+      "distance": "10",
+      "form": "Circular",
+      "officialUrl": "https://www.visitarganil.pt/diretorio/pr2-agn-percurso-pedestre-os-povos-das-ribeiras-de-piodam/",
+      "status": "closed",
       "closureUrl": "https://www.visitarganil.pt/diretorio/pr2-agn-percurso-pedestre-os-povos-das-ribeiras-de-piodam/"
+    },
+    {
+      "code": "PR5.1 AGN",
+      "name": "Entre o Alva e a Ribeira da Mata — Variante 5.1",
+      "officialUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
+      "status": "closed",
+      "closureUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
+      "distance": "7.7"
+    },
+    {
+      "code": "PR5 AGN",
+      "name": "Entre o Alva e a Ribeira da Mata",
+      "distance": "11.6",
+      "form": "Circular",
+      "officialUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
+      "status": "closed",
+      "closureUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/"
+    },
+    {
+      "code": "PR5.2 AGN",
+      "name": "Entre o Alva e a Ribeira da Mata — Variante 5.2",
+      "officialUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
+      "status": "closed",
+      "closureUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
+      "distance": "2.3"
     },
     {
       "code": "PR3 AGN",
@@ -1722,27 +1799,6 @@
       "status": "closed",
       "distance": "8.0",
       "closureUrl": "https://www.visitarganil.pt/diretorio/pr4-agn-caminho-do-xisto-de-vila-cova-de-alva/"
-    },
-    {
-      "code": "PR5 AGN",
-      "name": "Entre o Alva e a Ribeira da Mata",
-      "officialUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
-      "status": "closed",
-      "distance": "21.5",
-      "closureUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/"
-    },
-    {
-      "code": "PR2.1 AGN",
-      "name": "Trilho dos Povos das Ribeiras de Piodam - Variante",
-      "relation": "9922219",
-      "distance": "2.7"
-    },
-    {
-      "code": "PR5.1 AGN",
-      "name": "Entre o Alva e a Ribeira da Mata - Variante",
-      "relation": "13943907",
-      "form": "Circular",
-      "distance": "7.7"
     }
   ],
   "0602": [
@@ -2021,6 +2077,12 @@
   ],
   "0608": [
     {
+      "code": "PR1 MIR",
+      "name": "Rota dos Museus",
+      "distance": "19.1",
+      "officialUrl": "https://www.cm-mira.pt/node/138"
+    },
+    {
       "code": "PR2 MIR",
       "name": "Rota dos Moinhos",
       "distance": "8.5",
@@ -2047,16 +2109,16 @@
   ],
   "0609": [
     {
-      "code": "PR2 MCV",
-      "name": "Caminho do Xisto do Gondramaz - Nos Passos do Moleiro",
-      "distance": "5.5",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/miranda-do-corvo/pr2-mcv-caminho-do-xisto-do-gondramaz-nos-passos-do-moleiro/36735804/"
-    },
-    {
       "code": "PR1 MCV",
       "name": "Caminho do Xisto Acessível do Gondramaz",
       "distance": "0.5",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/miranda-do-corvo/pr1-mcv-caminho-do-xisto-acessivel-do-gondramaz/36735450/"
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=85c5a37b-8206-4da4-8a97-c3907431aa3c"
+    },
+    {
+      "code": "PR2 MCV",
+      "name": "Caminho do Xisto do Gondramaz - Nos Passos do Moleiro",
+      "distance": "5.5",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=0e39bd3f-a804-47be-9cb2-9278e5c9c1cc"
     }
   ],
   "0611": [
@@ -2098,62 +2160,62 @@
   ],
   "0612": [
     {
-      "code": "PR4 PPS",
-      "name": "Caminho do Xisto de Janeiro de Baixo",
-      "distance": "9.4",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pampilhosa-da-serra/pr4-pps-caminho-do-xisto-de-janeiro-de-baixo/36736616/"
-    },
-    {
-      "code": "PR6 PPS",
-      "name": "Caminho do Xisto Porto de Vacas Troço Mágico da GR Zêzere",
-      "distance": "7",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pampilhosa-da-serra/pr6-pps-caminho-do-xisto-porto-de-vacas-troco-magico-da-gr-zezere/36736632/"
-    },
-    {
-      "code": "PR8 PPS",
-      "name": "Caminho do Xisto da Pampilhosa da Serra - Rota do Rio Unhais",
-      "distance": "18.5",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pampilhosa-da-serra/pr8-pps-caminho-do-xisto-da-pampilhosa-da-serra-rota-do-rio-unhais/36736653/",
-      "status": "closed",
-      "closureUrl": "https://www.outdooractive.pt/pt/route/caminhada/pampilhosa-da-serra/pr8-pps-caminho-do-xisto-da-pampilhosa-da-serra-rota-do-rio-unhais/36736653/"
-    },
-    {
-      "code": "PR9 PPS",
-      "name": "Caminho do Xisto Pampilhosa da Serra - Rota do Velho Unhais",
-      "distance": "17.8",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pampilhosa-da-serra/pr9-pps-caminho-do-xisto-pampilhosa-da-serra-rota-do-velho-unhais/36736657/"
-    },
-    {
       "code": "PR7 PPS",
       "name": "Caminho do Xisto Pampilhosa da Serra - Rota Villa Pampilhosa",
       "distance": "7.4",
       "form": "Circular",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pampilhosa-da-serra/pr7-pps-caminho-do-xisto-pampilhosa-da-serra-rota-villa-pampilhosa/36736645/"
-    },
-    {
-      "code": "PR3 PPS",
-      "name": "Caminho do Xisto da Barragem de Santa Luzia",
-      "distance": "9.7",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pampilhosa-da-serra/pr3-pps-caminho-do-xisto-da-barragem-de-santa-luzia/36736602/"
-    },
-    {
-      "code": "PR5 PPS",
-      "name": "Caminho do Xisto de Pessegueiro",
-      "distance": "3.8",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pampilhosa-da-serra/pr5-pps-caminho-do-xisto-de-pessegueiro/36736618/"
-    },
-    {
-      "code": "PR1 PPS",
-      "name": "Caminho do Xisto de Fajão - Subida aos Penedos",
-      "distance": "4.1",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pampilhosa-da-serra/pr1-pps-caminho-do-xisto-de-fajao-subida-aos-penedos/36736442/"
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=5529aa0f-c976-4a0b-86aa-b2eefad1aec5"
     },
     {
       "code": "PR2 PPS",
       "name": "Caminho do Xisto de Fajão - Voltinhas do Ceira",
       "distance": "6.4",
       "form": "Circular",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pampilhosa-da-serra/pr2-pps-caminho-do-xisto-de-fajao-voltinhas-do-ceira/36736596/"
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=a18bfb3b-c508-4ebe-af96-697afc9a388d"
+    },
+    {
+      "code": "PR4 PPS",
+      "name": "Caminho do Xisto de Janeiro de Baixo",
+      "distance": "9.4",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=f09526e0-dacf-4ea4-a00d-13424f082bdc"
+    },
+    {
+      "code": "PR1 PPS",
+      "name": "Caminho do Xisto de Fajão - Subida aos Penedos",
+      "distance": "4.1",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=b21e895c-fa42-4ace-8fc0-07a3452ccf6b"
+    },
+    {
+      "code": "PR3 PPS",
+      "name": "Caminho do Xisto da Barragem de Santa Luzia",
+      "distance": "9.7",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=ba7d2f7a-3d96-4ce2-acf3-f70aa81bac27"
+    },
+    {
+      "code": "PR5 PPS",
+      "name": "Caminho do Xisto de Pessegueiro",
+      "distance": "3.8",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=7de48689-ddcb-4bfd-913b-844e380f640c"
+    },
+    {
+      "code": "PR6 PPS",
+      "name": "Caminho do Xisto Porto de Vacas Troço Mágico da GR Zêzere",
+      "distance": "7",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=81e09075-2d53-4a21-a832-79f0209c847a"
+    },
+    {
+      "code": "PR9 PPS",
+      "name": "Caminho do Xisto Pampilhosa da Serra - Rota do Velho Unhais",
+      "distance": "17.8",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=2685628f-e517-4f09-8992-44b80a84d590"
+    },
+    {
+      "code": "PR8 PPS",
+      "name": "Caminho do Xisto da Pampilhosa da Serra - Rota do Rio Unhais",
+      "distance": "18.5",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=fde9191c-ac7d-4d78-9197-a5e73f3ffcc9",
+      "status": "closed",
+      "closureUrl": "https://www.outdooractive.pt/pt/route/caminhada/pampilhosa-da-serra/pr8-pps-caminho-do-xisto-da-pampilhosa-da-serra-rota-do-rio-unhais/36736653/"
     }
   ],
   "0613": [
@@ -2206,16 +2268,16 @@
   ],
   "0614": [
     {
+      "code": "PR1 PNL",
+      "name": "Caminho do Xisto de Ferraria de São João - Trilho do Rebanho",
+      "distance": "4.9",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=7af5bdb1-f08b-43d3-bd81-92e2a10bbfd4"
+    },
+    {
       "code": "PR2 PNL",
       "name": "Da Cascata da Pedra da Ferida à Praia Fluvial da Louçainha",
       "distance": "6",
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/penela/pr2-pnl-da-cascata-da-pedra-da-ferida-a-praia-fluvial-da-loucainha/806287506/"
-    },
-    {
-      "code": "PR1 PNL",
-      "name": "Caminho do Xisto de Ferraria de São João - Trilho do Rebanho",
-      "distance": "4.9",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/penela/pr1-pnl-caminho-do-xisto-de-ferraria-de-sao-joao-trilho-do-rebanho/36736665/"
     }
   ],
   "0615": [
@@ -2232,25 +2294,32 @@
       "code": "PR3 TBU",
       "name": "Caminho do Xisto de Tábua - Rota das Pontes",
       "distance": "14.7",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pr3-tbu-caminho-do-xisto-de-tabua-rota-das-pontes/51872498/"
+      "officialUrl": "https://tabuaoencantodasbeiras.pt/blog/item/pr3-rota-das-pontes/"
     },
     {
       "code": "PR2 TBU",
       "name": "Caminho do Xisto de Sevilha - Do Rio Cavalos ao Mondego",
       "distance": "11.5",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/tabua/pr2-tbu-caminho-do-xisto-de-sevilha-do-rio-cavalos-ao-mondego/36736822/"
-    },
-    {
-      "code": "PR1 TBU",
-      "name": "Caminho do Xisto de Midões - Na Peugada de João Brandão",
-      "distance": "13.5",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/tabua/pr1-tbu-caminho-do-xisto-de-midoes-na-peugada-de-joao-brandao/36736812/"
+      "officialUrl": "https://tabuaoencantodasbeiras.pt/blog/item/pr2-caminho-do-xisto-de-sevilha/"
     },
     {
       "code": "PR4 TBU",
       "name": "Trilho dos Gaios: Um percurso com História",
       "distance": "17",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/tabua/pr4-tbu-trilho-dos-gaios-um-percurso-com-historia/807760006/"
+      "officialUrl": "https://tabuaoencantodasbeiras.pt/blog/item/pr4-trilho-dos-gaios-um-percurso-com-historia/"
+    },
+    {
+      "code": "PR5 TBU",
+      "name": "Rota do Penedo Cabana",
+      "distance": "8.1",
+      "form": "Circular",
+      "officialUrl": "https://tabuaoencantodasbeiras.pt/blog/item/pr5-rota-do-penedo-cabana/"
+    },
+    {
+      "code": "PR1 TBU",
+      "name": "Caminho do Xisto de Midões - Na Peugada de João Brandão",
+      "distance": "13.5",
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=a878d7b2-427f-4a33-8b1d-c10c198616ca"
     }
   ],
   "0617": [
@@ -2626,9 +2695,25 @@
   ],
   "0801": [
     {
+      "code": "PR1.1 ABF",
+      "name": "Castelo de Paderne (variante de inverno)",
+      "officialUrl": "https://www.cm-albufeira.pt/sites/default/files/RepositorioPublicacoes/2024/folhetos-pr-1-abf.pdf#page=2",
+      "form": "Circular",
+      "distance": "6.8"
+    },
+    {
       "code": "PR2.1 ABF",
-      "name": "Percurso do Cerro de São Vicente - Opção de Inverno",
-      "relation": "10257852"
+      "name": "Cerro de São Vicente (variante de inverno)",
+      "officialUrl": "https://www.cm-albufeira.pt/sites/default/files/RepositorioPublicacoes/2024/folhetos-pr-2-abf.pdf#page=2",
+      "form": "Circular",
+      "distance": "13.4"
+    },
+    {
+      "code": "PR4 ABF",
+      "name": "Percurso do Planalto do Escarpão",
+      "officialUrl": "https://geoparquealgarvensis.pt/explorar-e-conhecer/rotas-e-percursos/item/997-pr4-abf-percurso-do-planalto-do-escarpao",
+      "form": "Circular",
+      "distance": "7.94"
     }
   ],
   "0803": [
@@ -2661,11 +2746,27 @@
       "distance": "7"
     },
     {
+      "code": "PR1.1 AJZ",
+      "name": "Ribeira de Aljezur",
+      "officialUrl": "https://www.walkingportugal.com/z_distritos_portugal/Faro/Aljezur/AJZ_pr1_percurso_historico_cultural_e_ambiental_folheto.pdf#page=2",
+      "form": "Linear",
+      "distance": "1.315"
+    },
+    {
+      "code": "PC22",
+      "name": "Vilarinha",
+      "officialUrl": "https://rotavicentina.com/walking/22-vilarinha/",
+      "form": "Circular",
+      "distance": "5",
+      "relation": "12627862"
+    },
+    {
       "code": "PR6 VDB",
       "name": "Amado",
-      "relation": "12627825",
+      "officialUrl": "https://rotavicentina.com/walking/23-amado/",
       "form": "Circular",
-      "distance": "8"
+      "distance": "8",
+      "relation": "12627825"
     },
     {
       "code": "PR5.1 AJZ",
@@ -2715,6 +2816,64 @@
       "distance": "19.5"
     }
   ],
+  "0812": [
+    {
+      "code": "P2 SBA",
+      "name": "Trilho da Ribeira de Alportel",
+      "officialUrl": "https://www.visitsaobrasalportel.pt/pt/menu/1102/passeio-no-vale--por-caminhos-de-almocreves.aspx",
+      "form": "Circular",
+      "distance": "14.5",
+      "relation": "8553530"
+    },
+    {
+      "code": "P2 SBA",
+      "name": "Trilho da Alcaria",
+      "officialUrl": "https://www.visitsaobrasalportel.pt/pt/menu/1102/passeio-no-vale--por-caminhos-de-almocreves.aspx",
+      "form": "Circular",
+      "distance": "6.6",
+      "relation": "8553537"
+    },
+    {
+      "code": "P2 SBA",
+      "name": "Trilho da Várzea da Cova",
+      "officialUrl": "https://www.visitsaobrasalportel.pt/pt/menu/1102/passeio-no-vale--por-caminhos-de-almocreves.aspx",
+      "form": "Circular",
+      "distance": "7.2",
+      "relation": "8553589"
+    },
+    {
+      "code": "P1 SBA",
+      "name": "Passeio ao Poente no Crepúsculo da Soalheira",
+      "officialUrl": "https://www.visitsaobrasalportel.pt/pt/menu/1101/passeio-ao-poente--no-crepusculo-da-soalheira.aspx",
+      "form": "Circular",
+      "distance": "9.3",
+      "relation": "8550210"
+    },
+    {
+      "code": "PR7 SBA",
+      "name": "Parque da Fonte Férrea — Trilho Grande",
+      "officialUrl": "https://www.visitsaobrasalportel.pt/pt/menu/1682/pr7-percursos-pedestres-da-fonte-ferrea.aspx",
+      "form": "Circular",
+      "distance": "10.4",
+      "relation": "13634439"
+    },
+    {
+      "code": "PR7 SBA",
+      "name": "Parque da Fonte Férrea — Trilho Pequeno",
+      "officialUrl": "https://www.visitsaobrasalportel.pt/pt/menu/1682/pr7-percursos-pedestres-da-fonte-ferrea.aspx",
+      "form": "Circular",
+      "distance": "5.05",
+      "relation": "13634397"
+    },
+    {
+      "code": "PR7 SBA",
+      "name": "Parque da Fonte Férrea — Trilho Familiar",
+      "officialUrl": "https://www.visitsaobrasalportel.pt/pt/menu/1682/pr7-percursos-pedestres-da-fonte-ferrea.aspx",
+      "form": "Circular",
+      "distance": "1.85",
+      "relation": "13634374"
+    }
+  ],
   "0815": [
     {
       "code": "PR4VBP",
@@ -2722,6 +2881,34 @@
       "officialUrl": "https://viaalgarviana.org/532/pr4-vbp---pelas-encostas-da-raposeira-vila-do-bispo---1370-km--1820-km",
       "form": "Circular",
       "distance": "13.7"
+    },
+    {
+      "code": "PR7 VBP",
+      "name": "Trilho dos Romanos e dos Piratas",
+      "officialUrl": "https://rotadas5aldeiasdebudens.pt/8/pr7-vbp-trilho-dos-romanos-e-dos-piratas",
+      "form": "Circular",
+      "distance": "16.2"
+    },
+    {
+      "code": "PR7.1 VBP",
+      "name": "Ligação Boca do Rio – Salema",
+      "officialUrl": "https://rotadas5aldeiasdebudens.pt/8/pr7-vbp-trilho-dos-romanos-e-dos-piratas",
+      "form": "Linear",
+      "distance": "3.7"
+    },
+    {
+      "code": "PR7/PR8 VBP",
+      "name": "Ramal de Vale de Boi",
+      "officialUrl": "https://rotadas5aldeiasdebudens.pt/8/pr7-vbp-trilho-dos-romanos-e-dos-piratas",
+      "form": "Linear",
+      "distance": "2.1"
+    },
+    {
+      "code": "PR8 VBP",
+      "name": "Trilho dos Dinossauros",
+      "officialUrl": "https://rotadas5aldeiasdebudens.pt/56/pr8-vbp-trilho-dos-dinossauros",
+      "form": "Circular",
+      "distance": "10.2"
     }
   ],
   "0901": [
@@ -3221,6 +3408,53 @@
   ],
   "0911": [
     {
+      "code": "PR7 SBG",
+      "name": "Caminho Histórico de Sortelha",
+      "distance": "7.4",
+      "form": "Circular",
+      "officialUrl": "https://www.cm-sabugal.pt/rotas/pr7-caminho-historico-sortelha/"
+    },
+    {
+      "code": "PR7.1 SBG",
+      "name": "Caminho Histórico de Sortelha — Variante",
+      "distance": "1",
+      "form": "Linear",
+      "officialUrl": "https://www.cm-sabugal.pt/rotas/pr7-caminho-historico-sortelha/"
+    },
+    {
+      "code": "PR8 SBG",
+      "name": "Termas do Cró",
+      "distance": "16.8",
+      "form": "Circular",
+      "officialUrl": "https://www.cm-sabugal.pt/rotas/pr8-termas-do-cro/"
+    },
+    {
+      "code": "PR8.1 SBG",
+      "name": "Termas do Cró — Variante",
+      "distance": "1.83",
+      "form": "Linear",
+      "officialUrl": "https://www.cm-sabugal.pt/rotas/pr8-termas-do-cro/"
+    },
+    {
+      "code": "PR4 SBG",
+      "name": "Vilares",
+      "distance": "18.2",
+      "form": "Circular",
+      "officialUrl": "https://www.cm-sabugal.pt/rotas/pr4-vilares/"
+    },
+    {
+      "code": "PR4.1 SBG",
+      "name": "Vilares — Variante 4.1",
+      "distance": "2.05",
+      "officialUrl": "https://www.cm-sabugal.pt/rotas/pr4-vilares/"
+    },
+    {
+      "code": "PR4.2 SBG",
+      "name": "Vilares — Variante 4.2",
+      "distance": "3.35",
+      "officialUrl": "https://www.cm-sabugal.pt/rotas/pr4-vilares/"
+    },
+    {
       "code": "PR1 SBG",
       "name": "Meandros do Côa",
       "distance": "10.3",
@@ -3256,31 +3490,11 @@
       "officialUrl": "https://www.cm-sabugal.pt/rotas/pr6-rota-dos-casteleiros/"
     },
     {
-      "code": "PR7 SBG",
-      "name": "Caminho Histórico de Sortelha",
-      "distance": "7.4",
-      "form": "Circular",
-      "officialUrl": "https://www.cm-sabugal.pt/rotas/pr7-caminho-historico-sortelha/"
-    },
-    {
-      "code": "PR8 SBG",
-      "name": "Termas do Cró",
-      "distance": "16.8",
-      "form": "Circular",
-      "officialUrl": "https://www.cm-sabugal.pt/rotas/pr8-termas-do-cro/"
-    },
-    {
       "code": "PR10 SBG",
       "name": "Rota do Carrascal",
       "distance": "11.1",
       "form": "Circular",
       "officialUrl": "https://www.cm-sabugal.pt/rotas/pr10-rota-do-carrascal-3/"
-    },
-    {
-      "code": "PR4 SBG",
-      "name": "Vilares",
-      "distance": "20.5",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/sabugal/pr4-sbg-vilares/806287526/"
     }
   ],
   "0912": [
@@ -3375,6 +3589,22 @@
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/seia/pr16-sei-rota-do-rio-seia/807731071/"
     },
     {
+      "code": "PR5 SEI",
+      "name": "Rota da Garganta de Loriga (derivação à Torre)",
+      "relation": "11568851",
+      "officialUrl": "https://www.inature.pt/a-visitar/rotas-e-percursos/etapa/?eid=PR5-SEI-Rota-da-Garganta-de-Loriga",
+      "form": "Linear",
+      "parentName": "Rota da Garganta de Loriga"
+    },
+    {
+      "code": "PR6 SEI",
+      "name": "Rota da Missa (derivação)",
+      "relation": "6721148",
+      "officialUrl": "https://visitseia.pt/wp-content/uploads/2021/10/PR6_AF-folheto_-MISSA_compressed.pdf",
+      "form": "Linear",
+      "parentName": "Rota da Missa"
+    },
+    {
       "code": "PR13.1 SEI",
       "name": "Rota da Ribeira de Alvoco - Derivação",
       "relation": "6724674",
@@ -3408,7 +3638,7 @@
       "code": "PR2 VLF",
       "name": "De Fraxinum à Linha do Douro",
       "distance": "17.35",
-      "form": "Circular",
+      "form": "Linear",
       "officialUrl": "https://arquivo.pt/wayback/20240217024720id_/https://www.cm-fozcoa.pt/index.php/servicos-municipais/docs-online-2/camara-municipal/turismo/percursos-pedestres/1041-caminhos-douro-de-fraxinum-a-linha/file"
     },
     {
@@ -3829,10 +4059,24 @@
       "code": "PR1 FVN",
       "name": "Caminho do Xisto de Casal de S. Simão Descida às Fragas",
       "distance": "4.9",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/figueiro-dos-vinhos/pr1-fvn-caminho-do-xisto-de-casal-de-s.-simao-descida-as-fragas/36733964/"
+      "officialUrl": "https://www.aldeiasdoxisto.com/pt/?open=map&uuid=636a769b-3d73-4e4a-a47b-b28bc5759956"
     }
   ],
   "1009": [
+    {
+      "code": "PR4 LRA",
+      "name": "Rota da Nascente do Rio Lis",
+      "distance": "9.2",
+      "form": "Circular",
+      "officialUrl": "https://www.visiteleiria.pt/percursos-pedestres/pr4-rota-da-nascente-do-rio-lis/"
+    },
+    {
+      "code": "PR4 LRA",
+      "name": "Rota da Nascente do Rio Lis — Variante",
+      "form": "Linear",
+      "officialUrl": "https://www.visiteleiria.pt/percursos-pedestres/pr4-rota-da-nascente-do-rio-lis/",
+      "distance": "0.37"
+    },
     {
       "code": "PR1 LRA",
       "name": "Rota do Vale do Lapedo",
@@ -3844,12 +4088,6 @@
       "name": "Rota das Termas D'El Rei",
       "distance": "6.3",
       "officialUrl": "https://www.visiteleiria.pt/percursos-pedestres/pr2-rota-das-termas-del-rei/"
-    },
-    {
-      "code": "PR4 LRA",
-      "name": "Rota da Nascente do Rio Lis",
-      "distance": "9.2",
-      "officialUrl": "https://www.visiteleiria.pt/percursos-pedestres/pr4-rota-da-nascente-do-rio-lis/"
     },
     {
       "code": "PR5 LRA",
@@ -3982,6 +4220,20 @@
   ],
   "1013": [
     {
+      "code": "PR9 PGR-GOI",
+      "name": "Trilho do Castelo Vale D’Armunha — Derivação Ruínas–Açude Pisão",
+      "form": "Linear",
+      "officialUrl": "https://www.cm-pedrogaogrande.pt/visitar/percursos/percursos-pedestres/poi-34/pr-9-pgr-goi-trilho-do-castelo-vale-d-armunha",
+      "distance": "0.18"
+    },
+    {
+      "code": "PR9 PGR-GOI",
+      "name": "Trilho do Castelo Vale D’Armunha",
+      "distance": "2",
+      "form": "Circular",
+      "officialUrl": "https://www.cm-pedrogaogrande.pt/visitar/percursos/percursos-pedestres/poi-34/pr-9-pgr-goi-trilho-do-castelo-vale-d-armunha"
+    },
+    {
       "code": "PR3 PGR",
       "name": "Cabeço das Mós",
       "distance": "3.2",
@@ -4017,13 +4269,6 @@
       "officialUrl": "https://www.cm-pedrogaogrande.pt/visitar/percursos/percursos-pedestres/poi-34/pr-8-pgr-marginal-da-albufeira-da-bouca"
     },
     {
-      "code": "PR9 PGR",
-      "name": "GOI – Trilho do Castelo Vale D’Armunha",
-      "distance": "2",
-      "form": "Circular",
-      "officialUrl": "https://www.cm-pedrogaogrande.pt/visitar/percursos/percursos-pedestres/poi-34/pr-9-pgr-goi-trilho-do-castelo-vale-d-armunha"
-    },
-    {
       "code": "PR10 PGR",
       "name": "Trilho de Mega Fundeira",
       "distance": "3.2",
@@ -4052,6 +4297,13 @@
     }
   ],
   "1015": [
+    {
+      "code": "PR PBL",
+      "name": "Trilho do Picoto",
+      "distance": "4.5",
+      "form": "Circular",
+      "officialUrl": "https://www.cm-pombal.pt/visitar/o-que-visitar/percursos-e-rotas/percursos-pedestres/poi-1/trilho-do-picoto"
+    },
     {
       "code": "PR3 PBL",
       "name": "Trilho Pombal Natura",
@@ -4283,17 +4535,28 @@
   ],
   "1102": [
     {
-      "code": "PR2 ARV",
-      "name": "Pelos Caminhos do Moinho do Custódio",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/621/pr02-arv-pelos-caminhos-do-moinho-do-custodio",
-      "form": "Circular"
-    },
-    {
       "code": "PR1 ARV",
       "name": "Por Serras de Al-Ruta",
-      "relation": "13090054",
+      "officialUrl": "https://www.cm-arruda.pt/viver/juventude-e-desporto/desporto/percursos-pedestres/pr1-por-serras-de-al-ruta",
       "form": "Circular",
-      "distance": "13"
+      "distance": "13",
+      "status": "closed",
+      "relation": "13090054",
+      "closureUrl": "https://www.cm-arruda.pt/viver/juventude-e-desporto/desporto/percursos-pedestres/pr1-por-serras-de-al-ruta"
+    },
+    {
+      "code": "PR2 ARV",
+      "name": "Pelos Caminhos do Moinho do Custódio",
+      "officialUrl": "https://www.cm-arruda.pt/viver/juventude-e-desporto/desporto/percursos-pedestres/pr2-pelos-caminhos-do-moinho-do-custodio",
+      "form": "Circular",
+      "distance": "8"
+    },
+    {
+      "code": "PR3 ARV",
+      "name": "Pela Rota da Água e do Pão",
+      "officialUrl": "https://www.cm-arruda.pt/viver/juventude-e-desporto/desporto/percursos-pedestres/pr3-pela-rota-da-agua-e-do-pao",
+      "form": "Circular",
+      "distance": "10.5"
     }
   ],
   "1103": [
@@ -4319,6 +4582,27 @@
       "officialUrl": "https://inature.pt/a-visitar/rotas-e-percursos/etapa/?eid=PR1-CDV-Trilho-da-Quinta-da-Serra",
       "form": "Circular",
       "distance": "4.8"
+    },
+    {
+      "code": "PR",
+      "name": "Trilho do Carreiro dos SS",
+      "officialUrl": "https://turismodocentro.pt/wp-content/uploads/2024/03/Guia-Subregional-Oeste.pdf#page=37",
+      "form": "Circular",
+      "distance": "7.5"
+    },
+    {
+      "code": "PR",
+      "name": "Trilho dos Currais e Calçada",
+      "officialUrl": "https://turismodocentro.pt/wp-content/uploads/2024/03/Guia-Subregional-Oeste.pdf#page=37",
+      "form": "Circular",
+      "distance": "5.5"
+    },
+    {
+      "code": "PR",
+      "name": "Trilho da Estação da Biodiversidade de Montejunto",
+      "officialUrl": "https://turismodocentro.pt/wp-content/uploads/2024/03/Guia-Subregional-Oeste.pdf#page=37",
+      "form": "Circular",
+      "distance": "1.8"
     }
   ],
   "1105": [
@@ -4797,6 +5081,20 @@
       "name": "Rota dos Encantos (variante 2)",
       "officialUrl": "https://www.visitetorresvedras.pt/locais/explorar/caminhar/rota-dos-encantos",
       "form": "Circular"
+    },
+    {
+      "code": "PR12.1 TVD",
+      "name": "Rota do Pão e do Barro (Campelos)",
+      "officialUrl": "https://www.cm-tvedras.pt/assets/upload/paginas/2020/08/04/pr12rota-do-pao-e-do-barroweb/pr12rota-do-pao-e-do-barroweb.pdf#page=2",
+      "form": "Circular",
+      "distance": "10.6"
+    },
+    {
+      "code": "PR12.2 TVD",
+      "name": "Rota do Pão e do Barro (Outeiro da Cabeça)",
+      "officialUrl": "https://www.cm-tvedras.pt/assets/upload/paginas/2020/08/04/pr12rota-do-pao-e-do-barroweb/pr12rota-do-pao-e-do-barroweb.pdf#page=2",
+      "form": "Circular",
+      "distance": "7.9"
     }
   ],
   "1201": [
@@ -5245,6 +5543,18 @@
       "name": "Rio Marão",
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/amarante/amarante-rio-marao-pr6/58416344/",
       "distance": "13.6"
+    },
+    {
+      "code": "PR5",
+      "name": "Trilho das 5 Aldeias e da Água",
+      "sharedRoute": "trilho-das-cinco-aldeias-e-da-agua"
+    }
+  ],
+  "1302": [
+    {
+      "code": "PR5AMT-BAO",
+      "name": "Trilho das 5 Aldeias e da Água",
+      "sharedRoute": "trilho-das-cinco-aldeias-e-da-agua"
     }
   ],
   "1304": [
@@ -5309,37 +5619,71 @@
       "officialUrl": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=12"
     }
   ],
+  "1305": [
+    {
+      "code": "CR1",
+      "name": "Caminho do Românico CR1",
+      "officialUrl": "https://www.cm-lousada.pt/pages/682?poi_id=20",
+      "form": "Circular",
+      "distance": "20.13"
+    },
+    {
+      "code": "CR2",
+      "name": "Caminho do Românico CR2",
+      "officialUrl": "https://www.cm-lousada.pt/pages/682?poi_id=21",
+      "form": "Circular",
+      "distance": "17.2"
+    },
+    {
+      "code": "PR2 LSD",
+      "name": "Percurso de Santa Águeda a Requeixos",
+      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/lousada/pr2-lousada/66251061/",
+      "distance": "8.2"
+    },
+    {
+      "code": "PR1 LSD",
+      "name": "Percurso do Rio Sousa",
+      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/lousada/pr1-lousada/66250978/",
+      "distance": "5.2"
+    }
+  ],
   "1306": [
     {
       "code": "PR4 MAI",
-      "name": "Lugares no Alto Folgosa e São Pedro Fins",
-      "relation": "19895994",
-      "form": "Linear",
-      "distance": "6.1"
-    },
-    {
-      "code": "PR1 MAI",
-      "name": "Vilar de Luz",
-      "relation": "19898774",
-      "form": "Circular",
-      "distance": "5.5"
-    },
-    {
-      "code": "PR2 MAI",
-      "name": "Caminhos rurais de Folgosa",
-      "relation": "19899202",
-      "form": "Circular",
-      "distance": "3.1"
+      "name": "Lugares no Alto de Folgosa e S. Pedro Fins",
+      "officialUrl": "https://www.visitmaia.pt/produtos-turisticos/percursos-na-maia-pr4-lugares-no-alto-de-folgosa-e-s-pedro-fins",
+      "distance": "6.1",
+      "form": "Linear"
     },
     {
       "code": "PR3 MAI",
       "name": "Rota Produtos da Terra",
-      "relation": "19899444",
-      "form": "Circular",
-      "distance": "4.6"
+      "officialUrl": "https://www.visitmaia.pt/produtos-turisticos/percursos-na-maia-pr3-rota-produtos-da-terra",
+      "distance": "4.6",
+      "form": "Circular"
+    },
+    {
+      "code": "PR1 MAI",
+      "name": "Vilar de Luz",
+      "officialUrl": "https://www.visitmaia.pt/produtos-turisticos/percursos-na-maia-pr1-vilar-de-luz",
+      "distance": "5.5",
+      "form": "Circular"
+    },
+    {
+      "code": "PR2 MAI",
+      "name": "Caminhos Rurais de Folgosa",
+      "officialUrl": "https://www.visitmaia.pt/produtos-turisticos/percursos-na-maia-pr2-caminhos-rurais-de-folgosa",
+      "distance": "3.1",
+      "form": "Circular"
     }
   ],
   "1307": [
+    {
+      "code": "PR8.1 MCN",
+      "name": "Trilho de Portocarreiro (variante)",
+      "relation": "17358853",
+      "parentCode": "PR8MCN"
+    },
     {
       "code": "PR8MCN",
       "name": "Trilhos de Portocarreiro",
@@ -5562,6 +5906,20 @@
     }
   ],
   "1316": [
+    {
+      "code": "PR4 VCD",
+      "name": "Rota do Mosteiro de Vairão",
+      "officialUrl": "https://www.visitviladoconde.pt/fazer/rotas/geo_artigo/rota-do-mosteiro-de-vairao",
+      "form": "Circular",
+      "distance": "11.5"
+    },
+    {
+      "code": "PR6 VCD",
+      "name": "Rota da Ponte Românica de Arcos",
+      "officialUrl": "https://www.visitviladoconde.pt/fazer/rotas/geo_artigo/rota-da-ponte-romanica-de-arcos-6",
+      "form": "Circular",
+      "distance": "6.53"
+    },
     {
       "code": "PR1",
       "name": "Rota da Cividade de Bagunte",
@@ -6339,6 +6697,20 @@
       "distance": "11.98"
     },
     {
+      "code": "PAL2",
+      "name": "Por Terras de Cabanas e Quinta do Anjo",
+      "officialUrl": "https://www.ccdr-lvt.pt/ordenamento-do-territorio/estrutura-ecologica-regional-percursos-pedestres/sudoeste-da-peninsula-de-setubal-percursos-pedestres/",
+      "form": "Circular",
+      "distance": "9.8"
+    },
+    {
+      "code": "PAL5",
+      "name": "Alcube",
+      "officialUrl": "https://www.ccdr-lvt.pt/ordenamento-do-territorio/estrutura-ecologica-regional-percursos-pedestres/sudoeste-da-peninsula-de-setubal-percursos-pedestres/",
+      "form": "Circular",
+      "distance": "9.1"
+    },
+    {
       "code": "PR6 PLM",
       "name": "Jardim de Vinhas",
       "relation": "16214701",
@@ -6585,13 +6957,6 @@
       "officialUrl": "https://www.cmav.pt/cmarcos/uploads/links_list_item/document/2160/0_documento_sintese_da_proposta_do_planocogestao.pdf"
     },
     {
-      "code": "PR7",
-      "name": "Caminhos do Pão e da Fé (Soajo)",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/191/pr7-caminhos-do-pao-e-da-fe-soajo",
-      "form": "Circular",
-      "distance": "4.87"
-    },
-    {
       "code": "PR30",
       "name": "Trilho do Castelo de Santa Cruz",
       "relation": "19272607"
@@ -6609,18 +6974,41 @@
   ],
   "1602": [
     {
+      "code": "PR12 PTL",
+      "name": "Percurso/Trilho do Lobo Atlântico",
+      "officialUrl": "https://www.cim-altominho.pt/pt/lista-de-eventos/alto-minho-greenways/i-edicao-alto-minho-greenways/",
+      "form": "Circular"
+    },
+    {
+      "code": "PR1",
+      "name": "Trilho das Margens do Coura",
+      "officialUrl": "https://www.jf-vilardemouros.com/freguesia/trilhos/pr1-trilho-das-margens-do-coura",
+      "form": "Circular",
+      "distance": "4.8"
+    },
+    {
+      "code": "PR2",
+      "name": "Trilho das Azenhas do Coura",
+      "officialUrl": "https://www.jf-vilardemouros.com/freguesia/trilhos/pr2-trilho-das-azenhas-do-coura",
+      "form": "Circular",
+      "distance": "2.7"
+    },
+    {
       "code": "PR3 CMN",
       "name": "Trilho da Chã da Franqueira",
       "relation": "2855351",
+      "officialUrl": "https://caminhaturismo.pt/ver.php?cod=0B0J0B",
+      "distance": "5",
       "form": "Circular",
-      "distance": "5"
+      "guideCode": "PR4 CMN"
     },
     {
-      "code": "PR2 CMN",
-      "name": "Trilho da Pedra Alçada",
-      "relation": "8536835",
-      "form": "Circular",
-      "distance": "11.5"
+      "code": "PR3 CMN",
+      "name": "Trilho do Cabeço do Meio Dia",
+      "relation": "7526509",
+      "officialUrl": "https://caminhaturismo.pt/ver.php?cod=0F0D0A",
+      "distance": "8",
+      "form": "Circular"
     }
   ],
   "1603": [
@@ -6633,6 +7021,12 @@
     }
   ],
   "1604": [
+    {
+      "code": "PR",
+      "name": "Trilho da Foz do Rio Manco",
+      "officialUrl": "https://www.cim-altominho.pt/pt/lista-de-eventos/alto-minho-greenways/i-edicao-alto-minho-greenways/",
+      "form": "Circular"
+    },
     {
       "code": "PR5 MNC",
       "name": "Trilho da Chã da Carreira",
@@ -6647,6 +7041,13 @@
     }
   ],
   "1605": [
+    {
+      "code": "PR8 PCR",
+      "name": "Trilho dos Miliários",
+      "officialUrl": "https://www.cim-altominho.pt/pt/lista-de-eventos/alto-minho-greenways/ii-edicao-alto-minho-greenways/",
+      "distance": "12",
+      "form": "Circular"
+    },
     {
       "code": "PR1 PCR",
       "name": "Trilho Corno de Bico",
@@ -6687,6 +7088,13 @@
       "officialUrl": "https://www.dareyouspot.com/Routes/Details/419/pr3-ptb-trilho-do-megalitismo-de-britelo",
       "form": "Circular",
       "distance": "6.57"
+    },
+    {
+      "code": "PR",
+      "name": "Trilho do Penedo do Encanto",
+      "officialUrl": "https://www.dareyouspot.com/Routes/Details/421/pr-trilho-do-penedo-do-encanto",
+      "form": "Circular",
+      "distance": "4.34"
     },
     {
       "code": "PR1 PTB",
@@ -6768,6 +7176,27 @@
       "name": "Percurso do Cerquido",
       "officialUrl": "https://www.visitepontedelima.pt/pt/turismo/percurso-do-cerquido/",
       "distance": "9.54"
+    },
+    {
+      "code": "R2",
+      "name": "Rota dos Cruzeiros",
+      "distance": "7.2",
+      "form": "Circular",
+      "officialUrl": "https://natural.pt/protected-areas/paisagem-protegida-lagoas-bertiandos-s-pedro-arcos/pathways/r2-rota-cruzeiros?locale=pt"
+    },
+    {
+      "code": "R3",
+      "name": "Rota da Azenha",
+      "distance": "4.6",
+      "form": "Circular",
+      "officialUrl": "https://natural.pt/protected-areas/paisagem-protegida-lagoas-bertiandos-s-pedro-arcos/pathways/r3-rota-azenha?locale=pt"
+    },
+    {
+      "code": "R1",
+      "name": "Rota do Solar",
+      "distance": "9.3",
+      "form": "Circular",
+      "officialUrl": "https://natural.pt/protected-areas/paisagem-protegida-lagoas-bertiandos-s-pedro-arcos/pathways/r1-rota-solar?locale=pt"
     },
     {
       "code": "PR14 PTL",
@@ -7224,6 +7653,14 @@
       "form": "Linear"
     },
     {
+      "code": "PR",
+      "name": "Trilho de Pitões das Júnias",
+      "relation": "5357406",
+      "officialUrl": "https://resources.natural.pt/uploads/additional-information/2024/10/17/10/AOnBINtnaKTDVGkm.pdf",
+      "distance": "3.5",
+      "form": "Circular"
+    },
+    {
       "code": "PR9 MTR",
       "name": "Trilho dos Poços Verdes",
       "relation": "12863659",
@@ -7256,9 +7693,30 @@
     {
       "code": "PR2 SBR",
       "name": "Trilho do Castro de Sabrosa",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/356/pr2-sbr-trilho-do-castro-de-sabrosa",
-      "form": "Linear",
-      "distance": "5.64"
+      "officialUrl": "https://www.sabrosa.pt/descobrir-sabrosa/locais-a-descobrir/rotas-trilhos-e-percursos/percursos-pedestres/poi/trilho-do-castro-de-sabrosa",
+      "distance": "6.8",
+      "form": "Linear"
+    },
+    {
+      "code": "PR5 SBR",
+      "name": "Trilho nos Passos de Torga",
+      "officialUrl": "https://www.sabrosa.pt/descobrir-sabrosa/locais-a-descobrir/rotas-trilhos-e-percursos/percursos-pedestres/poi/trilho-nos-passos-de-torga",
+      "distance": "11.4",
+      "form": "Circular"
+    },
+    {
+      "code": "PR4 SBR",
+      "name": "Trilho Vinhateiro de Provesende",
+      "officialUrl": "https://www.sabrosa.pt/descobrir-sabrosa/locais-a-descobrir/rotas-trilhos-e-percursos/percursos-pedestres/poi/trilho-vinhateiro-de-provesende",
+      "distance": "6.4",
+      "form": "Linear"
+    },
+    {
+      "code": "PR6 SBR",
+      "name": "Rota Urbana de Fernão de Magalhães",
+      "officialUrl": "https://www.sabrosa.pt/pages/685?poi_id=222",
+      "distance": "2.9",
+      "form": "Circular"
     },
     {
       "code": "PR3 SBR",
@@ -7266,35 +7724,19 @@
       "officialUrl": "https://www.dareyouspot.com/Routes/Details/357/pr3-sbr-trilho-do-volframio",
       "form": "Circular",
       "distance": "10.76"
-    },
-    {
-      "code": "PR5 SBR",
-      "name": "Trilho nos Passos de Torga",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/358/pr5-sbr-trilho-nos-passos-de-torga",
-      "form": "Circular",
-      "distance": "11.4"
-    },
-    {
-      "code": "PR6 SBR",
-      "name": "Rota Urbana de Fernão de Magalhães",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/359/pr6-sbr-rota-urbana-de-fernao-de-magalhaes",
-      "form": "Circular",
-      "distance": "2.97"
-    },
-    {
-      "code": "PR4 SBR",
-      "name": "Trilho vinhateiro de Provesende",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/360/pr4-sbr-trilho-vinhateiro-de-provesende",
-      "form": "Linear",
-      "distance": "6.43"
     }
   ],
   "1711": [
     {
       "code": "PR7 SMP",
-      "name": "Trilho Santa Marta",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/santa-marta-de-penaguiao/pr7smp-trilho-santa-marta/288078258/",
-      "distance": "6.9"
+      "name": "Trilho de Santa Marta",
+      "officialUrl": "https://www.cm-smpenaguiao.pt/pr7/"
+    },
+    {
+      "code": "PR8 SMP",
+      "name": "Trilho das Cabras",
+      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada-de-montanha/santa-marta-de-penaguiao/pr8smp-trilho-das-cabras/804602611/",
+      "distance": "12.8"
     }
   ],
   "1712": [
@@ -7502,6 +7944,14 @@
   ],
   "1806": [
     {
+      "code": "PR2 PCT-MGL",
+      "name": "Caminho dos Galegos – Rota de Santiago",
+      "form": "Circular",
+      "distance": "6.92",
+      "officialUrl": "https://www.visitviseudaolafoes.pt/natureza/caminho-dos-galegos-rota-de-santiago/",
+      "sharedRoute": "caminho-dos-galegos"
+    },
+    {
       "code": "PR1 MGL",
       "name": "Trilho de Ludares",
       "officialUrl": "https://www.visitviseudaolafoes.pt/natureza/trilho-de-ludares/",
@@ -7563,6 +8013,22 @@
       "distance": "7.68"
     }
   ],
+  "1808": [
+    {
+      "code": "PR1 MRT",
+      "name": "Percurso Pedestre das Quedas de Água das Paredes",
+      "officialUrl": "https://visitregiaodecoimbra.pt/turismo-de-natureza/pr1-mrt-percurso-pedestre-das-quedas-de-agua-das-paredes/",
+      "distance": "7.1",
+      "form": "Linear"
+    },
+    {
+      "code": "PR2 MRT",
+      "name": "Percurso Pedestre da Fraga",
+      "officialUrl": "https://www.jf-sobral.pt/freguesia/locais-a-visitar/3-percurso_pedestre_da_fraga",
+      "distance": "2.8",
+      "form": "Linear"
+    }
+  ],
   "1809": [
     {
       "code": "PR2 NLS",
@@ -7588,6 +8054,18 @@
   ],
   "1810": [
     {
+      "code": "PR4 OFR",
+      "name": "Rota dos Caminhos com Alma",
+      "officialUrl": "https://cm-ofrades.pt/index.php/percursos_pedestres",
+      "form": "Circular"
+    },
+    {
+      "code": "PR5 OFR",
+      "name": "Rota das Poldras",
+      "officialUrl": "https://cm-ofrades.pt/index.php/percursos_pedestres",
+      "form": "Circular"
+    },
+    {
       "code": "PR2 OFR",
       "name": "Rota do Gaia",
       "officialUrl": "https://www.visitviseudaolafoes.pt/natureza/rota-do-gaia/",
@@ -7611,6 +8089,59 @@
   ],
   "1811": [
     {
+      "code": "PR1 PCT",
+      "name": "Rota Senhora da Ribeira",
+      "officialUrl": "https://www.cm-penalvadocastelo.pt/visitar/rede-de-percursos-culturais/pr1-pct-rota-senhora-da-ribeira/",
+      "form": "Circular"
+    },
+    {
+      "code": "PR1.1 PCT",
+      "name": "Rota Senhora da Ribeira – Variante",
+      "officialUrl": "https://www.cm-penalvadocastelo.pt/visitar/rede-de-percursos-culturais/pr1-pct-rota-senhora-da-ribeira/",
+      "parentName": "Rota Senhora da Ribeira",
+      "form": "Linear"
+    },
+    {
+      "code": "PR3 PCT",
+      "name": "Rota dos Cenários do Passado",
+      "officialUrl": "https://www.cm-penalvadocastelo.pt/visitar/rede-de-percursos-culturais/pr3-pct-rota-dos-cenarios-do-passado/",
+      "form": "Circular"
+    },
+    {
+      "code": "PR3 PCT",
+      "name": "Ramal ao Castro de Paramuna",
+      "officialUrl": "https://www.cm-penalvadocastelo.pt/visitar/rede-de-percursos-culturais/pr3-pct-rota-dos-cenarios-do-passado/",
+      "parentName": "Rota dos Cenários do Passado",
+      "form": "Linear"
+    },
+    {
+      "code": "PR4 PCT",
+      "name": "Rota dos Ambientes Rurais",
+      "officialUrl": "https://www.cm-penalvadocastelo.pt/visitar/rede-de-percursos-culturais/pr4-pct-rota-dos-ambientes-rurais/",
+      "form": "Circular"
+    },
+    {
+      "code": "PR8 PCT",
+      "name": "Trilhos das Antas",
+      "officialUrl": "https://www.cm-penalvadocastelo.pt/visitar/rede-de-percursos-culturais/pr8-trilhos-das-antas/",
+      "distance": "27.7",
+      "form": "Circular"
+    },
+    {
+      "code": "PR8.1 PCT",
+      "name": "Trilhos das Antas – Variante 8.1",
+      "officialUrl": "https://www.cm-penalvadocastelo.pt/visitar/rede-de-percursos-culturais/pr8-trilhos-das-antas/",
+      "parentName": "Trilhos das Antas",
+      "form": "Linear"
+    },
+    {
+      "code": "PR8.2 PCT",
+      "name": "Trilhos das Antas – Variante 8.2",
+      "officialUrl": "https://www.cm-penalvadocastelo.pt/visitar/rede-de-percursos-culturais/pr8-trilhos-das-antas/",
+      "parentName": "Trilhos das Antas",
+      "form": "Linear"
+    },
+    {
       "code": "PR7 PCT",
       "name": "Trilho de Castendo",
       "officialUrl": "https://www.visitviseudaolafoes.pt/natureza/trilho-de-castendo/",
@@ -7622,7 +8153,8 @@
       "name": "Caminho dos Galegos – Rota de Santiago",
       "officialUrl": "https://www.visitviseudaolafoes.pt/natureza/caminho-dos-galegos-rota-de-santiago/",
       "distance": "6.92",
-      "form": "Circular"
+      "form": "Circular",
+      "sharedRoute": "caminho-dos-galegos"
     },
     {
       "code": "PR6 PCT",
@@ -7635,13 +8167,6 @@
       "code": "PR6.1 PCT",
       "name": "Rota dos Moinhos – Variante",
       "officialUrl": "https://www.visitviseudaolafoes.pt/natureza/rota-dos-moinhos/"
-    },
-    {
-      "code": "PR3 PCT",
-      "name": "Rota dos Cenários do Passado",
-      "officialUrl": "https://www.dareyouspot.com/Routes/Details/108/pr3-pct-rota-dos-cenarios-do-passado",
-      "form": "Circular",
-      "distance": "8"
     }
   ],
   "1812": [
@@ -7739,6 +8264,16 @@
       "name": "Rota do Vale Carido",
       "officialUrl": "https://geoxxi.pt/percursos-pedestres-e-valorizacao-patrimonio-natural-cultural/",
       "form": "Linear"
+    },
+    {
+      "code": "PR11SPS",
+      "name": "Rota do Castro do Banho",
+      "sharedRoute": "rota-do-castro-do-banho"
+    },
+    {
+      "code": "PR12SPS-VZL",
+      "name": "Rota do Vouga",
+      "sharedRoute": "rota-do-vouga-sps-vzl"
     }
   ],
   "1817": [
@@ -7813,6 +8348,20 @@
       "officialUrl": "https://www.dareyouspot.com/Routes/Details/386/pr1-tarouca",
       "form": "Circular",
       "distance": "6.01"
+    },
+    {
+      "code": "PR2",
+      "name": "Tarouca",
+      "officialUrl": "https://www.dareyouspot.com/Routes/Details/387/pr2-tarouca",
+      "form": "Circular",
+      "distance": "12.85"
+    },
+    {
+      "code": "PR3",
+      "name": "Tarouca",
+      "officialUrl": "https://www.dareyouspot.com/Routes/Details/388/pr3-tarouca",
+      "form": "Circular",
+      "distance": "16.74"
     }
   ],
   "1821": [
@@ -7924,7 +8473,8 @@
       "name": "Rota do Vale do rio Troço",
       "officialUrl": "https://geoxxi.pt/percursos-pedestres-e-valorizacao-patrimonio-natural-cultural/",
       "distance": "5.21",
-      "form": "Circular"
+      "form": "Circular",
+      "sharedRoute": "vale-do-rio-troco"
     },
     {
       "code": "PR23 VIS",
@@ -7949,11 +8499,39 @@
       "form": "Circular"
     },
     {
+      "code": "PR1 VIS",
+      "name": "Rota da Ribeira de Várzea (Calde)",
+      "distance": "8.8",
+      "officialUrl": "https://addlap.pt/rota/rota-da-ribeira-de-varzea-calde"
+    },
+    {
+      "code": "PR3 VIS",
+      "name": "Rota de Corvos (Santos Evos)",
+      "distance": "4.8",
+      "officialUrl": "https://addlap.pt/rota/rota-de-corvos-santos-evos"
+    },
+    {
+      "code": "PR4 VIS",
+      "name": "Rota de Santa Eufémia (Cepões)",
+      "distance": "9.0",
+      "officialUrl": "https://addlap.pt/rota/rota-de-santa-eufemia-cepoes"
+    },
+    {
       "code": "PR7 VIS",
       "name": "Rota de Vale de Cavalos",
-      "relation": "19979666",
       "form": "Circular",
-      "distance": "8"
+      "distance": "8",
+      "officialUrl": "https://addlap.pt/rota/rota-de-vale-de-cavalos",
+      "relation": "19979666"
+    },
+    {
+      "code": "PR7 VIS",
+      "name": "Rota de Vale de Cavalos (trilho menor)",
+      "relation": "19979753",
+      "officialUrl": "https://www.cm-viseu.pt/fotos/documentos_categorias_ficheiros/livroa4_cidade_europeia_do_desporto_2023_205924781365b8e8e36ed28_186707920365c5ffd74fe7d.pdf",
+      "distance": "4",
+      "form": "Circular",
+      "parentName": "Rota de Vale de Cavalos"
     },
     {
       "code": "PR9 VIS",
@@ -7964,6 +8542,30 @@
     }
   ],
   "1824": [
+    {
+      "code": "PR27 VIS-VZL",
+      "name": "Rota do Vale do rio Troço",
+      "form": "Circular",
+      "distance": "5.21",
+      "officialUrl": "https://geoxxi.pt/percursos-pedestres-e-valorizacao-patrimonio-natural-cultural/",
+      "sharedRoute": "vale-do-rio-troco"
+    },
+    {
+      "code": "PR11 SPS",
+      "name": "Rota do Castro do Banho",
+      "form": "Circular",
+      "distance": "15.6",
+      "officialUrl": "https://www.visitviseudaolafoes.pt/listagem/rota-do-castro-do-banho/",
+      "sharedRoute": "rota-do-castro-do-banho"
+    },
+    {
+      "code": "PR12 SPS-VZL",
+      "name": "Rota do Vouga",
+      "form": "Circular",
+      "distance": "6.6",
+      "officialUrl": "https://www.visitviseudaolafoes.pt/listagem/rota-do-vouga/",
+      "sharedRoute": "rota-do-vouga-sps-vzl"
+    },
     {
       "code": "PR9 VZL",
       "name": "Trilho Quercus robur",

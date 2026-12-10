@@ -419,6 +419,36 @@
         "closureUrl": "https://www.visitarganil.pt/diretorio/pr1-agn-caminho-do-xisto-de-benfeita/"
       },
       "source": "https://www.visitarganil.pt/diretorio/pr1-agn-caminho-do-xisto-de-benfeita/"
+    },
+    "PR5 AGN | Entre o Alva e a Ribeira da Mata": {
+      "itinerary": {
+        "status": "closed",
+        "closureUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
+        "officialUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
+        "distance": "11.6",
+        "form": "Circular"
+      },
+      "source": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/"
+    },
+    "PR5.1 AGN | Entre o Alva e a Ribeira da Mata — Variante 5.1": {
+      "itinerary": {
+        "status": "closed",
+        "closureUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
+        "officialUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
+        "distance": "7.72",
+        "form": "Linear"
+      },
+      "source": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/"
+    },
+    "PR5.2 AGN | Entre o Alva e a Ribeira da Mata — Variante 5.2": {
+      "itinerary": {
+        "status": "closed",
+        "closureUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
+        "officialUrl": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/",
+        "distance": "2.3",
+        "form": "Linear"
+      },
+      "source": "https://www.visitarganil.pt/diretorio/pr5-agn-entre-o-alva-e-a-ribeira-da-mata/"
     }
   },
   "0603": {
@@ -530,7 +560,7 @@
         "form": "Circular",
         "officialUrl": "https://natural.pt/protected-areas/parque-natural-sudoeste-alentejano-costa-vicentina/pathways/pr1-ajz-circuito-historicocultural-e-ambiental?locale=pt"
       },
-      "source": "https://natural.pt/protected-areas/parque-natural-sudoeste-alentejano-costa-vicentina/pathways/pr1-ajz-circuito-historicocultural-e-ambiental?locale=pt"
+      "source": "https://api.visitalgarve.pt/uploads/1/1/BrochurasPT/guia%20percursos%20pedestres%202019_PT_web.pdf#page=30"
     }
   },
   "0804": {
@@ -643,6 +673,32 @@
       "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/11"
     }
   },
+  "0812": {
+    "PR4SBA | O Caminho da Escola": {
+      "itinerary": {
+        "distance": "3.7",
+        "form": "Circular",
+        "officialUrl": "https://www.visitsaobrasalportel.pt/pt/menu/1103/pr4-o-caminho-da-escola.aspx"
+      },
+      "source": "https://www.visitsaobrasalportel.pt/pt/menu/1103/pr4-o-caminho-da-escola.aspx"
+    },
+    "PR5SBA | Trilho do Corotelo": {
+      "itinerary": {
+        "distance": "5",
+        "form": "Circular",
+        "officialUrl": "https://www.visitsaobrasalportel.pt/pt/menu/1713/pr5-trilho-do-corotelo.aspx"
+      },
+      "source": "https://www.visitsaobrasalportel.pt/pt/menu/1713/pr5-trilho-do-corotelo.aspx"
+    },
+    "PR6SBA | Percurso do Penedo Gordo": {
+      "itinerary": {
+        "distance": "5.3",
+        "form": "Circular",
+        "officialUrl": "https://www.visitsaobrasalportel.pt/pt/menu/1714/pr6-percurso-do-penedo-gordo.aspx"
+      },
+      "source": "https://www.visitsaobrasalportel.pt/pt/menu/1714/pr6-percurso-do-penedo-gordo.aspx"
+    }
+  },
   "1105": {
     "PR1CSC | Rota das Quintas": {
       "itinerary": {
@@ -731,6 +787,15 @@
       "source": "https://arquivo.pt/noFrame/replay/20230901002933id_/http://serrasdoporto.pt/wp-content/uploads/2022/03/VLG_DESD_PR-06_LR.pdf"
     }
   },
+  "1316": {
+    "PR1 | Rota da Cividade de Bagunte": {
+      "itinerary": {
+        "distance": "10.3",
+        "form": "Linear"
+      },
+      "source": "https://arquivo.pt/wayback/20240126184026/https://www.cm-viladoconde.pt/cmviladoconde/uploads/writer_file/document/633/20121102173515769470.gpx"
+    }
+  },
   "1513": {
     "PR1SNS | Praia do Sissal": {
       "itinerary": {
@@ -783,7 +848,9 @@
     "PR5SMP | Trilho da Senhora da Serra": {
       "itinerary": {
         "guideCode": "PR3 SMP",
-        "officialUrl": "https://www.cm-smpenaguiao.pt/pr3/"
+        "officialUrl": "https://www.cm-smpenaguiao.pt/pr3/",
+        "status": "closed",
+        "closureUrl": "https://www.cm-smpenaguiao.pt/publicacoes/trilhos-pedestres/"
       },
       "source": "https://www.cm-smpenaguiao.pt/pr3/"
     },
@@ -793,6 +860,15 @@
         "officialUrl": "https://www.cm-smpenaguiao.pt/pr6/"
       },
       "source": "https://www.cm-smpenaguiao.pt/pr6/"
+    },
+    "PR1SMP | Trilho do Corgo": {
+      "itinerary": {
+        "guideCode": "PR5 SMP",
+        "officialUrl": "https://www.cm-smpenaguiao.pt/publicacoes/trilhos-pedestres/",
+        "status": "closed",
+        "closureUrl": "https://www.cm-smpenaguiao.pt/publicacoes/trilhos-pedestres/"
+      },
+      "source": "https://www.cm-smpenaguiao.pt/publicacoes/trilhos-pedestres/"
     }
   },
   "1816": {
