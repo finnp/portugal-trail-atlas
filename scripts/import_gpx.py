@@ -62,7 +62,11 @@ def main():
             raise ValueError(f"Expected one atlas listing for {key}; supply its exact code and name")
         trail = matches[0]
         named = f"{trail['code']} | {trail['name']}"
-        records.pop(trail["code"], None)
+        legacy = records.pop(trail["code"], {})
+        previous = records.get(named, legacy)
+        if track.get("source") and track["source"] == previous.get("source"):
+            if previous.get("attribution"):
+                track.setdefault("attribution", previous["attribution"])
         records[named] = track
     bundle_bounds(records, trails, args.municipality)
     payload = json.dumps(records, separators=(",", ":"), ensure_ascii=False)

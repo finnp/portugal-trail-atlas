@@ -755,6 +755,16 @@
       "source": "https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf#page=12"
     }
   },
+  "1307": {
+    "PR7MCN | Aldeias e Margens do Rio Ovelha": {
+      "itinerary": {
+        "status": "closed",
+        "closureUrl": "https://visit.marcodecanaveses.pt/experiences/hiking/pr7-aldeias-e-margens-do-rio-ovelha",
+        "guideCode": "PR7 MCN-AMT"
+      },
+      "source": "https://visit.marcodecanaveses.pt/experiences/hiking/pr7-aldeias-e-margens-do-rio-ovelha"
+    }
+  },
   "1315": {
     "PR1 VLG | Corredor Ecológico": {
       "duration": "3 h",
@@ -794,6 +804,15 @@
         "form": "Linear"
       },
       "source": "https://arquivo.pt/wayback/20240126184026/https://www.cm-viladoconde.pt/cmviladoconde/uploads/writer_file/document/633/20121102173515769470.gpx"
+    }
+  },
+  "1413": {
+    "PR4MAC | Rota da Ortigal Sul": {
+      "itinerary": {
+        "distance": "11",
+        "officialUrl": "https://rotasdemacao.pt/pt/explorar/rotas-de-macao/pr4-mac-rota-da-ortiga/"
+      },
+      "source": "https://rotasdemacao.pt/pt/explorar/rotas-de-macao/pr4-mac-rota-da-ortiga/"
     }
   },
   "1513": {

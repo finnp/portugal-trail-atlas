@@ -172,7 +172,7 @@ const municipalities = L.geoJSON(features,{
     layers.set(p.id,layer);
     layer.bindTooltip(()=>{
       const tip=el('div',null,p.name), n=counts.get(p.id);
-      const empty=circularOnly.checked ? 'No circular trails listed' : 'No PR trails counted';
+      const empty=circularOnly.checked ? 'No circular trails listed' : 'No trails counted';
       tip.append(el('span',null,n ? trailCountLabel(n) : empty));
       return tip;
     },{className:'trail-tip municipality-tip',sticky:true,direction:'top',opacity:1});
@@ -617,9 +617,9 @@ function renderDetail(p) {
   content.replaceChildren(intro);
   if (active.length) content.append(trailList(p,active));
   else {
-    let message='The atlas has no PR routes listed for this municipality.';
+    let message='The atlas has no trails listed for this municipality.';
     if (circularOnly.checked) message='No trails in this count are marked circular.';
-    else if (closed.length) message='Every listed PR route here is flagged unavailable.';
+    else if (closed.length) message='Every listed route here is flagged unavailable.';
     content.append(el('p','empty no-trails',message));
   }
   if (closed.length) {

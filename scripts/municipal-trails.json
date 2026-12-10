@@ -62,7 +62,39 @@
       "closureUrl": "https://www.cm-albergaria.pt/visitar/o-que-fazer/rotas-e-percursos/percursos-pedestres/pequena-rota"
     }
   ],
+  "0105": [
+    {
+      "code": "Trilho",
+      "name": "Trilho de Descoberta da Natureza (variante verde)",
+      "distance": "3.3",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-dunas-sao-jacinto/pathways/variante-verde-ao-trilho-de-descoberta-da-natureza?locale=pt",
+      "form": "Circular"
+    },
+    {
+      "code": "Trilho",
+      "name": "Trilho de Descoberta da Natureza (variante vermelha)",
+      "distance": "7.1",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-dunas-sao-jacinto/pathways/trilho-de-descoberta-da-natureza?locale=pt",
+      "form": "Circular"
+    }
+  ],
   "0106": [
+    {
+      "code": "PP10",
+      "name": "Aldeias de Xisto",
+      "distance": "4.96",
+      "officialUrl": "https://www.dareyouspot.com/Routes/Details/201/pp10-aldeias-de-xisto",
+      "form": "Circular"
+    },
+    {
+      "code": "Trilho",
+      "name": "Percurso Viver o Douro",
+      "distance": "8.73",
+      "officialUrl": "https://www.dareyouspot.com/Routes/Details/224/percurso-viver-o-douro",
+      "form": "Linear",
+      "status": "closed",
+      "closureUrl": "https://www.dareyouspot.com/Routes/Details/224/percurso-viver-o-douro"
+    },
     {
       "code": "PR1 CPV",
       "name": "Ilha dos Amores",
@@ -78,6 +110,43 @@
       "distance": "6.5",
       "form": "Circular",
       "relation": "19097582"
+    }
+  ],
+  "0112": [
+    {
+      "code": "P1",
+      "name": "Percurso do Canal da Murtosa",
+      "officialUrl": "https://www.cm-murtosa.pt/pages/1002#faq-0",
+      "distance": "11.6",
+      "form": "Circular"
+    },
+    {
+      "code": "P2",
+      "name": "Percurso dos Campos da Ria",
+      "officialUrl": "https://www.cm-murtosa.pt/pages/1002#faq-1",
+      "distance": "15.5",
+      "form": "Circular"
+    },
+    {
+      "code": "P3",
+      "name": "Percurso entre a Ria e o Mar – Torreira",
+      "officialUrl": "https://www.cm-murtosa.pt/pages/1002#faq-2",
+      "distance": "9.3",
+      "form": "Circular"
+    },
+    {
+      "code": "P4",
+      "name": "Percurso Natural e Cultural do Bunheiro",
+      "officialUrl": "https://www.cm-murtosa.pt/pages/1002#faq-3",
+      "distance": "11",
+      "form": "Circular"
+    },
+    {
+      "code": "P5",
+      "name": "Percurso Urbano Pardelhas–Monte",
+      "officialUrl": "https://www.cm-murtosa.pt/pages/1002#faq-4",
+      "distance": "11.5",
+      "form": "Circular"
     }
   ],
   "0117": [
@@ -174,27 +243,42 @@
       "name": "Azenhas e Fortins do Guadiana",
       "officialUrl": "https://cm-beja.pt/pt/menu/837/percursos-pedestres.aspx",
       "form": "Circular",
-      "distance": "15"
-    },
-    {
-      "code": "PR3 BJA",
-      "name": "Pelos Montes do Cantinho da Ribeira",
-      "officialUrl": "https://cm-beja.pt/pt/menu/837/percursos-pedestres.aspx"
+      "distance": "14.8"
     },
     {
       "code": "PR2 BJA",
       "name": "Rota do Pão",
-      "officialUrl": "https://cm-beja.pt/pt/menu/837/percursos-pedestres.aspx"
+      "officialUrl": "https://cm-beja.pt/pt/menu/837/percursos-pedestres.aspx",
+      "distance": "12.5",
+      "form": "Linear"
     },
     {
       "code": "PR4 BJA",
       "name": "Da planicíe à Ribeira de Terges",
-      "officialUrl": "https://cm-beja.pt/pt/menu/837/percursos-pedestres.aspx"
+      "officialUrl": "https://cm-beja.pt/pt/menu/837/percursos-pedestres.aspx",
+      "distance": "20",
+      "form": "Circular"
     },
     {
       "code": "PR5 BJA",
       "name": "Por Terras de Barro",
-      "officialUrl": "https://cm-beja.pt/pt/menu/837/percursos-pedestres.aspx"
+      "officialUrl": "https://cm-beja.pt/pt/menu/837/percursos-pedestres.aspx",
+      "distance": "11",
+      "form": "Circular"
+    },
+    {
+      "code": "PR6 BJA",
+      "name": "Caminhos da Cal",
+      "officialUrl": "https://www.uf-trigachessbrissos.pt/36-cidadao/173-percurso-pedestre.html",
+      "form": "Circular",
+      "distance": "6.7"
+    },
+    {
+      "code": "PR3.1 BJA",
+      "name": "Pelos Montes do Cantinho da Ribeira (circuito curto)",
+      "officialUrl": "https://cm-beja.pt/pt/menu/837/percursos-pedestres.aspx",
+      "distance": "9.1",
+      "form": "Circular"
     }
   ],
   "0206": [
@@ -234,61 +318,71 @@
       "code": "PR5 FAL",
       "name": "Rota da Lagoa dos Patos",
       "officialUrl": "https://www.walkingportugal.com/z_distritos_portugal/Beja/Ferreira_do_Alentejo/FAL_PR5_Rota_da_Lagoa_dos_Patos.htm",
-      "form": "Circular"
+      "form": "Circular",
+      "distance": "14.9"
     },
     {
       "code": "PR2 FAL",
       "name": "Rota da Água",
       "officialUrl": "https://www.walkingportugal.com/z_distritos_portugal/Beja/Ferreira_do_Alentejo/FAL_PR2_Rota_da_Agua.html",
-      "form": "Circular"
+      "form": "Circular",
+      "distance": "13.3"
     },
     {
       "code": "PR3 FAL",
       "name": "Rota da Pedra",
       "officialUrl": "https://www.walkingportugal.com/z_distritos_portugal/Beja/Ferreira_do_Alentejo/FAL_PR3_Rota_da_Pedra.html",
-      "form": "Circular"
+      "form": "Circular",
+      "distance": "9.9"
     },
     {
       "code": "PR7 FAL",
       "name": "Rota das Aldeias",
       "officialUrl": "https://www.walkingportugal.com/z_distritos_portugal/Beja/Ferreira_do_Alentejo/FAL_PR7_Rota_das%20Aldeias.htm",
-      "form": "Circular"
+      "form": "Circular",
+      "distance": "13.1"
     },
     {
       "code": "PR6 FAL",
       "name": "Rota dos Montes",
       "officialUrl": "https://www.walkingportugal.com/z_distritos_portugal/Beja/Ferreira_do_Alentejo/FAL_PR6_Rota_dos_Montes.htm",
-      "form": "Linear"
+      "form": "Linear",
+      "distance": "12.9"
     },
     {
       "code": "PR8 FAL",
       "name": "Rota do Montado",
       "officialUrl": "https://www.walkingportugal.com/z_distritos_portugal/Beja/Ferreira_do_Alentejo/FAL_PR8_Rota_do_Montado.htm",
-      "form": "Circular"
+      "form": "Circular",
+      "distance": "18"
     },
     {
       "code": "PR10 FAL",
       "name": "Rota do Azeite",
       "officialUrl": "https://www.walkingportugal.com/z_distritos_portugal/Beja/Ferreira_do_Alentejo/FAL_PR10_Rota_do_Azeite.htm",
-      "form": "Circular"
+      "form": "Circular",
+      "distance": "12.7"
     },
     {
       "code": "PR9 FAL",
       "name": "Rota das Quintas e Herdades",
       "officialUrl": "https://www.walkingportugal.com/z_distritos_portugal/Beja/Ferreira_do_Alentejo/FAL_PR9_Rota_das_Quintas_e_Herdades.htm",
-      "form": "Linear"
+      "form": "Linear",
+      "distance": "9.4"
     },
     {
       "code": "PR11 FAL",
       "name": "Rota do Rio Sado",
       "officialUrl": "https://www.walkingportugal.com/z_distritos_portugal/Beja/Ferreira_do_Alentejo/FAL_PR11_Rota_do_Rio_Sado.htm",
-      "form": "Circular"
+      "form": "Circular",
+      "distance": "18"
     },
     {
       "code": "PR4 FAL",
       "name": "Rota Michel Giacometti",
       "officialUrl": "https://www.walkingportugal.com/z_distritos_portugal/Beja/Ferreira_do_Alentejo/FAL_PR4_Rota_Michel_Giacometti.htm",
-      "form": "Circular"
+      "form": "Circular",
+      "distance": "14"
     }
   ],
   "0209": [
@@ -465,6 +559,13 @@
     }
   ],
   "0304": [
+    {
+      "code": "PR",
+      "name": "Trilho da Ribeira de Cavez",
+      "distance": "10.5",
+      "officialUrl": "https://www.cabeceirasdebasto.pt/turismo-trilho-ribeira-de-cavez",
+      "form": "Circular"
+    },
     {
       "code": "PR3 CBC",
       "name": "Trilho de Torrinheiras",
@@ -915,6 +1016,20 @@
       "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
     },
     {
+      "code": "Trilho",
+      "name": "Fornos Antigos",
+      "distance": "9.7",
+      "officialUrl": "https://natural.pt/protected-areas/paisagem-protegida-albufeira-azibo/pathways/fornos-antigos?locale=pt",
+      "form": "Circular"
+    },
+    {
+      "code": "EBIO",
+      "name": "Estação da Biodiversidade de Santa Combinha",
+      "officialUrl": "https://natural.pt/protected-areas/paisagem-protegida-albufeira-azibo/pathways/estacao-biodiversidade-santa-combinha?locale=pt",
+      "distance": "2.6",
+      "form": "Circular"
+    },
+    {
       "code": "PR1",
       "name": "Rota de Santa Bárbara",
       "officialUrl": "https://www.dareyouspot.com/Routes/Details/617/pr01-rota-de-santa-barbara",
@@ -1023,6 +1138,13 @@
       "code": "PR8 MGD",
       "name": "Trilho do Quartel",
       "officialUrl": "https://www.cm-mogadouro.pt/visitar/o-que-ver/percursos-pedestres?folders_list_67_folder_id=272"
+    },
+    {
+      "code": "Trilho",
+      "name": "Trilho da Cascata da Faia da Água Alta",
+      "distance": "0.9",
+      "officialUrl": "https://natural.pt/protected-areas/parque-natural-douro-internacional/pathways/trilho-cascata-faia-agua-alta?locale=pt",
+      "form": "Circular"
     }
   ],
   "0410": [
@@ -1176,6 +1298,20 @@
   ],
   "0502": [
     {
+      "code": "PR6.1 CTB",
+      "name": "Poço dos Sinos — Variante",
+      "distance": ".2",
+      "form": "Linear",
+      "officialUrl": "https://www.naturtejo.com/conteudos/visitar/explorar/percursos-pedestres/pr6-ctb-poco-dos-sinos"
+    },
+    {
+      "code": "PR6 CTB",
+      "name": "Poço dos Sinos",
+      "distance": "11.5",
+      "form": "Circular",
+      "officialUrl": "https://www.naturtejo.com/conteudos/visitar/explorar/percursos-pedestres/pr6-ctb-poco-dos-sinos"
+    },
+    {
       "code": "PR3 CTB",
       "name": "Caminho do Xisto de Sarzedas - Nos poços mineiros",
       "distance": "14.9",
@@ -1198,13 +1334,6 @@
       "status": "closed",
       "closureUrl": "https://www.outdooractive.pt/pt/route/caminhada/castelo-branco/pr4-fnd-ctb-rota-da-marateca/806287331/",
       "sharedRoute": "rota-da-marateca-ctb-fnd"
-    },
-    {
-      "code": "PR6 CTB",
-      "name": "Poço dos Sinos",
-      "distance": "11.5",
-      "form": "Circular",
-      "officialUrl": "https://www.naturtejo.com/conteudos/visitar/explorar/percursos-pedestres/pr6-ctb-poco-dos-sinos"
     },
     {
       "code": "PR12 CTB",
@@ -1799,6 +1928,34 @@
       "status": "closed",
       "distance": "8.0",
       "closureUrl": "https://www.visitarganil.pt/diretorio/pr4-agn-caminho-do-xisto-de-vila-cova-de-alva/"
+    },
+    {
+      "code": "Trilho",
+      "name": "Pardieiros – Foz da Abelheira",
+      "distance": "1.5",
+      "officialUrl": "https://natural.pt/protected-areas/paisagem-protegida-serra-acor/pathways/pardieiros-foz-abelheira?locale=pt",
+      "form": "Circular"
+    },
+    {
+      "code": "Trilho",
+      "name": "Socalcos – Relva Velha",
+      "distance": "1.7",
+      "officialUrl": "https://natural.pt/protected-areas/paisagem-protegida-serra-acor/pathways/socalcos-relva-velha?locale=pt",
+      "form": "Circular"
+    },
+    {
+      "code": "Trilho",
+      "name": "Pardieiros – Ribeira do Enxudro",
+      "distance": "4.6",
+      "officialUrl": "https://natural.pt/protected-areas/paisagem-protegida-serra-acor/pathways/pardieiros-ribeira-enxudro?locale=pt",
+      "form": "Circular"
+    },
+    {
+      "code": "Trilho",
+      "name": "Fraga da Pena - Pardieiros",
+      "distance": "2.5",
+      "officialUrl": "https://natural.pt/protected-areas/paisagem-protegida-serra-acor/pathways/fraga-pena-pardieiros?locale=pt",
+      "form": "Circular"
     }
   ],
   "0602": [
@@ -1891,6 +2048,13 @@
       "name": "Rota do Vinho",
       "officialUrl": "https://geoxxi.pt/percursos-pedestres-e-valorizacao-patrimonio-natural-cultural/",
       "distance": "14.5"
+    },
+    {
+      "code": "Trilho",
+      "name": "Circuito Interpretativo da RNP Arzila",
+      "distance": "1.9",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-paul-arzila/pathways/interpretative-route-of-paul-de-arzila-nature-reserve?locale=pt",
+      "form": "Circular"
     }
   ],
   "0604": [
@@ -2584,6 +2748,16 @@
       "officialUrl": "https://www.transalentejo.com/b_transalentejo_guiasmapas/transalentejo_guia_alentejo_central_pt.pdf#page=6",
       "form": "Circular",
       "distance": "18"
+    },
+    {
+      "code": "PR1 MOR",
+      "name": "Percurso do Gameiro",
+      "relation": "5903637",
+      "officialUrl": "https://www.cm-mora.pt/visitante/visitar/passadico-percurso-do-gameiro/",
+      "distance": "5.5",
+      "form": "Circular",
+      "status": "closed",
+      "closureUrl": "https://www.openstreetmap.org/relation/5903637"
     }
   ],
   "0708": [
@@ -2593,6 +2767,13 @@
       "officialUrl": "https://www.transalentejo.com/b_transalentejo_guiasmapas/transalentejo_guia_alqueva_pt.pdf#page=25",
       "form": "Circular",
       "distance": "8.3"
+    },
+    {
+      "code": "PR1 MOU",
+      "name": "Rota da Ermida de São Sebastião",
+      "officialUrl": "https://www.dareyouspot.com/Routes/Details/61/rota-da-ermida-de-sao-sebastiao",
+      "form": "Out and back",
+      "distance": "1.4"
     }
   ],
   "0709": [
@@ -2769,6 +2950,20 @@
       "relation": "12627825"
     },
     {
+      "code": "Trilho",
+      "name": "Percurso do Pontal da Carrapateira",
+      "distance": "7.2",
+      "officialUrl": "https://natural.pt/protected-areas/parque-natural-sudoeste-alentejano-costa-vicentina/pathways/percurso-pontal-carrapateira?locale=pt",
+      "form": "Linear"
+    },
+    {
+      "code": "EBIO",
+      "name": "Estação da Biodiversidade da Praia da Amoreira",
+      "officialUrl": "https://natural.pt/protected-areas/parque-natural-sudoeste-alentejano-costa-vicentina/pathways/estacao-biodiversidade-praia-amoreira?locale=pt",
+      "distance": "1.6",
+      "form": "Linear"
+    },
+    {
       "code": "PR5.1 AJZ",
       "name": "Odeceixe-ao-Rio - Atalho",
       "relation": "13331177",
@@ -2776,6 +2971,27 @@
     }
   ],
   "0804": [
+    {
+      "code": "Trilho",
+      "name": "Barquinha",
+      "distance": "2.3",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-sapal-castro-marim-vila-real-sto-antonio/pathways/barquinha?locale=pt",
+      "form": "Linear"
+    },
+    {
+      "code": "Trilho",
+      "name": "Salinas tradicionais",
+      "distance": "5.1",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-sapal-castro-marim-vila-real-sto-antonio/pathways/salinas-tradicionais?locale=pt",
+      "form": "Circular"
+    },
+    {
+      "code": "Trilho",
+      "name": "Sapal de Venta Moinhos",
+      "distance": "7.5",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-sapal-castro-marim-vila-real-sto-antonio/pathways/sapal-venta-moinhos?locale=pt",
+      "form": "Circular"
+    },
     {
       "code": "PR11 CTM",
       "name": "Cerro do Bufo",
@@ -2805,6 +3021,16 @@
       "name": "Entre o Barrocal e a Serra (sul)",
       "officialUrl": "https://viaalgarviana.org/931/pr15-lle-–-entre-o-barrocal-e-a-serra-loule---1760-km",
       "form": "Circular"
+    },
+    {
+      "code": "PR",
+      "name": "Águas Frias",
+      "relation": "8613342",
+      "officialUrl": "https://fogos.icnf.pt/pmdfci/08_Faro/0808/2G/Caderno_I/Texto/PMDFCI_Loule_Caderno_I.pdf#page=78",
+      "distance": "12",
+      "form": "Circular",
+      "status": "closed",
+      "closureUrl": "https://www.openstreetmap.org/relation/8613342"
     }
   ],
   "0809": [
@@ -2814,6 +3040,15 @@
       "relation": "19672285",
       "form": "Circular",
       "distance": "19.5"
+    }
+  ],
+  "0810": [
+    {
+      "code": "Trilho",
+      "name": "Percurso do Centro de Educação Ambiental de Marim (CEAM)",
+      "distance": "2.9",
+      "officialUrl": "https://natural.pt/protected-areas/parque-natural-ria-formosa/pathways/percurso-centro-educacao-ambiental-marim?locale=pt",
+      "form": "Circular"
     }
   ],
   "0812": [
@@ -2909,6 +3144,27 @@
       "officialUrl": "https://rotadas5aldeiasdebudens.pt/56/pr8-vbp-trilho-dos-dinossauros",
       "form": "Circular",
       "distance": "10.2"
+    },
+    {
+      "code": "Trilho",
+      "name": "Cabo de S. Vicente e praia do Telheiro",
+      "distance": "14.4",
+      "officialUrl": "https://natural.pt/protected-areas/parque-natural-sudoeste-alentejano-costa-vicentina/pathways/cabo-s-vicente-praia-telheiro?locale=pt",
+      "form": "Circular"
+    },
+    {
+      "code": "Trilho",
+      "name": "Trilho Ambiental do Castelejo",
+      "distance": "3.3",
+      "officialUrl": "https://natural.pt/protected-areas/parque-natural-sudoeste-alentejano-costa-vicentina/pathways/trilho-ambiental-castelejo?locale=pt",
+      "form": "Circular"
+    },
+    {
+      "code": "EBIO",
+      "name": "Estação da Biodiversidade da Boca do Rio",
+      "officialUrl": "https://natural.pt/protected-areas/parque-natural-sudoeste-alentejano-costa-vicentina/pathways/estacao-biodiversidade-boca-rio?locale=pt",
+      "distance": "2",
+      "form": "Circular"
     }
   ],
   "0901": [
@@ -3175,6 +3431,22 @@
       "officialUrl": "https://www.dareyouspot.com/Routes/Details/541/pr4-grd-rota-do-azeite-joao-antao",
       "form": "Circular",
       "distance": "14.89"
+    },
+    {
+      "code": "PR GRD",
+      "name": "Trilho da Calçada do Tintinolho",
+      "relation": "1704298",
+      "officialUrl": "https://www.visitguarda.pt/ponto_de_interesse/trilho-da-calcada-do-tintinolho/",
+      "distance": "7.3",
+      "form": "Linear"
+    },
+    {
+      "code": "PR GRD",
+      "name": "Trilho do Jarmelo",
+      "relation": "7664046",
+      "officialUrl": "https://www.visitguarda.pt/ponto_de_interesse/trilho-do-jarmelo/",
+      "distance": "13",
+      "form": "Linear"
     }
   ],
   "0908": [
@@ -3389,6 +3661,13 @@
       "name": "Rota do Covão de Santa Maria — Derivação 15.1",
       "officialUrl": "https://manteigastrilhosverdes.com/portfolio_page/covao-de-santa-maria/",
       "distance": "3.3"
+    },
+    {
+      "code": "EBIO",
+      "name": "Estação da Biodiversidade do Vale do Zêzere",
+      "officialUrl": "https://natural.pt/protected-areas/parque-natural-serra-estrela/pathways/ebio-vale-zezere?locale=pt",
+      "distance": "2",
+      "form": "Linear"
     }
   ],
   "0909": [
@@ -3495,6 +3774,13 @@
       "distance": "11.1",
       "form": "Circular",
       "officialUrl": "https://www.cm-sabugal.pt/rotas/pr10-rota-do-carrascal-3/"
+    },
+    {
+      "code": "Trilho",
+      "name": "Capela do Espírito Santo",
+      "distance": "4.1",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-serra-malcata/pathways/capela-espirito-santo?locale=pt",
+      "form": "Circular"
     }
   ],
   "0912": [
@@ -3587,6 +3873,13 @@
       "name": "Rota do Rio Seia",
       "distance": "15.6",
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/seia/pr16-sei-rota-do-rio-seia/807731071/"
+    },
+    {
+      "code": "Trilho",
+      "name": "Rota dos Viveiros da Portela do Arão",
+      "distance": "10.35",
+      "officialUrl": "https://www.dareyouspot.com/Routes/Details/977/rota-dos-viveiros-da-portela-do-arao",
+      "form": "Circular"
     },
     {
       "code": "PR5 SEI",
@@ -4234,6 +4527,27 @@
       "officialUrl": "https://www.cm-pedrogaogrande.pt/visitar/percursos/percursos-pedestres/poi-34/pr-9-pgr-goi-trilho-do-castelo-vale-d-armunha"
     },
     {
+      "code": "PR2 PGR",
+      "name": "No Trilho dos Romanos",
+      "distance": "1.6",
+      "form": "Linear",
+      "officialUrl": "https://www.cm-pedrogaogrande.pt/visitar/percursos/percursos-pedestres/poi-34/pr-2-pgr-trilho-dos-romanos"
+    },
+    {
+      "code": "PR11 PGR",
+      "name": "Caminho do Penedo Granada",
+      "distance": "0.4",
+      "form": "Linear",
+      "officialUrl": "https://www.cm-pedrogaogrande.pt/visitar/percursos/percursos-pedestres/poi-34/pr-11-caminho-do-penedo-granada"
+    },
+    {
+      "code": "PR13 PGR",
+      "name": "Rota da Picha e do Resineiro",
+      "distance": "3",
+      "form": "Circular",
+      "officialUrl": "https://www.cm-pedrogaogrande.pt/visitar/percursos/percursos-pedestres/poi-34/pr-13-pgr-rota-da-picha-e-do-resineiro"
+    },
+    {
       "code": "PR3 PGR",
       "name": "Cabeço das Mós",
       "distance": "3.2",
@@ -4274,18 +4588,6 @@
       "distance": "3.2",
       "form": "Circular",
       "officialUrl": "https://www.cm-pedrogaogrande.pt/visitar/percursos/percursos-pedestres/poi-34/pr-10-pgr-trilho-de-mega-fundeira"
-    },
-    {
-      "code": "PR2 PGR",
-      "name": "No Trilho dos Romanos",
-      "distance": "1.6",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pedrogao-grande/pr2-pgr-no-trilho-dos-romanos/806287466/"
-    },
-    {
-      "code": "PR11 PGR",
-      "name": "Caminho do Penedo Granada",
-      "distance": "0.4",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/pedrogao-grande/pr11-pgr-caminho-do-penedo-granada/806287474/"
     }
   ],
   "1014": [
@@ -4294,6 +4596,20 @@
       "name": "Percurso Voltas de Mar",
       "distance": "12.5",
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/peniche/pr1-pni-percurso-voltas-de-mar/806839068/"
+    },
+    {
+      "code": "Trilho",
+      "name": "Percurso da Berlenga",
+      "distance": "3.3",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-berlengas/pathways/berlenga-trail?locale=pt",
+      "form": "Circular"
+    },
+    {
+      "code": "Trilho",
+      "name": "Ilha Velha",
+      "distance": "1.2",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-berlengas/pathways/ilha-velha?locale=pt",
+      "form": "Linear"
     }
   ],
   "1015": [
@@ -4531,6 +4847,13 @@
       "officialUrl": "https://arquivo.pt/wayback/20240126113930id_/http://viveralenquer.pt/fazer.php?id1=9&id2=38",
       "form": "Circular",
       "distance": "9.6"
+    },
+    {
+      "code": "EBIO",
+      "name": "Estação da Biodiversidade do Canhão Cársico da Ota",
+      "officialUrl": "https://natural.pt/protected-areas/monumento-natural-local-canhao-carsico-ota/pathways/estacao-Biodiversidade-Canhao-Carsico-Ota?locale=pt",
+      "distance": "1",
+      "form": "Linear"
     }
   ],
   "1102": [
@@ -5539,6 +5862,16 @@
   ],
   "1301": [
     {
+      "code": "PR7 MCN-AMT",
+      "name": "Aldeias e Margens do Rio Ovelha",
+      "form": "Circular",
+      "distance": "13.7",
+      "officialUrl": "https://www.cm-marco-canaveses.pt/download/294/o-que-fazer/5652/pr7-aldeias-e-margens-do-rio-ovelha.pdf",
+      "status": "closed",
+      "closureUrl": "https://visit.marcodecanaveses.pt/experiences/hiking/pr7-aldeias-e-margens-do-rio-ovelha",
+      "sharedRoute": "aldeias-e-margens-do-rio-ovelha"
+    },
+    {
       "code": "PR6 AMT",
       "name": "Rio Marão",
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/amarante/amarante-rio-marao-pr6/58416344/",
@@ -5679,15 +6012,23 @@
   ],
   "1307": [
     {
+      "code": "PR9MCN",
+      "name": "Caminhos do Zé do Telhado (Caminho Panorâmico)",
+      "parentName": "Caminhos do Zé do Telhado",
+      "form": "Linear",
+      "distance": "0.38",
+      "officialUrl": "https://www.cm-marco-canaveses.pt/download/294/o-que-fazer/10977/pr9-caminhos-do-ze-do-telhado.pdf"
+    },
+    {
       "code": "PR8.1 MCN",
       "name": "Trilho de Portocarreiro (variante)",
       "relation": "17358853",
       "parentCode": "PR8MCN"
     },
     {
-      "code": "PR8MCN",
-      "name": "Trilhos de Portocarreiro",
-      "relation": "17358716"
+      "code": "PR7MCN",
+      "name": "Aldeias e Margens do Rio Ovelha",
+      "sharedRoute": "aldeias-e-margens-do-rio-ovelha"
     }
   ],
   "1310": [
@@ -5944,6 +6285,20 @@
       "officialUrl": "https://castelosdotejo.com/percursos.php?PercursoId=9"
     },
     {
+      "code": "PR2 ABT",
+      "name": "Martinchel — Desvio anta",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/40",
+      "distance": "0.04"
+    },
+    {
+      "code": "PR2 ABT",
+      "name": "Martinchel — Desvio Pedra Encavalada",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/120",
+      "distance": "0.13"
+    },
+    {
       "code": "PR4 ABT",
       "name": "Alvega",
       "distance": "12.2",
@@ -5992,6 +6347,69 @@
     }
   ],
   "1402": [
+    {
+      "code": "PR8 ACN",
+      "name": "Entre o Aqueduto e o Alviela — Ramal Nascente do Rio Alviela",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/153",
+      "distance": "0.08"
+    },
+    {
+      "code": "PR11 ACN",
+      "name": "Rota de Santa Marta — Ramal Parque de Merendas",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/53",
+      "distance": "0.12"
+    },
+    {
+      "code": "PR11 ACN",
+      "name": "Rota de Santa Marta — Ramal Olho da Maria Paula",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/101",
+      "distance": "0.65"
+    },
+    {
+      "code": "PR11 ACN",
+      "name": "Rota de Santa Marta — Ramal Moinhos do Tí Foito e do Soares",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/113",
+      "distance": "0.63"
+    },
+    {
+      "code": "PR6 ACN",
+      "name": "Rota dos Arrifes — Ramal Campo de Tiro dos Casais da Moreta",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/92",
+      "distance": "0.15"
+    },
+    {
+      "code": "PR7 ACN",
+      "name": "Rota dos Moinhos — Ramal Igreja Matriz de Monsanto",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/1",
+      "distance": "0.27"
+    },
+    {
+      "code": "PR9 ACN",
+      "name": "Rota da Arcada — Ramal Ponte da Ferreira",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/24",
+      "distance": "0.59"
+    },
+    {
+      "code": "PR10 ACN-PMS",
+      "name": "Rota de Minde — Ramal Gruta do Regatinho",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/44",
+      "distance": "0.21"
+    },
+    {
+      "code": "PR10 ACN-PMS",
+      "name": "Rota de Minde — Ramal Gruta do Poio",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/118",
+      "distance": "0.26"
+    },
     {
       "code": "PR5.1 ACN",
       "name": "Rota dos Frades - Variante",
@@ -6113,6 +6531,23 @@
       "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/benavente/pr1-bnv-rota-das-lezirias/801771873/"
     },
     {
+      "code": "PR1 BNV",
+      "name": "Rota das Lezírias (ramal de Samora Correia)",
+      "relation": "17532238",
+      "officialUrl": "https://www.cm-benavente.pt/wp-content/uploads/2021/08/Folheto_FLOEMA_5SET17_FINAL.pdf",
+      "form": "Linear",
+      "parentName": "Rota das Lezírias"
+    },
+    {
+      "code": "PR1 BNV",
+      "name": "Rota das Lezírias (ramal da Vala Nova)",
+      "relation": "17532572",
+      "officialUrl": "https://www.cm-benavente.pt/wp-content/uploads/2021/08/Folheto_FLOEMA_5SET17_FINAL.pdf",
+      "distance": "2",
+      "form": "Linear",
+      "parentName": "Rota das Lezírias"
+    },
+    {
       "code": "PR1.1 BNV",
       "name": "Variante 1.1",
       "relation": "17532262",
@@ -6174,6 +6609,15 @@
     }
   ],
   "1411": [
+    {
+      "code": "PR6 FZZ",
+      "name": "Zêzere Sagrado — Desvio a Dornes",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/162",
+      "status": "closed",
+      "closureUrl": "https://cm-ferreiradozezere.pt/visitar/percursos/428-percursos-pedestre",
+      "distance": "0.82"
+    },
     {
       "code": "PR2 FZZ",
       "name": "Trilho do Lagar Velho",
@@ -6256,6 +6700,124 @@
   ],
   "1413": [
     {
+      "code": "PR7 MAC",
+      "name": "Rota Vale da Mua",
+      "distance": "6",
+      "form": "Circular",
+      "officialUrl": "https://rotasdemacao.pt/pt/explorar/rotas-de-macao/pr7-mac-rota-vale-da-mua/",
+      "status": "closed",
+      "closureUrl": "https://rotasdemacao.pt/pt/explorar/rotas-de-macao/pr7-mac-rota-vale-da-mua/"
+    },
+    {
+      "code": "PR11 MAC",
+      "name": "Rota das Matas e Foz do Ocreza",
+      "distance": "8",
+      "form": "Circular",
+      "officialUrl": "https://rotasdemacao.pt/pt/explorar/rotas-de-macao/pr11-mac-rota-das-matas-e-foz-do-ocreza/",
+      "status": "closed",
+      "closureUrl": "https://rotasdemacao.pt/pt/explorar/rotas-de-macao/pr11-mac-rota-das-matas-e-foz-do-ocreza/"
+    },
+    {
+      "code": "PR7 MAC",
+      "name": "Rota das Casas da Ribeira/Caratão",
+      "distance": "15.1",
+      "form": "Circular",
+      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/macao/pr7-mac-rota-das-casas-da-ribeira-caratao/806287764/",
+      "status": "closed",
+      "closureUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/112"
+    },
+    {
+      "code": "PR2.1 MAC",
+      "name": "Rota do Brejo e Bando dos Santos — Variante do Castelo",
+      "form": "Linear",
+      "officialUrl": "https://rotasdemacao.pt/pt/explorar/rotas-de-macao/pr2-mac-rota-brejo-bando-santos/",
+      "distance": "1.4"
+    },
+    {
+      "code": "PR2.2 MAC",
+      "name": "Rota do Brejo e Bando dos Santos — Variante Corga Cimeira",
+      "form": "Linear",
+      "officialUrl": "https://rotasdemacao.pt/pt/explorar/rotas-de-macao/pr2-mac-rota-brejo-bando-santos/",
+      "distance": "2.2"
+    },
+    {
+      "code": "PR6.1 MAC",
+      "name": "Rota da Amêndoa — Variante",
+      "form": "Linear",
+      "officialUrl": "https://rotasdemacao.pt/pt/planear/mapa-interativo/",
+      "distance": "2.0"
+    },
+    {
+      "code": "PR8.1 MAC",
+      "name": "Rota dos Envendos — Variante",
+      "form": "Linear",
+      "officialUrl": "https://rotasdemacao.pt/pt/planear/mapa-interativo/",
+      "distance": "0.59"
+    },
+    {
+      "code": "PR5.1 MAC",
+      "name": "Rota da Queixoperra — Variante",
+      "form": "Linear",
+      "officialUrl": "https://www.rotasdemacao.pt/documents/199/FOLHETO_PR5.pdf",
+      "distance": "0.45"
+    },
+    {
+      "code": "PR6 MAC",
+      "name": "Rota da Amêndoa — Ramal Monte Fundeiro",
+      "form": "Linear",
+      "officialUrl": "https://www.rotasdemacao.pt/documents/201/FOLHETO_PR6.pdf",
+      "distance": "2.3"
+    },
+    {
+      "code": "PR6 MAC",
+      "name": "Rota da Amêndoa — Ramal Martinzes",
+      "form": "Linear",
+      "officialUrl": "https://www.rotasdemacao.pt/documents/201/FOLHETO_PR6.pdf",
+      "distance": "2.3"
+    },
+    {
+      "code": "PR9.1 MAC",
+      "name": "Rota do Penhascoso — Variante",
+      "form": "Linear",
+      "officialUrl": "https://www.rotasdemacao.pt/documents/204/FOLHETO_PR9.pdf",
+      "distance": "0.89"
+    },
+    {
+      "code": "PR4 MAC",
+      "name": "Rota da Ortiga Sul — Desvio Estação Arqueológica Romana de Vale de Junco",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/77",
+      "distance": "0.72"
+    },
+    {
+      "code": "PR4 MAC",
+      "name": "Rota da Ortiga Sul — Variante",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/109",
+      "distance": "0.53"
+    },
+    {
+      "code": "PR10 MAC",
+      "name": "Rota de Cardigos Praia — Desvio",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/74",
+      "distance": "1.8"
+    },
+    {
+      "code": "PR1 MAC",
+      "name": "Rota do Cabeço da Cruz — Desvio Miradouro do Cabeço da Cruz",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/98",
+      "distance": "0.39"
+    },
+    {
+      "code": "PR1.1 MAC",
+      "name": "Rota do Cabeço da Cruz — Variante",
+      "form": "Linear",
+      "officialUrl": "https://www.rotasdemacao.pt/documents/189/FOLHETO_PR1.pdf",
+      "distance": "0.69"
+    },
+    {
       "code": "PR1 MAC",
       "name": "ROTA CABEÇO DA CRUZ (Mação)",
       "form": "Circular",
@@ -6316,12 +6878,6 @@
       "name": "Rota da Ortiga Sul - Variante Caldeirão das Bruxas",
       "officialUrl": "https://www.rotasdemacao.pt/pt/explorar/rotas-de-macao/pr4-mac-rota-da-ortiga-sul/",
       "distance": "1.1"
-    },
-    {
-      "code": "PR7 MAC",
-      "name": "Rota das Casas da Ribeira/Caratão",
-      "distance": "15.1",
-      "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/macao/pr7-mac-rota-das-casas-da-ribeira-caratao/806287764/"
     }
   ],
   "1414": [
@@ -6387,6 +6943,13 @@
     }
   ],
   "1417": [
+    {
+      "code": "PR1 SRD-ABT",
+      "name": "Na Rota do Javali — Desvio da Capela de São Miguel de Alferrrarede",
+      "form": "Linear",
+      "officialUrl": "https://geoportal.mediotejo.pt/arcgis/rest/services/CIMT/Rotas_e_Percursos/MapServer/2/143",
+      "distance": "0.04"
+    },
     {
       "code": "PR6 SRD",
       "name": "Calcorrear dos Resineiros",
@@ -6545,6 +7108,13 @@
       "name": "Olaia Paço - Variante",
       "officialUrl": "https://visit.torresnovas.pt/pt/interesses/rotas-homolgadas",
       "distance": "2.7"
+    },
+    {
+      "code": "Trilho",
+      "name": "Nos Trilhos do Paul",
+      "distance": "5.6",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-paul-boquilobo/pathways/nos-trilhos-do-paul?locale=pt",
+      "form": "Circular"
     }
   ],
   "1420": [
@@ -6563,6 +7133,13 @@
       "distance": "13.1",
       "form": "Circular",
       "officialUrl": "https://mediotejo.pt/index.php/areas-de-intervencao/cultura-e-turismo/rotas-e-percursos"
+    },
+    {
+      "code": "Trilho",
+      "name": "Circuito Pedagógico",
+      "distance": "1.8",
+      "officialUrl": "https://natural.pt/protected-areas/monumento-natural-pegadas-dinossaurios-ourem-torres-novas/pathways/circuito-pedagogico?locale=pt",
+      "form": "Circular"
     }
   ],
   "1501": [
@@ -6576,12 +7153,16 @@
     {
       "code": "PR2 ASL",
       "name": "Trilho do Pego do Moirão",
-      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres"
+      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres",
+      "distance": "3.4",
+      "form": "Circular"
     },
     {
       "code": "PR5 ASL",
       "name": "Trilho do Montado",
-      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres"
+      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres",
+      "distance": "26.5",
+      "form": "Linear"
     },
     {
       "code": "PR5.1 ASL",
@@ -6591,27 +7172,59 @@
     {
       "code": "PR3 ASL",
       "name": "Trilho da Ermida",
-      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres"
+      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres",
+      "distance": "4.7",
+      "form": "Circular"
     },
     {
       "code": "PR3.1 ASL",
       "name": "Da Ermida ao Xarrama",
-      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres"
+      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres",
+      "distance": "2.7",
+      "form": "Circular"
     },
     {
       "code": "PR4 ASL",
       "name": "Viagem à Outra Margem",
-      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres"
+      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres",
+      "distance": "1.7",
+      "form": "Circular"
     },
     {
       "code": "PR6 ASL",
       "name": "Trilho da Várzea de Rio de Moinhos",
-      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres"
+      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres",
+      "distance": "5",
+      "form": "Circular"
     },
     {
       "code": "PR7 ASL",
       "name": "Do Xarrama ao Sado",
-      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres"
+      "officialUrl": "https://www.visitorrao.pt/percursos-pedestres",
+      "form": "Circular",
+      "distance": "19.2"
+    },
+    {
+      "code": "PR7.1 ASL",
+      "name": "Do Xarrama ao Sado (variante)",
+      "officialUrl": "https://www.visitorrao.pt/_files/ugd/3f5444_70e76f2eb9d041da826abadf2d0206a5.pdf",
+      "form": "Linear"
+    },
+    {
+      "code": "Trilho",
+      "name": "Percurso da Carrasqueira",
+      "distance": "7.2",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-estuario-sado/pathways/carrasqueira-trail?locale=pt",
+      "form": "Circular"
+    }
+  ],
+  "1503": [
+    {
+      "code": "Trilho",
+      "name": "Percurso do CIMM - Centro de Interpretação da Mata dos Medos",
+      "distance": "2.2",
+      "officialUrl": "https://natural.pt/protected-areas/paisagem-protegida-arriba-fossil-costa-caparica/pathways/percurso-cimm?locale=pt",
+      "form": "Circular"
     }
   ],
   "1505": [
@@ -6656,6 +7269,14 @@
       "officialUrl": "https://www.dareyouspot.com/Routes/Details/335/pr3-gdl-rota-biomelides",
       "form": "Circular",
       "distance": "10.18"
+    },
+    {
+      "code": "PR6 GDL",
+      "name": "Lousal Geomegalítico",
+      "relation": "7394419",
+      "officialUrl": "https://www.visitgrandola.com/fazer/turismo-de-natureza/percursos-pedestres/poi/pr6-gdl-lousal-geomegalitico",
+      "distance": "12.4",
+      "form": "Circular"
     }
   ],
   "1507": [
@@ -6725,6 +7346,27 @@
       "officialUrl": "https://www.transalentejo.com/b_transalentejo_guiasmapas/transalentejo_guia_baixo_alentejo_e_litoral_pt.pdf#page=26",
       "form": "Circular",
       "distance": "14"
+    },
+    {
+      "code": "Trilho",
+      "name": "Percurso dos Poços do Barbarroxa",
+      "distance": "4",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-lagoas-santo-andre-sancha/pathways/pocos-barbarroxa?locale=pt",
+      "form": "Circular"
+    },
+    {
+      "code": "Trilho",
+      "name": "Percurso do Salgueiral da Galiza",
+      "distance": "1.7",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-lagoas-santo-andre-sancha/pathways/salgueiral-galiza?locale=pt",
+      "form": "Circular"
+    },
+    {
+      "code": "Trilho",
+      "name": "Percurso do Poço dos Caniços",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-lagoas-santo-andre-sancha/pathways/poco-canicos?locale=pt",
+      "distance": "1.8",
+      "form": "Out and back"
     }
   ],
   "1511": [
@@ -6748,6 +7390,14 @@
       "officialUrl": "https://www.arrabidatrails.com/rotas-sesimbra/pr3-navegantes",
       "form": "Circular",
       "distance": "5"
+    },
+    {
+      "code": "PR3 SSB",
+      "name": "Rota de Cezimbra",
+      "relation": "15431113",
+      "officialUrl": "https://www.sesimbra.pt/cmsesimbra/uploads/document/file/12663/akra_barbarion_3.pdf#page=130",
+      "distance": "4",
+      "form": "Linear"
     }
   ],
   "1512": [
@@ -6785,6 +7435,13 @@
       "officialUrl": "https://www.arrabidatrails.com/rotas-setubal/pr4-aldeias-azeitao",
       "form": "Circular",
       "distance": "11.2"
+    },
+    {
+      "code": "Trilho",
+      "name": "Percurso da Mourisca",
+      "distance": "1.8",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-estuario-sado/pathways/percurso-mourisca?locale=pt",
+      "form": "Circular"
     }
   ],
   "1513": [
@@ -6808,6 +7465,13 @@
       "officialUrl": "https://www.freguesiadeportocovo.pt/ficheiros/fic121_1697043874.pdf",
       "form": "Circular",
       "distance": "10.2"
+    },
+    {
+      "code": "Trilho",
+      "name": "Percurso da lagoa da Sancha",
+      "distance": "3.6",
+      "officialUrl": "https://natural.pt/protected-areas/reserva-natural-lagoas-santo-andre-sancha/pathways/percurso-lagoa-sancha?locale=pt",
+      "form": "Circular"
     }
   ],
   "1601": [
@@ -6977,7 +7641,8 @@
       "code": "PR12 PTL",
       "name": "Percurso/Trilho do Lobo Atlântico",
       "officialUrl": "https://www.cim-altominho.pt/pt/lista-de-eventos/alto-minho-greenways/i-edicao-alto-minho-greenways/",
-      "form": "Circular"
+      "form": "Circular",
+      "sharedRoute": "lobo-atlantico"
     },
     {
       "code": "PR1",
@@ -6992,6 +7657,14 @@
       "officialUrl": "https://www.jf-vilardemouros.com/freguesia/trilhos/pr2-trilho-das-azenhas-do-coura",
       "form": "Circular",
       "distance": "2.7"
+    },
+    {
+      "code": "PR2 CMN",
+      "name": "Trilho da Pedra Alçada",
+      "relation": "8536835",
+      "officialUrl": "https://caminhaturismo.pt/ver.php?cod=0F0D0B",
+      "distance": "11.5",
+      "form": "Circular"
     },
     {
       "code": "PR3 CMN",
@@ -7025,7 +7698,8 @@
       "code": "PR",
       "name": "Trilho da Foz do Rio Manco",
       "officialUrl": "https://www.cim-altominho.pt/pt/lista-de-eventos/alto-minho-greenways/i-edicao-alto-minho-greenways/",
-      "form": "Circular"
+      "form": "Circular",
+      "sharedRoute": "foz-do-rio-manco"
     },
     {
       "code": "PR5 MNC",
@@ -7042,29 +7716,81 @@
   ],
   "1605": [
     {
+      "code": "PR1 PCR",
+      "name": "Trilho do Corno de Bico (percurso linear Couralogia)",
+      "distance": "9.434",
+      "form": "Linear",
+      "officialUrl": "https://couralogia.com/arlivre/pedestres/4",
+      "parentName": "Trilho Corno de Bico"
+    },
+    {
+      "code": "PR2 PCR",
+      "name": "Trilho do Alto dos Morrões",
+      "distance": "4.414",
+      "form": "Circular",
+      "officialUrl": "https://couralogia.com/arlivre/pedestres/19"
+    },
+    {
+      "code": "PR3 PCR",
+      "name": "Trilho dos Socalcos do Coura",
+      "distance": "14.8",
+      "form": "Circular",
+      "officialUrl": "https://couralogia.com/arlivre/pedestres/20"
+    },
+    {
+      "code": "PR4 PCR",
+      "name": "Avenida do Coura",
+      "distance": "7.328",
+      "form": "Linear",
+      "officialUrl": "https://couralogia.com/arlivre/pedestres/21"
+    },
+    {
+      "code": "PR5 PCR",
+      "name": "Trilho das Lajes Altas",
+      "distance": "6.993",
+      "form": "Circular",
+      "officialUrl": "https://couralogia.com/arlivre/pedestres/2"
+    },
+    {
+      "code": "PR6 PCR",
+      "name": "Trilho das Lendas: A Batalha de Travanca",
+      "distance": "11.18",
+      "form": "Circular",
+      "officialUrl": "https://couralogia.com/arlivre/pedestres/3"
+    },
+    {
+      "code": "PR7 PCR",
+      "name": "Trilho do Aquilino",
+      "distance": "12.1",
+      "form": "Circular",
+      "officialUrl": "https://couralogia.com/arlivre/pedestres/1"
+    },
+    {
       "code": "PR8 PCR",
       "name": "Trilho dos Miliários",
-      "officialUrl": "https://www.cim-altominho.pt/pt/lista-de-eventos/alto-minho-greenways/ii-edicao-alto-minho-greenways/",
-      "distance": "12",
-      "form": "Circular"
+      "distance": "11.96",
+      "form": "Circular",
+      "officialUrl": "https://couralogia.com/arlivre/pedestres/5"
+    },
+    {
+      "code": "PR9 PCR",
+      "name": "Trilho Pet Friendly",
+      "distance": "3.884",
+      "form": "Circular",
+      "officialUrl": "https://couralogia.com/arlivre/pedestres/7"
+    },
+    {
+      "code": "PR PCR",
+      "name": "Percurso das três aldeias",
+      "distance": "2.8",
+      "form": "Linear",
+      "officialUrl": "https://couralogia.com/arlivre/pedestres/12"
     },
     {
       "code": "PR1 PCR",
       "name": "Trilho Corno de Bico",
       "distance": "7.5",
       "officialUrl": "https://geocatalogo.icnf.pt/catalogo_tema6.html"
-    },
-    {
-      "code": "PR2 PCR",
-      "name": "Trilho do Alto dos Morrões",
-      "relation": "8631039",
-      "form": "Circular"
-    },
-    {
-      "code": "PR4 PCR",
-      "name": "Varanda do Coura",
-      "relation": "8631048",
-      "form": "Circular"
     }
   ],
   "1606": [
@@ -7095,6 +7821,14 @@
       "officialUrl": "https://www.dareyouspot.com/Routes/Details/421/pr-trilho-do-penedo-do-encanto",
       "form": "Circular",
       "distance": "4.34"
+    },
+    {
+      "code": "PR",
+      "name": "Trilho Românico de Bravães a S. Martinho de Crasto",
+      "relation": "9824339",
+      "officialUrl": "https://www.cim-altominho.pt/fotos/editor2/cimaltominho/gca/mar_rio_e_montanha.pdf#page=117",
+      "distance": "13.3",
+      "form": "Circular"
     },
     {
       "code": "PR1 PTB",
@@ -7134,7 +7868,8 @@
       "name": "Percurso/Trilho do Lobo Atlântico",
       "officialUrl": "https://www.visitepontedelima.pt/pt/turismo/percurso-trilho-do-lobo-atlantico/",
       "distance": "8.45",
-      "form": "Circular"
+      "form": "Circular",
+      "sharedRoute": "lobo-atlantico"
     },
     {
       "code": "PR2 PTL",
@@ -7209,7 +7944,8 @@
     {
       "code": "PR",
       "name": "Trilho da Foz do Rio Manco",
-      "officialUrl": "https://www.cim-altominho.pt/pt/lista-de-eventos/alto-minho-greenways/i-edicao-alto-minho-greenways/"
+      "officialUrl": "https://www.cim-altominho.pt/pt/lista-de-eventos/alto-minho-greenways/i-edicao-alto-minho-greenways/",
+      "sharedRoute": "foz-do-rio-manco"
     }
   ],
   "1609": [
@@ -7605,6 +8341,13 @@
       "officialUrl": "https://www.cm-mesaofrio.pt/p/redepercursospedestres"
     },
     {
+      "code": "PR1 MSF",
+      "name": "Rota do Pico da Vila",
+      "officialUrl": "https://www.cm-mesaofrio.pt/pages/1119",
+      "distance": "12",
+      "form": "Circular"
+    },
+    {
       "code": "PR2 MSF",
       "name": "Rota dos Quatros Caminhos",
       "relation": "5709319",
@@ -7780,6 +8523,13 @@
     }
   ],
   "1714": [
+    {
+      "code": "Trilho",
+      "name": "Percurso Agarez - Arnal",
+      "distance": "6.5",
+      "officialUrl": "https://natural.pt/protected-areas/parque-natural-alvao/pathways/percurso-agarez-arnal?locale=pt",
+      "form": "Circular"
+    },
     {
       "code": "PR11 VRL",
       "name": "Terras de Maria Boa: do Neolítico aos Dias de Hoje",
