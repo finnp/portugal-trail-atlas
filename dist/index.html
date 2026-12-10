@@ -8,7 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c3d31'/%3E%3Cpath d='M6 9h20v6H6z' fill='%23f1c74c'/%3E%3Cpath d='M6 18h20v6H6z' fill='%23dd6145'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="styles.css">
   <script defer src="vendor/leaflet.js"></script><script defer src="atlas-data.js"></script>
-  <script defer src="tracks/0104.js"></script><script defer src="tracks/0109.js"></script><script defer src="tracks/0607.js"></script><script defer src="tracks/1304.js"></script><script defer src="tracks/1315.js"></script><script defer src="tracks/1317.js"></script>
+  <script defer src="tracks/index.js"></script>
   <script defer src="terrain.js"></script><script defer src="app.js"></script>
 </head>
 <body>
@@ -36,7 +36,7 @@
         <button id="fit" aria-label="Fit mainland Portugal" title="Fit mainland Portugal"><svg><use href="#i-fit"/></svg></button>
       </div>
       <aside class="legend" id="map-legend" aria-label="Map legend"><div class="legend-title" id="legend-title">Trails per municipality</div><div id="legend-scale"></div>
-        <div id="track-key" hidden><span class="boundary">Concelho boundary</span><span id="gpx-key" hidden>GPX track</span><span class="approximate" hidden>Approximate</span></div>
+        <div id="track-key" hidden><span class="boundary">Concelho boundary</span><span id="gpx-key" hidden>GPS track</span><span class="approximate" hidden>Approximate</span></div>
       </aside>
       <span class="map-credit" id="atlas-credit">DGT · Natural Earth · Mapzen</span>
       <span class="map-credit" id="terrain-credit" hidden><span id="terrain-unavailable" role="status" hidden>Live relief unavailable · </span><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Mapzen Terrain Tiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></span>
@@ -69,7 +69,7 @@
     <h3>Which trails are counted?</h3>
     <p>The atlas lists mainland PR and PRC routes from the OpenStreetMap Wiki, with additional local routes from the sources below. A trail and its variants count once and share an overview. Choose a route option there to see its distance, guide and available track. Shared routes count once in the mainland total. Former and unavailable routes appear separately.</p>
     <p>The circular filter includes a trail when its source describes at least one listed option as circular.</p>
-    <p>Select a trail in the sidebar or on the map to open its overview. At zoom level 11, shaded terrain and available GPX tracks appear. Thin purple lines mark concelho boundaries. In Lousã, dashed lines mark the approximate paths of PR11–PR13 traced from the parish map.</p>
+    <p>Select a trail in the sidebar or on the map to open its overview. At zoom level 11, shaded terrain and available GPS tracks appear. Thin purple lines mark concelho boundaries. In Lousã, dashed lines mark the approximate paths of PR11–PR13 traced from the parish map.</p>
     <h3>How is trail difficulty scored?</h3>
     <p>The atlas grades are 1 Very easy, 2 Easy, 3 Medium, 4 Difficult and 5 Very difficult. FCMP levels I–V map directly to 1–5. For other numbered scales we match the two endpoints and round to the nearest atlas grade. A guide’s 2/3 becomes 3/5.</p>
     <p>On a low-to-high scale, Low is 1, Low to moderate is 2, Moderate is 3, Moderate to high is 4 and High is 5. Each rated trail’s overview shows the guide rating alongside the atlas grade.</p>
@@ -78,6 +78,7 @@
     <ul id="mapping-legend"></ul>
     <p>A question mark covers an unrated route, a 0/4 entry with no relation recorded, or a route flagged unavailable. Hover over the indicator for its exact status. An underlined OSM opens the route map.</p>
     <h3>Sources</h3>
+    <p>Track sources include municipalities, parishes, parks, regional tourism offices and ICNF. Where a matching official track could not be found, the atlas uses a mapped route from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors (ODbL 1.0)</a>. Each mapped option links to its source and includes the credit in its KML download.</p>
     <p>Trail names and details come from OpenStreetMap Wiki contributors, adapted under <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>. <a id="wiki-source" target="_blank" rel="noopener">View the source revision</a>.</p>
     <p>Arouca’s 14 tracks come from <a href="https://aroucageopark.pt/percursos/" target="_blank" rel="noopener">Arouca Geopark</a>, which also publishes the trail closure notices.</p>
     <p>Additional Gondomar routes and variants come from the <a href="https://visitgondomar.cm-gondomar.pt/ver-e-fazer/explorar-a-natureza-e-as-serras/" target="_blank" rel="noopener">municipal trail directory</a> and its <a href="https://visitgondomar.cm-gondomar.pt/wp-content/uploads/sites/6/2022/05/Percursos-Pedestres-e-Parques-Urbanos-de-Gondomar-PT.pdf" target="_blank" rel="noopener">walking guide</a>.</p>

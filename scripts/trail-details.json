@@ -20,7 +20,11 @@
     "PR2 ALB | Trilho dos Três Rios": {
       "duration": "4 h 50 min",
       "difficulty": "Difficult",
-      "source": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7277/trilho_dos_tres_rios.pdf"
+      "source": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7277/trilho_dos_tres_rios.pdf",
+      "itinerary": {
+        "status": "closed",
+        "closureUrl": "https://www.cm-albergaria.pt/visitar/o-que-fazer/rotas-e-percursos/percursos-pedestres/pequena-rota"
+      }
     },
     "PR3 ALB | Trilho das Cegonhas": {
       "duration": "5 h",
@@ -36,6 +40,13 @@
       "duration": "30 min",
       "difficulty": "Easy",
       "source": "https://www.cm-albergaria.pt/albergaria/uploads/writer_file/document/7281/vf_pr6_trilho_porto_riba_12.pdf"
+    },
+    "PR2 ALB | Trilho dos Três Rios (derivação ao Cabeço de Mouros)": {
+      "itinerary": {
+        "status": "closed",
+        "closureUrl": "https://www.cm-albergaria.pt/visitar/o-que-fazer/rotas-e-percursos/percursos-pedestres/pequena-rota"
+      },
+      "source": "https://www.cm-albergaria.pt/visitar/o-que-fazer/rotas-e-percursos/percursos-pedestres/pequena-rota"
     }
   },
   "0104": {
@@ -133,7 +144,12 @@
     "PR3 OAZ | Rota do Rey": {
       "duration": "2 h",
       "difficulty": "Moderate",
-      "source": "https://www.cm-oaz.pt/turismo.356/o_que_fazer.510/rotas_e_percursos.521/rotas.875/rota_do_rey.a4231.html"
+      "source": "https://www.cm-oaz.pt/turismo.356/o_que_fazer.510/rotas_e_percursos.521/rotas.875/rota_do_rey.a4231.html",
+      "itinerary": {
+        "officialUrl": "https://www.dareyouspot.com/Routes/Details/307/pr3-oaz-rota-do-rey",
+        "distance": "5.17",
+        "form": "Circular"
+      }
     }
   },
   "0115": {
@@ -190,6 +206,221 @@
       "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/146/pr9informao.pdf"
     }
   },
+  "0209": {
+    "PR1MTL | Guadiana, o grande rio do Sul": {
+      "itinerary": {
+        "distance": "6.2",
+        "form": "Linear",
+        "officialUrl": "https://www.visitmertola.pt/wp-content/uploads/2022/02/MTL-PR1-PT-ES-HR.pdf"
+      },
+      "source": "https://www.visitmertola.pt/wp-content/uploads/2022/02/MTL-PR1-PT-ES-HR.pdf"
+    }
+  },
+  "0310": {
+    "PR10TBR | Trilho da Preguiça": {
+      "itinerary": {
+        "distance": "4",
+        "form": "Circular",
+        "officialUrl": "https://natural.pt/protected-areas/parque-nacional-peneda-geres/pathways/trilho-preguica-ecologia-carvalhal?locale=pt"
+      },
+      "source": "https://natural.pt/protected-areas/parque-nacional-peneda-geres/pathways/trilho-preguica-ecologia-carvalhal?locale=pt"
+    }
+  },
+  "0405": {
+    "PR6MCD | Corredor Verde de Vale de Prados": {
+      "itinerary": {
+        "guideCode": "PR1 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR3MCD | Trilho Ricardo Magalhães": {
+      "itinerary": {
+        "guideCode": "PR2 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR4MCD | Trilho dos Fornos Antigos": {
+      "itinerary": {
+        "guideCode": "PR5 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR2MCD | Trilho Quercus": {
+      "itinerary": {
+        "guideCode": "PR4 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR7MCD | Rota da Azenha": {
+      "itinerary": {
+        "guideCode": "PR7 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR8MCD | Rota do Alto do Mogrão": {
+      "itinerary": {
+        "guideCode": "PR8 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR9MCD | Rota do Caminho Velho": {
+      "itinerary": {
+        "guideCode": "PR9 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR10MCD | Rota Moinho das Olgas": {
+      "itinerary": {
+        "guideCode": "PR10 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR11MCD | Rota Entre Aldeias": {
+      "itinerary": {
+        "guideCode": "PR11 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR12MCD | Rota Fraga dos Corvos": {
+      "itinerary": {
+        "guideCode": "PR12 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR13MCD | Rota Azenha do Serrão": {
+      "itinerary": {
+        "guideCode": "PR13 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR14MCD | Rota Pena do Corvo": {
+      "itinerary": {
+        "guideCode": "PR14 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR15MCD | Rota da Malhadinha": {
+      "itinerary": {
+        "guideCode": "PR15 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR16MCD | Rota de Balsamão": {
+      "itinerary": {
+        "guideCode": "PR16 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR17MCD | Rota Mourisco": {
+      "itinerary": {
+        "guideCode": "PR17 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR18MCD | Rota da Castanha": {
+      "itinerary": {
+        "guideCode": "PR18 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR19MCD | Rota dos Cogumelos": {
+      "itinerary": {
+        "guideCode": "PR19 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR20MCD | Rota do Facho": {
+      "itinerary": {
+        "guideCode": "PR20 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR21MCD | Rota do Rio Macedo": {
+      "itinerary": {
+        "guideCode": "PR21 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR22MCD | Rota da Ribeira da Burga": {
+      "itinerary": {
+        "guideCode": "PR22 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR23MCD | Rota Alto da Carvalheira": {
+      "itinerary": {
+        "guideCode": "PR23 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    },
+    "PR1MCD | Trilho dos Caretos": {
+      "itinerary": {
+        "guideCode": "PR3 MDC",
+        "officialUrl": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+      },
+      "source": "https://arquivo.pt/wayback/20241009145158/https://www.cm-macedodecavaleiros.pt/pages/227"
+    }
+  },
+  "0409": {
+    "PR3TMC | Ecopista do Sabor": {
+      "itinerary": {
+        "officialUrl": "https://www.cm-moncorvo.pt/pages/838?poi_id=230",
+        "distance": "34",
+        "form": "Linear"
+      },
+      "source": "https://www.cm-moncorvo.pt/pages/838?poi_id=230"
+    }
+  },
+  "0504": {
+    "PR3FND | Rota da Pedra d’Hera": {
+      "itinerary": {
+        "form": "Circular",
+        "distance": "5.6",
+        "officialUrl": "https://www.inature.pt/a-visitar/rotas-e-percursos/etapa/?eid=PR3-FND-Rota-da-Pedra-D-Hera"
+      },
+      "source": "https://www.inature.pt/a-visitar/rotas-e-percursos/etapa/?eid=PR3-FND-Rota-da-Pedra-D-Hera"
+    }
+  },
+  "0505": {
+    "PR5IDN | Rota dos Barrocais": {
+      "itinerary": {
+        "form": "Circular",
+        "distance": "5",
+        "officialUrl": "https://www.naturtejo.com/conteudos/visitar/explorar/percursos-pedestres/pr5-idn-rota-dos-barrocais"
+      },
+      "source": "https://www.naturtejo.com/conteudos/visitar/explorar/percursos-pedestres/pr5-idn-rota-dos-barrocais"
+    }
+  },
+  "0601": {
+    "PR1AGN | Caminho do Xisto de Benfeita": {
+      "itinerary": {
+        "status": "closed",
+        "closureUrl": "https://www.visitarganil.pt/diretorio/pr1-agn-caminho-do-xisto-de-benfeita/"
+      },
+      "source": "https://www.visitarganil.pt/diretorio/pr1-agn-caminho-do-xisto-de-benfeita/"
+    }
+  },
   "0603": {
     "PR1 CBR | Percurso Interpretativo da Mata Nacional de Vale de Canas": {
       "duration": "45 min",
@@ -202,6 +433,22 @@
     "PR3 CBR | Percurso Pedestre Ribeirinho": {
       "duration": "2 h 30 min",
       "source": "https://visitregiaodecoimbra.pt/turismo-de-natureza/pr3-cbr-percurso-pedestre-ribeirinho/"
+    }
+  },
+  "0606": {
+    "PR5GOI | Trilho das Minas": {
+      "itinerary": {
+        "status": "closed",
+        "closureUrl": "https://www.cm-gois.pt/visitgois/experiencias/rotas-e-percursos/percursos-pedestres"
+      },
+      "source": "https://www.cm-gois.pt/visitgois/experiencias/rotas-e-percursos/percursos-pedestres"
+    },
+    "PR8GOI | Trilho do Papel": {
+      "itinerary": {
+        "status": "closed",
+        "closureUrl": "https://www.cm-gois.pt/visitgois/experiencias/rotas-e-percursos/percursos-pedestres"
+      },
+      "source": "https://www.cm-gois.pt/visitgois/experiencias/rotas-e-percursos/percursos-pedestres"
     }
   },
   "0607": {
@@ -254,6 +501,180 @@
       "duration": "1 h 15 min",
       "difficulty": "Very easy",
       "source": "https://cm-lousa.pt/wp-content/uploads/2024/02/Folheto-PR10-Da-Senhora-da-Graça-à-Epigenia-do-Ceira.pdf"
+    }
+  },
+  "0713": {
+    "PR1VNT | Rota de Peregrinação a Nossa Senhora de Aires": {
+      "itinerary": {
+        "distance": "8.5",
+        "form": "Circular",
+        "officialUrl": "https://www.outdooractive.pt/pt/route/caminhada/viana-do-alentejo/pr1-vnt-rota-de-peregrinacao-a-nossa-senhora-de-aires-atualizacao-/801771834/"
+      },
+      "source": "https://www.outdooractive.pt/pt/route/caminhada/viana-do-alentejo/pr1-vnt-rota-de-peregrinacao-a-nossa-senhora-de-aires-atualizacao-/801771834/"
+    }
+  },
+  "0802": {
+    "PR6ACT | Memória Viva": {
+      "itinerary": {
+        "distance": "16.29",
+        "form": "Circular",
+        "officialUrl": "https://baixoguadiana.com/pt/percursos/pr6-memoria-viva-alcoutim/"
+      },
+      "source": "https://baixoguadiana.com/pt/percursos/pr6-memoria-viva-alcoutim/"
+    }
+  },
+  "0803": {
+    "PR1AJZ | Circuito Histórico-Cultural e Ambiental": {
+      "itinerary": {
+        "distance": "4.5",
+        "form": "Circular",
+        "officialUrl": "https://natural.pt/protected-areas/parque-natural-sudoeste-alentejano-costa-vicentina/pathways/pr1-ajz-circuito-historicocultural-e-ambiental?locale=pt"
+      },
+      "source": "https://natural.pt/protected-areas/parque-natural-sudoeste-alentejano-costa-vicentina/pathways/pr1-ajz-circuito-historicocultural-e-ambiental?locale=pt"
+    }
+  },
+  "0804": {
+    "PR1CTM | Do Passado ao Presente": {
+      "itinerary": {
+        "distance": "2.03",
+        "form": "Circular",
+        "officialUrl": "https://baixoguadiana.com/pt/percursos/pr1-do-passado-ao-presente-castro-marim/"
+      },
+      "source": "https://baixoguadiana.com/pt/percursos/pr1-do-passado-ao-presente-castro-marim/"
+    }
+  },
+  "0807": {
+    "PR1LGS | Pedra do Galo": {
+      "itinerary": {
+        "distance": "6.1",
+        "form": "Circular",
+        "officialUrl": "https://viaalgarviana.org/531/pr1-lgs-%E2%80%93-pedra-do-galo-lagos---610-km"
+      },
+      "source": "https://viaalgarviana.org/531/pr1-lgs-%E2%80%93-pedra-do-galo-lagos---610-km"
+    }
+  },
+  "0808": {
+    "PR18LLE | Rocha da Pena": {
+      "itinerary": {
+        "distance": "6.7",
+        "form": "Circular",
+        "officialUrl": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/13"
+      },
+      "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/13"
+    },
+    "PR16LLE | Fonte Benémola": {
+      "itinerary": {
+        "distance": "4.2",
+        "form": "Circular",
+        "officialUrl": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/1"
+      },
+      "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/1"
+    },
+    "PR1LLE | Ameixial": {
+      "itinerary": {
+        "distance": "4.6",
+        "form": "Circular",
+        "officialUrl": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/2"
+      },
+      "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/2"
+    },
+    "PR2LLE | Corte de Ouro": {
+      "itinerary": {
+        "distance": "11.5",
+        "form": "Circular",
+        "officialUrl": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/3"
+      },
+      "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/3"
+    },
+    "PR4LLE | Revezes": {
+      "itinerary": {
+        "distance": "13",
+        "form": "Circular",
+        "officialUrl": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/4"
+      },
+      "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/4"
+    },
+    "PR5LLE | Montes Novos": {
+      "itinerary": {
+        "distance": "9.4",
+        "form": "Circular",
+        "officialUrl": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/5"
+      },
+      "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/5"
+    },
+    "PR6LLE | Pé do Coelho": {
+      "itinerary": {
+        "distance": "9.3",
+        "form": "Circular",
+        "officialUrl": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/6"
+      },
+      "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/6"
+    },
+    "PR9LLE/ADV | Azinhal dos Mouros": {
+      "itinerary": {
+        "distance": "16.1",
+        "form": "Circular",
+        "officialUrl": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/7"
+      },
+      "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/7"
+    },
+    "PR14LLE | Tôr": {
+      "itinerary": {
+        "distance": "5.3",
+        "form": "Circular",
+        "officialUrl": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/9"
+      },
+      "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/9"
+    },
+    "PR8LLE | Vale da Rosa": {
+      "itinerary": {
+        "distance": "8.7",
+        "form": "Circular",
+        "officialUrl": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/10"
+      },
+      "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/10"
+    },
+    "PR13LLE | Serra e Montes": {
+      "itinerary": {
+        "distance": "8.5",
+        "form": "Circular",
+        "officialUrl": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/11"
+      },
+      "source": "https://geoloule.cm-loule.pt/server/rest/services/MapasOnline/MO_Natureza_Turismo/MapServer/6/11"
+    }
+  },
+  "1105": {
+    "PR1CSC | Rota das Quintas": {
+      "itinerary": {
+        "distance": "13.4",
+        "form": "Circular",
+        "officialUrl": "https://360.cascais.pt/pt/agenda/percursos-e-trilhos-da-natureza"
+      },
+      "source": "https://360.cascais.pt/pt/agenda/percursos-e-trilhos-da-natureza"
+    },
+    "PR2CSC | Rota do Cabo Raso": {
+      "itinerary": {
+        "distance": "13.7",
+        "form": "Circular",
+        "officialUrl": "https://360.cascais.pt/pt/agenda/percursos-e-trilhos-da-natureza"
+      },
+      "source": "https://360.cascais.pt/pt/agenda/percursos-e-trilhos-da-natureza"
+    },
+    "PR3CSC | Rota das Aldeias": {
+      "itinerary": {
+        "distance": "8.8",
+        "form": "Circular",
+        "officialUrl": "https://360.cascais.pt/pt/agenda/percursos-e-trilhos-da-natureza"
+      },
+      "source": "https://360.cascais.pt/pt/agenda/percursos-e-trilhos-da-natureza"
+    },
+    "PR4CSC | Rota do Litoral do Guincho": {
+      "itinerary": {
+        "distance": "9.8",
+        "form": "Circular",
+        "officialUrl": "https://360.cascais.pt/pt/agenda/percursos-e-trilhos-da-natureza"
+      },
+      "source": "https://360.cascais.pt/pt/agenda/percursos-e-trilhos-da-natureza"
     }
   },
   "1304": {
@@ -310,6 +731,70 @@
       "source": "https://arquivo.pt/noFrame/replay/20230901002933id_/http://serrasdoporto.pt/wp-content/uploads/2022/03/VLG_DESD_PR-06_LR.pdf"
     }
   },
+  "1513": {
+    "PR1SNS | Praia do Sissal": {
+      "itinerary": {
+        "distance": "4.4",
+        "form": "Circular",
+        "officialUrl": "https://www.walkingportugal.com/portocovo/",
+        "guideCode": "PR2 SNS"
+      },
+      "source": "https://www.walkingportugal.com/portocovo/"
+    }
+  },
+  "1601": {
+    "PR4 AVV | Trilho Interpretativo do Mezio": {
+      "itinerary": {
+        "officialUrl": "https://arquivo.pt/wayback/20171212125027/http://trilhos.arcosdevaldevez.pt/activities/trilho-do-mezio/",
+        "distance": "2.36"
+      },
+      "source": "https://arquivo.pt/wayback/20171212125027/http://trilhos.arcosdevaldevez.pt/activities/trilho-do-mezio/"
+    },
+    "PR17 AVV | Trilho da Peneda": {
+      "itinerary": {
+        "officialUrl": "https://arquivo.pt/wayback/20200627155140/http://trilhos.arcosdevaldevez.pt/activities/trilho-da-peneda/",
+        "distance": "10.09"
+      },
+      "source": "https://arquivo.pt/wayback/20200627155140/http://trilhos.arcosdevaldevez.pt/activities/trilho-da-peneda/"
+    }
+  },
+  "1711": {
+    "PR2SMP | Trilho do Céu e da Terra": {
+      "itinerary": {
+        "guideCode": "PR1 SMP",
+        "officialUrl": "https://www.cm-smpenaguiao.pt/pr1/"
+      },
+      "source": "https://www.cm-smpenaguiao.pt/pr1/"
+    },
+    "PR3SMP | Trilho do Aguilhão": {
+      "itinerary": {
+        "guideCode": "PR4 SMP",
+        "officialUrl": "https://www.cm-smpenaguiao.pt/pr4/"
+      },
+      "source": "https://www.cm-smpenaguiao.pt/pr4/"
+    },
+    "PR4SMP | Trilho das Belas Vistas": {
+      "itinerary": {
+        "guideCode": "PR2 SMP",
+        "officialUrl": "https://www.cm-smpenaguiao.pt/pr2/"
+      },
+      "source": "https://www.cm-smpenaguiao.pt/pr2/"
+    },
+    "PR5SMP | Trilho da Senhora da Serra": {
+      "itinerary": {
+        "guideCode": "PR3 SMP",
+        "officialUrl": "https://www.cm-smpenaguiao.pt/pr3/"
+      },
+      "source": "https://www.cm-smpenaguiao.pt/pr3/"
+    },
+    "PR6SMP | Trilho das Portas da Vila": {
+      "itinerary": {
+        "guideCode": "PR6 SMP",
+        "officialUrl": "https://www.cm-smpenaguiao.pt/pr6/"
+      },
+      "source": "https://www.cm-smpenaguiao.pt/pr6/"
+    }
+  },
   "1816": {
     "PR1SPS | Rota de Manhouce": {
       "duration": "4 h 45 min",
@@ -325,7 +810,12 @@
     "PR3SPS | Rota da Cárcoda": {
       "duration": "4 h",
       "difficulty": "Low to moderate",
-      "source": "https://docs.montanhasmagicas.pt/Archive/2019/02-Fev/MapasIlustrados/Mapa_SaoPedroSul_PT_Low.pdf#page=2"
+      "source": "https://docs.montanhasmagicas.pt/Archive/2019/02-Fev/MapasIlustrados/Mapa_SaoPedroSul_PT_Low.pdf#page=2",
+      "itinerary": {
+        "officialUrl": "https://www.visitviseudaolafoes.pt/listagem/rota-da-carcoda/",
+        "distance": "10.3",
+        "form": "Circular"
+      }
     },
     "PR4SPS | Rota da Cabra e do Lobo": {
       "duration": "5 h 10 min",

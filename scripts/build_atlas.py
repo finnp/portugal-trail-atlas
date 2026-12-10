@@ -44,6 +44,12 @@ def normalized(value):
     return ''.join(c for c in unicodedata.normalize('NFD', value.casefold()) if c.isalnum())
 
 
+def normalized_code(value):
+    # A decimal variant such as PR1.1 and the independent PR11 have different identities.
+    value = re.sub(r'(?<=\d)-(?=\d)', '.', value.upper())
+    return re.sub(r'[^A-Z0-9.]', '', value)
+
+
 def clean(value):
     return ' '.join(value.split()).strip(' -"“”')
 
@@ -159,13 +165,15 @@ def merge_municipal_trails(trails, additions):
         # Preserve wiki ratings and closure flags when the wiki adds a council route.
         match = next((t for t in trails if
                       (guide.get('relation') and guide['relation'] == t.get('relation')) or
-                      (normalized(guide['code']) == normalized(t['code']) and
+                      (normalized_code(guide['code']) == normalized_code(t['code']) and
                        normalized(guide['name']) == normalized(t['name']))), None)
         if match is None:
-            trails.append(dict(guide, status='listed'))
+            trails.append({'status': 'listed', **guide})
         else:
             for key, value in guide.items():
                 match.setdefault(key, value)
+            if guide.get('status') == 'closed':
+                match['status'] = 'closed'
 
 
 def build(cache):

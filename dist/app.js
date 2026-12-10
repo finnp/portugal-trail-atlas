@@ -33,6 +33,9 @@ let selectedTrail = null;
 let hover = null;
 let returnTo = null;
 
+function routeCode(trail) {
+  return trail.guideCode || trail.code;
+}
 function baseCode(code) {
   return code.replace(/^(PRC?\s*\d+)[.-]\d+(?=\s*[A-Z]|$)/i,'$1');
 }
@@ -42,10 +45,11 @@ function groupTrails(trails) {
   for (const trail of trails) {
     const ref=codeKey(trail.code);
     const parent=codeKey(trail.parentCode || baseCode(trail.code));
-    const candidates=parent===ref ? [] : trails.filter(t=>codeKey(t.code)===parent);
+    const candidates=trail.parentName ? trails.filter(t=>t.name===trail.parentName && codeKey(t.code)===parent) :
+      parent===ref ? [] : trails.filter(t=>codeKey(t.code)===parent);
     const main=candidates.length===1 ? candidates[0] : trail;
     // Length alternatives and named approaches can share a trail without a designated main option.
-    const name=main.name.replace(/\s+\((?:curto|médio|longo)\)$|\s+[-–—]\s+Vertente\s+.+$/i,'');
+    const name=main.name.replace(/\s+\((?:(?:percurso )?(?:curto|médio|longo)|opção [a-z])\)$|\s+[-–—]\s+(?:Vertente\s+.+|Circular|Linear)$/i,'');
     const peers=name!==main.name;
     const key=peers ? codeKey(baseCode(main.code))+'|'+name : main;
     if (!groups.has(key)) groups.set(key,{name,main,peers,options:[]});
@@ -62,9 +66,10 @@ function groupTrails(trails) {
       group.options.sort((a,b)=>Number(a.distance)-Number(b.distance) || byName(a.name,b.name));
       group.main=group.options[0];
     } else {
-      group.options.sort((a,b)=>Number(b===group.main)-Number(a===group.main) || byName(a.code,b.code));
+      group.options.sort((a,b)=>Number(b===group.main)-Number(a===group.main) || byName(routeCode(a),routeCode(b)));
     }
     group.code=group.peers ? baseCode(group.main.code) : group.main.code;
+    group.guideCode=group.peers ? baseCode(routeCode(group.main)) : routeCode(group.main);
   }
   return [...groups.values()];
 }
@@ -85,7 +90,7 @@ function refreshCounts() {
     counts.set(p.id,active.length);
     // Shared routes count once nationally and once in each participating municipality.
     for (const {main:t} of active) {
-      nationalRoutes.add(t.relation ? 'relation:'+t.relation : [normalize(t.code),normalize(t.name),t.form || ''].join('|'));
+      nationalRoutes.add(t.sharedRoute ? 'shared:'+t.sharedRoute : t.relation ? 'relation:'+t.relation : [normalize(t.code),normalize(t.name),t.form || ''].join('|'));
     }
   }
   $('active-total').textContent=formatCount(nationalRoutes.size);
@@ -180,32 +185,75 @@ const municipalities = L.geoJSON(features,{
 }).addTo(map);
 const trackColors=['#953c27','#14616a','#624483','#845711','#196846','#864567','#375b86'];
 const tracks=new Map();
-const trackedPlaces=new Set();
+const trackExtents=new Map(Object.entries(window.ATLAS_TRACK_INDEX).map(([id,bounds])=>[id,L.latLngBounds(bounds)]));
+const trackedPlaces=new Set(trackExtents.keys());
+const trackLoads=new Map();
+const failedTracks=new Set();
 let activeTrack=null;
-for (const place of places) {
-  const records=window.ATLAS_TRACKS?.[place.id];
-  if (!records) continue;
+
+function registerTracks(place,records) {
   for (const trail of place.trails) {
-    const record=records[trail.code];
+    const record=records[trail.code+' | '+trail.name] || records[trail.code];
     if (!record) continue;
-    const family=Number(trail.code.match(/\d+/)?.[0] || 1);
+    const family=Number(routeCode(trail).match(/\d+/)?.[0] || 1);
     const color=trackColors[(family-1)%trackColors.length] || trackColors[0];
-    const casing=L.polyline(record.parts,{pane:'trackCasings',interactive:false,color:'#fffbee',weight:5.5,opacity:.94});
     const line=L.polyline(record.parts,{
       pane:'trackLines',interactive:false,color,weight:3,dashArray:record.approximate?'6 5':null
     });
-    const hit=L.polyline(record.parts,{pane:'trackHits',weight:14,opacity:0,bubblingMouseEvents:false});
+    const points=line.getLatLngs();
+    const casing=L.polyline(points,{pane:'trackCasings',interactive:false,color:'#fffbee',weight:5.5,opacity:.94});
+    const hit=L.polyline(points,{pane:'trackHits',weight:14,opacity:0,bubblingMouseEvents:false});
     const track={place,trail,record,color,line,hit,group:L.layerGroup([casing,line,hit])};
     hit.bindTooltip(()=>{
-      const tip=el('div',null,trail.code+' · '+trail.name);
+      const tip=el('div',null,routeCode(trail)+' · '+trail.name);
       if (record.approximate) tip.append(el('span',null,'Approximate track'));
       return tip;
     },{className:'trail-tip',sticky:true,direction:'top'});
     hit.on('click',()=>selectPlace(place.id,{trail,zoom:true,scroll:true,focus:true}));
     tracks.set(trail,track);
-    trackedPlaces.add(place.id);
   }
 }
+
+function loadTracks(id) {
+  if (trackLoads.has(id)) return trackLoads.get(id);
+  const place=byId.get(id);
+  const script=document.createElement('script');
+  script.src='tracks/'+id+'.js';
+  const ready=new Promise(resolve=>{
+    script.onload=()=>{
+      const records=window.ATLAS_TRACKS?.[id];
+      if (records) registerTracks(place,records);
+      resolve(Boolean(records));
+    };
+    script.onerror=()=>resolve(false);
+  }).then(ok=>{
+    script.remove();
+    if (!ok) failedTracks.add(id);
+    if (selected===id) {
+      const content=$('detail-content');
+      const focused=document.activeElement;
+      const restoreFocus=content.contains(focused);
+      const href=restoreFocus ? focused.getAttribute('href') : null;
+      const scroll=content.scrollTop;
+      let title;
+      if (selectedTrail) {
+        setActiveTrack(tracks.get(selectedTrail) || null);
+        title=renderTrail(place,selectedTrail);
+      } else {
+        title=renderDetail(place);
+      }
+      if (restoreFocus) (href && [...content.querySelectorAll('a')].find(a=>a.getAttribute('href')===href) || title).focus({preventScroll:true});
+      content.scrollTop=scroll;
+    }
+    updateTrackLayers();
+    redrawLabels();
+    return ok;
+  });
+  trackLoads.set(id,ready);
+  document.head.append(script);
+  return ready;
+}
+
 function updateTrackLayers() {
   const detailed=map.getZoom()>=detailZoom;
   if (detailed && !map.hasLayer(terrain)) terrain.addTo(map);
@@ -214,8 +262,13 @@ function updateTrackLayers() {
   $('terrain-credit').hidden=!detailed;
   $('atlas-credit').hidden=detailed;
   if (!detailed) $('terrain-unavailable').hidden=true;
-  for (const {trail,group} of tracks.values()) {
-    const show=detailed && (trail===selectedTrail || (trail.status==='listed' && (!circularOnly.checked || trail.form==='Circular')));
+  const bounds=map.getBounds();
+  if (detailed) {
+    for (const [id,extent] of trackExtents) if (bounds.intersects(extent)) loadTracks(id);
+  }
+  for (const {trail,group,line} of tracks.values()) {
+    const show=detailed && bounds.intersects(line.getBounds()) &&
+      (trail===selectedTrail || (trail.status==='listed' && (!circularOnly.checked || trail.form==='Circular')));
     if (show && !map.hasLayer(group)) group.addTo(map);
     if (!show && map.hasLayer(group)) group.remove();
   }
@@ -229,7 +282,7 @@ function setActiveTrack(track) {
 function zoomToTrack(track) {
   map.fitBounds(track.line.getBounds(),{padding:[35,40],maxZoom:16,animate:false});
 }
-map.on('zoomend',updateTrackLayers);
+map.on('moveend',updateTrackLayers);
 L.control.scale({position:'bottomright',imperial:false,maxWidth:78}).addTo(map);
 const labelLayer=L.layerGroup().addTo(map);
 const placesOnMap=[
@@ -468,12 +521,13 @@ function kmlDownload(place,trail,record) {
       return node;
     }
     const mark=append(doc.documentElement,'Placemark');
-    append(mark,'name',trail.code+' · '+trail.name);
+    append(mark,'name',routeCode(trail)+' · '+trail.name);
     const notes=[place.name];
     if (record.note) notes.push(record.note);
     if (record.approximate) notes.push('Approximate track traced from the parish map.');
     if (trail.status==='closed') notes.push(trail.closureUrl ? 'Trail closed. Closure notice: '+trail.closureUrl : 'Flagged unavailable.');
     if (trail.officialUrl) notes.push('Trail guide: '+trail.officialUrl);
+    if (record.attribution) notes.push(record.attribution);
     if (record.source) notes.push('Track source: '+record.source);
     else if (trail.relation) notes.push('© OpenStreetMap contributors · https://www.openstreetmap.org/relation/'+trail.relation);
     append(mark,'description',notes.join('\n'));
@@ -490,7 +544,7 @@ function kmlDownload(place,trail,record) {
   const link=trailAction('kml-download','download','Download KML');
   link.href=kmlUrls.get(trail);
   link.download=trailSlug(trail)+(record.approximate?'-approximate':'')+'.kml';
-  link.setAttribute('aria-label','Download KML for '+trail.code+' · '+trail.name);
+  link.setAttribute('aria-label','Download KML for '+routeCode(trail)+' · '+trail.name);
   return link;
 }
 function trailActions(place,trail) {
@@ -502,19 +556,19 @@ function trailActions(place,trail) {
     guide.href=guideUrl;guide.target='_blank';guide.rel='noopener';
     actions.append(guide);
   }
-  const record=window.ATLAS_TRACKS?.[place.id]?.[trail.code];
+  const record=tracks.get(trail)?.record;
   if (record) actions.append(kmlDownload(place,trail,record));
   return actions.childElementCount ? actions : null;
 }
 function trailList(place,groups) {
   const list=el('ul','detail-list');
-  for (const group of [...groups].sort((a,b)=>byName(a.code,b.code)||byName(a.name,b.name))) {
+  for (const group of [...groups].sort((a,b)=>byName(routeCode(a),routeCode(b))||byName(a.name,b.name))) {
     const t=listOption(group);
     const row=el('li','trail-row');
     const track=tracks.get(t);
     const copy=el('div','trail-copy');
     const heading=el('div','trail-heading');
-    heading.append(el('span','trail-code',group.code));
+    heading.append(el('span','trail-code',routeCode(group)));
     if (!group.peers) heading.append(osmIndicator(t));
     const name=el('a','trail-name',group.name);
     name.lang='pt';
@@ -591,7 +645,7 @@ function routeOptions(place,group,selectedOption) {
     link.href=trailHash(place,option);
     if (option===selectedOption) link.setAttribute('aria-current','true');
     const words=el('span','option-words');
-    words.append(el('span','option-code',option.code),el('span',null,routeOptionLabel(group,option)));
+    words.append(el('span','option-code',routeCode(option)),el('span',null,routeOptionLabel(group,option)));
     link.append(words);
     if (option.distance) link.append(el('span','option-length',option.distance+' km'));
     nav.append(link);
@@ -605,7 +659,7 @@ function renderTrail(place,trail) {
   const title=el('h2','detail-title trail-title',group.name);
   title.tabIndex=-1;
   title.lang='pt';
-  intro.append(el('span','trail-code',group.code),title,el('p','detail-meta',place.name+' · '+place.district+' district'));
+  intro.append(el('span','trail-code',routeCode(group)),title,el('p','detail-meta',place.name+' · '+place.district+' district'));
   if (trail.status==='closed') {
     const status=el('p','trail-status',trail.closureUrl ? 'Trail closed. ' : 'Flagged unavailable');
     if (trail.closureUrl) {
@@ -631,9 +685,26 @@ function renderTrail(place,trail) {
       if (mobile.matches) $('map').scrollIntoView({block:'start'});
     };
     body.append(preview);
+    if (track.record.source) {
+      const source=el('p','trail-meta');
+      const url=track.record.source.match(/https?:\/\/.+/)?.[0].trim();
+      if (url) {
+        const link=el('a',null,'Track source');
+        link.href=url;link.target='_blank';link.rel='noopener';
+        source.append(link);
+      }
+      const credit=track.record.attribution || track.record.source.split(/\s+·\s+https?:\/\//)[0];
+      if (credit && !credit.startsWith('http')) source.append(document.createTextNode((url?' · ':'')+credit));
+      if (source.textContent) body.append(source);
+    }
     if (track.record.note) body.append(el('p','trail-meta',track.record.note));
     if (track.record.approximate) body.append(el('p','trail-meta','Approximate track traced from the parish map.'));
-  } else body.append(el('p','map-context','The map shows the municipality boundary.'));
+  } else {
+    const message=failedTracks.has(place.id) ? 'Track data could not be loaded.' :
+      trackedPlaces.has(place.id) && !window.ATLAS_TRACKS?.[place.id] ? 'Loading track data…' :
+      'The map shows the municipality boundary.';
+    body.append(el('p','map-context',message));
+  }
   const actions=trailActions(place,trail);
   if (actions) body.append(actions);
   if (trail.relation || trail.wikiRating) body.append(osmIndicator(trail,'OpenStreetMap'));
@@ -665,6 +736,15 @@ function selectPlace(id,{trail=null,zoom=false,scroll=false,focus=false,history=
   if (zoom) {
     if (activeTrack) zoomToTrack(activeTrack);
     else map.fitBounds(layer.getBounds(),{padding:mobile.matches?[24,30]:[50,55],maxZoom:trackedPlaces.has(id)?detailZoom:10,animate:false});
+  }
+  if (failedTracks.delete(id)) trackLoads.delete(id);
+  if (trackedPlaces.has(id) && !window.ATLAS_TRACKS?.[id]) {
+    const centre=map.getCenter(), level=map.getZoom();
+    loadTracks(id).then(ok=>{
+      if (ok && zoom && trail && selectedTrail===trail && activeTrack && map.getZoom()===level && map.getCenter().equals(centre)) {
+        zoomToTrack(activeTrack);
+      }
+    });
   }
   updateTrackLayers();
   redrawLabels();

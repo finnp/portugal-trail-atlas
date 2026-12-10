@@ -4,6 +4,7 @@ import argparse
 import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
+from build_track_index import TRACKS, atlas_trails, build as build_track_index, bundle_bounds, read_bundle, write_script
 
 
 def read_parts(path):
@@ -34,24 +35,41 @@ def main():
         if not route.get("gpx"):
             continue
         code = route["code"]
-        if code in tracks:
-            raise ValueError(f"Duplicate route code {code}")
+        key = f"{code} | {route['name']}" if route.get("name") else code
+        if key in tracks:
+            raise ValueError(f"Duplicate route {key}")
         track = {"parts": read_parts(args.manifest.parent / route["gpx"])}
-        if route.get("source"):
-            track["source"] = route["source"]
+        source = route.get("source") or route.get("original") or route.get("guide")
+        if source:
+            track["source"] = source
+        if route.get("attribution"):
+            track["attribution"] = route["attribution"]
         if route.get("note"):
             track["note"] = route["note"]
         if route.get("approximate"):
             track["approximate"] = True
-        tracks[code] = track
+        tracks[key] = track
     if not tracks:
         raise ValueError("No GPX files listed in the manifest")
-    folder = Path(__file__).resolve().parents[1] / "dist" / "tracks"
-    folder.mkdir(exist_ok=True)
-    payload = json.dumps(tracks, separators=(",", ":"), ensure_ascii=False)
-    (folder / f"{args.municipality}.js").write_text(
+    TRACKS.mkdir(exist_ok=True)
+    target = TRACKS / f"{args.municipality}.js"
+    records = read_bundle(target) if target.exists() else {}
+    trails = atlas_trails()[args.municipality]
+    for key, track in tracks.items():
+        matches = [t for t in trails
+                   if key in (t["code"], f"{t['code']} | {t['name']}")]
+        if len(matches) != 1:
+            raise ValueError(f"Expected one atlas listing for {key}; supply its exact code and name")
+        trail = matches[0]
+        named = f"{trail['code']} | {trail['name']}"
+        records.pop(trail["code"], None)
+        records[named] = track
+    bundle_bounds(records, trails, args.municipality)
+    payload = json.dumps(records, separators=(",", ":"), ensure_ascii=False)
+    write_script(target,
         f'(window.ATLAS_TRACKS ??= {{}})["{args.municipality}"] = {payload};\n'
     )
+    build_track_index()
 
 
 if __name__ == "__main__":
